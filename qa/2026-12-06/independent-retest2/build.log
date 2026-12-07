@@ -1,0 +1,45 @@
+
+> mmpi-trainer@2.0.0 build:cloudflare
+> npm run build && tsx tools/cloudflare-headers.ts
+
+
+> mmpi-trainer@2.0.0 build
+> tsc --noEmit && vite build && vite build --config vite.server.config.ts && tsx tools/check-leaks.ts
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 62 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              2.64 kB │ gzip:  1.15 kB
+dist/assets/luscher-C8aTiJsB.css             7.77 kB │ gzip:  2.16 kB
+dist/assets/questionnaire-CzB2S52f.css      18.36 kB │ gzip:  4.43 kB
+dist/assets/index-C-1CDqgG.css              22.96 kB │ gzip:  5.61 kB
+dist/assets/mmil-0k0feWSA.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/mmil-DRsmeOgh.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/smil-0k0feWSA.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/smil-DRsmeOgh.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/smol-0k0feWSA.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/smol-DRsmeOgh.js                 0.23 kB │ gzip:  0.23 kB
+dist/assets/luscher8-DDgb9dlk.js             0.31 kB │ gzip:  0.29 kB
+dist/assets/luscher8-DxFaSnv-.js             0.31 kB │ gzip:  0.29 kB
+dist/assets/luscher-BEL7j6Pl.js              0.31 kB │ gzip:  0.29 kB
+dist/assets/luscher-GysFtjJm.js              0.31 kB │ gzip:  0.29 kB
+dist/assets/shared-D63fqAKz.js               5.09 kB │ gzip:  2.27 kB
+dist/assets/spec-BW7h9BPc.js                 8.95 kB │ gzip:  3.11 kB
+dist/assets/kind-luscher-LmigOvST.js        19.14 kB │ gzip:  7.35 kB
+dist/assets/index-OKZ6fBTR.js               26.16 kB │ gzip:  9.93 kB
+dist/assets/kind-questionnaire-BELiRCXi.js  38.24 kB │ gzip: 13.35 kB
+dist/assets/spec-COMSvNtY.js                41.76 kB │ gzip: 11.21 kB
+dist/assets/spec-DsrAu8De.js                66.09 kB │ gzip: 16.33 kB
+
+✓ built in 198ms
+vite v8.3.5 building ssr environment for production...
+transforming...
+✓ 25 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-server/main.mjs  177.40 kB │ gzip: 46.96 kB
+
+✓ built in 40ms
+check-leaks: 22 файлов в dist, 105 отпечатков серверных данных — утечек нет.

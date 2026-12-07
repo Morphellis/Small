@@ -1,0 +1,172 @@
+<div id="small-mobile-concepts" class="viz-carousel viz-dotted-background" aria-label="Варианты мобильного тренажёра" data-previous-label="Назад" data-next-label="Далее">
+  <section data-variant="Список вопросов" aria-label="Компактный список вопросов">
+    <div class="sm-stage"><div class="sm-phone" data-layout="list" aria-label="Список вопросов"></div></div>
+  </section>
+  <section data-variant="Один вопрос" aria-label="Тренировка по одному вопросу" hidden>
+    <div class="sm-stage"><div class="sm-phone" data-layout="focus" aria-label="Один вопрос"></div></div>
+  </section>
+</div>
+<style>
+#small-mobile-concepts { --sm-bg:light-dark(#f4f6fa,#111824); --sm-surface:light-dark(#ffffff,#1b2433); --sm-text:light-dark(#202c3e,#edf2fa); --sm-muted:light-dark(#526176,#b1bfd2); --sm-line:light-dark(#d8e0eb,#42516a); --sm-accent:light-dark(#255bd7,#9abaff); --sm-ink:light-dark(#ffffff,#142344); --sm-soft:light-dark(#edf3ff,#273752); color-scheme:light dark; }
+#small-mobile-concepts .sm-stage { min-height:880px; display:flex; justify-content:center; padding:24px 0 12px; box-sizing:border-box; }
+#small-mobile-concepts .sm-phone { width:390px; max-width:100%; align-self:flex-start; color:var(--sm-text); background:var(--sm-bg); border:1px solid var(--sm-line); border-radius:18px; overflow:clip; font:400 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --sm-question-size:18px; }
+#small-mobile-concepts .sm-phone * { box-sizing:border-box; }
+#small-mobile-concepts .sm-phone button,#small-mobile-concepts .sm-phone select { font:inherit; color:inherit; }
+#small-mobile-concepts .sm-phone button:disabled { opacity:.45; }
+#small-mobile-concepts .sm-header { padding:16px 18px 12px; background:var(--sm-surface); border-bottom:1px solid var(--sm-line); }
+#small-mobile-concepts .sm-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+#small-mobile-concepts .sm-brand { font-size:19px; font-weight:600; }
+#small-mobile-concepts .sm-test-picker { display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:7px 11px; border:0; border-radius:8px; background:var(--sm-soft); color:var(--sm-accent); font-size:17px; font-weight:600; }
+#small-mobile-concepts .sm-test-picker:focus-within { outline:2px solid var(--sm-accent); outline-offset:2px; }
+#small-mobile-concepts .sm-test-name { white-space:nowrap; }
+#small-mobile-concepts .sm-test-chevron { font-size:14px; font-weight:400; line-height:1; }
+#small-mobile-concepts .sm-test-group { position:relative; flex:1; min-width:0; }
+#small-mobile-concepts .sm-test-list { position:absolute; z-index:30; top:52px; left:0; width:min(280px,calc(100% + 56px)); padding:6px; background:var(--sm-surface); border:1px solid var(--sm-line); border-radius:12px; box-shadow:0 8px 24px light-dark(#202c3e18,#00000038); }
+#small-mobile-concepts .sm-test-option { display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; min-height:56px; padding:9px 12px; border:0; border-radius:7px; background:transparent; color:var(--sm-text); text-align:left; }
+#small-mobile-concepts .sm-test-option:hover { background:var(--sm-bg); }
+#small-mobile-concepts .sm-test-option[aria-selected="true"] { background:var(--sm-soft); color:var(--sm-accent); }
+#small-mobile-concepts .sm-test-option-name { display:block; font-size:15px; font-weight:500; }
+#small-mobile-concepts .sm-test-option-meta { display:block; margin-top:2px; font-size:12px; color:var(--sm-muted); }
+#small-mobile-concepts .sm-test-check { font-size:16px; }
+#small-mobile-concepts .sm-test-group > .sm-caption { margin-top:4px; }
+#small-mobile-concepts .sm-colors { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:20px 0; }
+#small-mobile-concepts .sm-colors button { min-width:0; min-height:88px; border:1px solid var(--sm-line); border-radius:8px; background:var(--swatch); }
+#small-mobile-concepts .sm-colors button:disabled { opacity:.15; }
+#small-mobile-concepts .sm-caption { color:var(--sm-muted); font-size:13px; }
+#small-mobile-concepts .sm-icon { min-width:44px; height:44px; border:1px solid var(--sm-line); border-radius:8px; background:var(--sm-surface); }
+#small-mobile-concepts .sm-progress-row { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:8px; font-size:13px; color:var(--sm-muted); }
+#small-mobile-concepts .sm-progress { height:3px; margin-top:8px; background:var(--sm-line); }
+#small-mobile-concepts .sm-progress span { display:block; height:100%; width:1.41%; background:var(--sm-accent); }
+#small-mobile-concepts .sm-main { padding:20px 18px 24px; }
+#small-mobile-concepts .sm-row { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+#small-mobile-concepts .sm-main h2 { margin:0; font-size:14px; font-weight:500; color:var(--sm-muted); }
+#small-mobile-concepts .sm-question { font-size:var(--sm-question-size); line-height:1.55; margin:14px 0 20px; min-height:56px; }
+#small-mobile-concepts .sm-answers { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+#small-mobile-concepts .sm-answers button { min-width:0; min-height:48px; padding:10px 4px; border:1px solid var(--sm-line); border-radius:8px; background:var(--sm-surface); font-size:15px; }
+#small-mobile-concepts .sm-answers button[aria-pressed="true"] { color:var(--sm-ink); background:var(--sm-accent); border-color:var(--sm-accent); }
+#small-mobile-concepts .sm-effect { margin-top:20px; padding-top:16px; border-top:1px solid var(--sm-line); }
+#small-mobile-concepts .sm-effect-title { font-size:14px; font-weight:600; margin:0 0 10px; }
+#small-mobile-concepts .sm-effect-row { display:flex; justify-content:space-between; gap:12px; padding:5px 0; font-size:14px; }
+#small-mobile-concepts .sm-effect-row strong { font-weight:500; white-space:nowrap; font-variant-numeric:tabular-nums; }
+#small-mobile-concepts .sm-effect-code { display:inline-block; min-width:20px; color:var(--sm-muted); }
+#small-mobile-concepts .sm-key { display:block; padding:12px 0 0; color:var(--sm-muted); font-size:14px; }
+#small-mobile-concepts .sm-key input { width:18px; height:18px; vertical-align:middle; margin-right:8px; accent-color:var(--sm-accent); }
+#small-mobile-concepts .sm-key-text { background:var(--sm-soft); padding:12px; border-radius:8px; margin-top:10px; font-size:14px; }
+#small-mobile-concepts .sm-next-card { border-top:1px solid var(--sm-line); margin-top:24px; padding-top:20px; }
+#small-mobile-concepts .sm-next-text { margin:10px 0 16px; font-size:var(--sm-question-size); line-height:1.55; }
+#small-mobile-concepts .sm-text-button { min-height:44px; padding:8px 0; border:0; background:transparent; color:var(--sm-accent); text-align:left; }
+#small-mobile-concepts .sm-tabs { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid var(--sm-line); background:var(--sm-surface); }
+#small-mobile-concepts .sm-tabs button { min-height:54px; padding:12px 6px; border:0; background:transparent; color:var(--sm-muted); font-size:14px; }
+#small-mobile-concepts .sm-tabs button[aria-selected="true"] { color:var(--sm-accent); font-weight:600; box-shadow:inset 0 2px var(--sm-accent); }
+#small-mobile-concepts .sm-nav { display:flex; justify-content:space-between; gap:16px; margin-top:24px; }
+#small-mobile-concepts .sm-nav button { min-height:46px; padding:10px 14px; border:1px solid var(--sm-line); border-radius:8px; background:var(--sm-surface); }
+#small-mobile-concepts .sm-phone[data-layout="focus"] .sm-main { padding:28px 22px 24px; }
+#small-mobile-concepts .sm-focus-position { display:flex; justify-content:space-between; align-items:center; gap:12px; color:var(--sm-muted); font-size:13px; }
+#small-mobile-concepts .sm-focus-question { margin:24px 0 28px; font-size:calc(var(--sm-question-size) + 5px); line-height:1.5; min-height:105px; }
+#small-mobile-concepts .sm-focus-answers { display:grid; gap:10px; }
+#small-mobile-concepts .sm-focus-answers button { display:flex; align-items:center; justify-content:space-between; width:100%; min-height:54px; padding:13px 16px; border:1px solid var(--sm-line); border-radius:9px; background:var(--sm-surface); text-align:left; font-size:16px; }
+#small-mobile-concepts .sm-focus-answers button[aria-pressed="true"] { background:var(--sm-soft); border-color:var(--sm-accent); color:var(--sm-accent); }
+#small-mobile-concepts .sm-focus-feedback { margin-top:24px; border-top:1px solid var(--sm-line); padding-top:16px; }
+#small-mobile-concepts .sm-focus-feedback summary { min-height:44px; color:var(--sm-text); font-size:14px; }
+#small-mobile-concepts .sm-focus-feedback summary small { display:block; margin:4px 0 8px; color:var(--sm-muted); font-size:13px; }
+#small-mobile-concepts .sm-phone[data-layout="focus"] .sm-nav { padding-top:20px; margin-top:22px; border-top:1px solid var(--sm-line); }
+#small-mobile-concepts .sm-context { padding:12px; background:var(--sm-soft); border-radius:8px; margin-bottom:20px; font-size:14px; }
+#small-mobile-concepts .sm-table { width:100%; border-collapse:collapse; font-size:14px; }
+#small-mobile-concepts .sm-table th { text-align:left; font-size:13px; font-weight:500; color:var(--sm-muted); }
+#small-mobile-concepts .sm-table td,#small-mobile-concepts .sm-table th { padding:12px 4px; border-bottom:1px solid var(--sm-line); }
+#small-mobile-concepts .sm-table td:last-child,#small-mobile-concepts .sm-table th:last-child { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+#small-mobile-concepts .sm-footer-note { color:var(--sm-muted); font-size:13px; margin-top:16px; }
+#small-mobile-concepts .sm-menu { padding-top:12px; margin-top:8px; border-top:1px solid var(--sm-line); }
+#small-mobile-concepts .sm-menu label { display:block; color:var(--sm-muted); font-size:13px; }
+#small-mobile-concepts .sm-menu select { width:100%; min-height:44px; margin-top:6px; border:1px solid var(--sm-line); background:var(--sm-surface); border-radius:8px; padding:8px; }
+#small-mobile-concepts [hidden] { display:none!important; }
+@media(max-width:420px) { #small-mobile-concepts .sm-stage { min-height:940px; padding-top:12px; } #small-mobile-concepts .sm-phone { border-radius:12px; } }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('small-mobile-concepts');
+  const changed = [['L','Ложь','40 → 47'],['K','Коррекция','29 → 32'],['2','Депрессия','25 → 29'],['7','Психастения','≈−7 → ≈−2']];
+  root.querySelectorAll('.sm-phone').forEach((phone,index) => {
+    const state = { test:'smol', answer:'N', key:false, question:11, view:'questions', font:18, previewAnswers:{}, picks:{luscher8:[],luscher:[]} };
+    phone.innerHTML = `<header class="sm-header"><div class="sm-top"><div><div class="sm-brand">СМОЛ</div><div class="sm-caption">Тренировка · 71 вопрос</div></div><button class="sm-icon" type="button" aria-label="Параметры" aria-expanded="false">•••</button></div><div class="sm-menu" hidden><label>Отслеживаемые шкалы<select><option>ТДР · L, F, K, 2, 7</option><option>Все шкалы</option></select></label></div><div class="sm-progress-row"><span>Ответили 1 из 71</span><span>Тест не завершён</span></div><div class="sm-progress" aria-label="Ответили на один вопрос из 71"><span></span></div></header><main class="sm-main"></main><nav class="sm-tabs" aria-label="Раздел тренировки"><button type="button" aria-selected="true" data-view="questions">Вопросы</button><button type="button" aria-selected="false" data-view="results">Шкалы</button></nav>`;
+    const main=phone.querySelector('.sm-main');
+    const tests=[['smol','СМОЛ — 71 вопрос'],['smil','СМИЛ — 566 утверждений'],['mmil','ММИЛ — 377 утверждений'],['luscher8','Люшер — 8 цветов'],['luscher','Люшер полный — 7 таблиц']];
+    const brand=phone.querySelector('.sm-brand');
+    brand.parentElement.classList.add('sm-test-group');
+    brand.outerHTML=`<button type="button" class="sm-test-picker" aria-label="Выбрать тест" aria-haspopup="listbox" aria-expanded="false" aria-controls="sm-test-list-${index}"><span class="sm-test-name">СМОЛ</span><span class="sm-test-chevron" aria-hidden="true">⌄</span></button><div class="sm-test-list" id="sm-test-list-${index}" role="listbox" aria-label="Тесты" hidden>${tests.map(([id,label])=>`<button type="button" class="sm-test-option" role="option" data-test="${id}" aria-selected="${id==='smol'}"><span><span class="sm-test-option-name">${label.split(' — ')[0]}</span><span class="sm-test-option-meta">${label.split(' — ')[1]}</span></span><span class="sm-test-check" aria-hidden="true">${id==='smol'?'✓':''}</span></button>`).join('')}</div>`;
+    const testTrigger=phone.querySelector('.sm-test-picker');
+    const testList=phone.querySelector('.sm-test-list');
+    function closeTests(focus=false) {testList.hidden=true;testTrigger.setAttribute('aria-expanded','false');if(focus)testTrigger.focus();}
+    function openTests() {testList.hidden=false;testTrigger.setAttribute('aria-expanded','true');testList.querySelector('[aria-selected="true"]').focus();}
+    phone.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&!testList.hidden){e.preventDefault();closeTests(true);return;}
+      if(e.target===testTrigger&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();openTests();return;}
+      if(!testList.hidden&&testList.contains(e.target)&&['ArrowDown','ArrowUp','Home','End'].includes(e.key)){
+        e.preventDefault();const options=[...testList.querySelectorAll('[role="option"]')];const current=options.indexOf(document.activeElement);const next=e.key==='Home'?0:e.key==='End'?options.length-1:(current+(e.key==='ArrowDown'?1:-1)+options.length)%options.length;options[next].focus();
+      }
+    });
+    document.addEventListener('pointerdown',e=>{if(!phone.querySelector('.sm-test-group').contains(e.target))closeTests();});
+    phone.addEventListener('focusout',()=>{queueMicrotask(()=>{if(!phone.querySelector('.sm-test-group').contains(document.activeElement))closeTests();});});
+    function renderOther() {
+      const colorTest=state.test.startsWith('luscher');
+      const answer=state.previewAnswers[state.test];
+      const colors=state.test==='luscher'?[['Светло-серый','#c6c3bd'],['Серый','#96938d'],['Белый','#ffffff'],['Чёрный','#231f20'],['Тёмно-серый','#626264']]:[['Синий','#004b80'],['Зелёный','#1b9576'],['Красный','#f52717'],['Жёлтый','#f5df00'],['Фиолетовый','#cf2084'],['Коричневый','#be5020'],['Серый','#96938d'],['Чёрный','#231f20']];
+      const picks=state.picks[state.test]||[];
+      const count=state.test==='smil'?566:377;
+      phone.querySelector('.sm-progress-row span').textContent=colorTest?`Выбрано ${picks.length} из ${colors.length}`:`Ответили ${answer?1:0} из ${count}`;
+      phone.querySelector('.sm-progress span').style.width=(colorTest?picks.length/colors.length*100:answer?100/count:0)+'%';
+      if(state.view==='results') {
+        main.innerHTML=`<h2>${colorTest?'Результат выбора':'Шкалы выбранного теста'}</h2><p class="sm-question">${colorTest?(picks.length?picks.map(i=>colors[i][0]).join(' → '):'Сначала выберите цвет.'):'Здесь будет профиль '+(state.test==='smil'?'СМИЛ':'ММИЛ')+'.'}</p><p class="sm-footer-note">${colorTest?'Показан первый этап цветового теста.':'В этом макете показаны выбор теста и расположение элементов, без расчёта баллов.'}</p>`;
+        return;
+      }
+      if(colorTest) {
+        main.innerHTML=`<h2>${state.test==='luscher'?'Таблица 1 · Ахроматические цвета':'Выбор 1 · Восьмицветовой ряд'}</h2><p class="sm-question">Какой из этих цветов Вам наиболее симпатичен?</p><div class="sm-colors">${colors.map(([label,color],i)=>`<button type="button" data-color="${i}" aria-label="${label}" style="--swatch:${color}" ${picks.includes(i)?'disabled':''}></button>`).join('')}</div><p class="sm-caption" aria-live="polite">${picks.length?'Ваш выбор: '+picks.map(i=>colors[i][0]).join(' → '):'Нажмите на цвет, который предпочитаете.'}</p>`;
+        return;
+      }
+      main.innerHTML=`<h2>Вопрос 1</h2><p class="sm-question">${state.test==='smil'?'Я люблю читать научно-техническую литературу.':'Мне понравилась бы работа медбрата.'}</p><div class="sm-answers" role="group" aria-label="Ответ на первый вопрос">${[['Y','Да'],['N','Нет'],...(state.test==='smil'?[['?','Не знаю']]:[])].map(([a,t])=>`<button type="button" data-preview-answer="${a}" aria-pressed="${answer===a}">${t}</button>`).join('')}</div><section class="sm-effect" aria-live="polite"><p class="sm-effect-title">${answer?'Ваш ответ: '+(answer==='Y'?'Да':answer==='N'?'Нет':'Не знаю'):'Выберите ответ'}</p><p class="sm-caption">${answer?'Выбор сохранён отдельно для этого теста.':'Можно сравнивать ответы, меняя выбранный вариант.'}</p></section>`;
+    }
+    function render() {
+      const colorTest=state.test.startsWith('luscher');
+      phone.querySelector('.sm-test-name').textContent=tests.find(([id])=>id===state.test)[1].split(' — ')[0];
+      testList.querySelectorAll('[data-test]').forEach(b=>{const selected=b.dataset.test===state.test;b.setAttribute('aria-selected',String(selected));b.querySelector('.sm-test-check').textContent=selected?'✓':'';});
+      phone.querySelector('.sm-header .sm-caption').textContent=(colorTest?'Цветовой тест':'Тренировка')+' · '+tests.find(([id])=>id===state.test)[1].split(' — ')[1];
+      phone.querySelector('[data-view="questions"]').textContent=colorTest?'Выбор':'Вопросы';
+      phone.querySelector('[data-view="results"]').textContent=colorTest?'Результат':'Шкалы';
+      phone.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.view===state.view)));
+      if(state.test!=='smol'){renderOther();return;}
+      const isNo=(state.answer==='N' && state.question===11)||(state.answer==='Y' && state.question===12);
+      const rows=state.question===11?changed:[['F','Достоверность','38 → 42']];
+      phone.querySelector('.sm-progress-row span').textContent=`Ответили ${state.answer?1:0} из 71`;
+      phone.querySelector('.sm-progress span').style.width=state.answer?'1.41%':'0';
+      phone.style.setProperty('--sm-question-size',state.font+'px');
+      phone.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.view===state.view)));
+      const text=state.question===11?'Иногда Вам хочется выругаться.':'Каждую неделю Вам снятся кошмары.';
+      if(state.view==='results') {
+        main.innerHTML=`<div class="sm-context">Вопрос ${state.question} · ${text}<br><strong>${state.answer?'Ваш ответ: '+(state.answer==='N'?'Нет':state.answer==='Y'?'Да':'Не знаю'):'Ответ ещё не выбран'}</strong></div><h2>Изменения выбранных шкал</h2><table class="sm-table"><thead><tr><th>Шкала</th><th>Т-балл до → после</th></tr></thead><tbody>${rows.map(([code,name,value])=>`<tr><td>${code}: ${name}</td><td>${isNo?value:value.split(' → ')[0]+' → '+value.split(' → ')[0]}</td></tr>`).join('')}</tbody></table><p class="sm-footer-note">${state.question===11?'F: Достоверность — 38 Т, без изменения.<br>':''}Предварительный профиль: ${state.answer?1:0} ответ из 71.</p>`;
+        return;
+      }
+      if(index) {
+        main.innerHTML=`<div class="sm-focus-position"><span>Вопрос ${state.question} из 71</span><span>СМОЛ</span></div><p class="sm-focus-question">${text}</p><div class="sm-focus-answers" role="group" aria-label="Выберите ответ">${[['Y','Да'],['N','Нет'],['?','Не знаю']].map(([a,t])=>`<button type="button" data-answer="${a}" aria-pressed="${state.answer===a}"><span>${t}</span><span aria-hidden="true">${state.answer===a?'✓':''}</span></button>`).join('')}</div><details class="sm-focus-feedback"><summary>${!state.answer?'Как изменятся шкалы':isNo?'Изменились '+rows.length+' шкалы':'Выбранные шкалы не изменились'}<small>${isNo?rows[0][1]+': '+rows[0][2]+' Т · подробнее':'Попробуйте другой ответ для сравнения'}</small></summary>${isNo?rows.map(([code,name,value])=>`<div class="sm-effect-row"><span>${code}: ${name}</span><strong>${value} Т</strong></div>`).join(''):''}<label class="sm-key"><input type="checkbox" ${state.key?'checked':''}>Ответ по ключу</label><div class="sm-key-text" ${state.key?'':'hidden'}>${state.question===11?'«Нет» добавляет баллы к шкалам L, K и 2; поправка K меняет также шкалу 7.':'«Да» добавляет балл к шкале F.'}</div></details><div class="sm-nav"><button type="button" data-move="-1" ${state.question===11?'disabled':''}>← Назад</button><button type="button" data-move="1" ${state.question===12?'disabled':''}>Далее →</button></div>`;
+        return;
+      }
+      main.innerHTML=`<div class="sm-row"><h2>Вопрос ${state.question}</h2><span class="sm-caption">${index?'По одному вопросу':'Список вопросов'}</span></div><p class="sm-question">${text}</p><div class="sm-answers" role="group" aria-label="Ответ на текущий вопрос">${[['Y','Да'],['N','Нет'],['?','Не знаю']].map(([a,t])=>`<button type="button" data-answer="${a}" aria-pressed="${state.answer===a}">${t}</button>`).join('')}</div><section class="sm-effect" aria-live="polite"><p class="sm-effect-title">${!state.answer?'Выберите ответ':isNo?'После ответа «'+(state.answer==='N'?'Нет':'Да')+'»':'Выбранные шкалы не изменились'}</p>${isNo?rows.map(([code,name,value])=>`<div class="sm-effect-row"><span><span class="sm-effect-code">${code}</span>${name}</span><strong>${value} Т</strong></div>`).join(''):'<div class="sm-caption">Попробуйте другой ответ и сравните результат.</div>'}</section><label class="sm-key"><input type="checkbox" ${state.key?'checked':''}>Ответ по ключу</label><div class="sm-key-text" ${state.key?'':'hidden'}>${state.question===11?'«Нет» добавляет баллы к шкалам L, K и 2; поправка K меняет также шкалу 7.':'«Да» добавляет балл к шкале F.'} Это учебный ключ, а не оценка Вашего ответа.</div>${index?`<div class="sm-nav"><button type="button" data-move="-1" ${state.question===11?'disabled':''}>← Назад</button><button type="button" data-move="1" ${state.question===12?'disabled':''}>Далее →</button></div>`:state.question===11?'<section class="sm-next-card"><h2>Вопрос 12</h2><p class="sm-next-text">Каждую неделю Вам снятся кошмары.</p><button type="button" class="sm-text-button" data-move="1">Перейти к вопросу 12 →</button></section>':'<button type="button" class="sm-text-button" data-move="-1">← Вернуться к вопросу 11</button>'}`;
+    }
+    phone.addEventListener('click',e=>{
+      const b=e.target.closest('button'); if(!b)return;
+      if(b===testTrigger){if(testList.hidden)openTests();else closeTests(true);return;}
+      if(b.dataset.test){state.test=b.dataset.test;state.view='questions';closeTests(true);phone.querySelector('.sm-menu').hidden=true;phone.querySelector('.sm-icon').setAttribute('aria-expanded','false');render();return;}
+      if(b.classList.contains('sm-icon')) { const menu=phone.querySelector('.sm-menu');menu.hidden=!menu.hidden;b.setAttribute('aria-expanded',String(!menu.hidden));return; }
+      if(b.dataset.previewAnswer) { state.previewAnswers[state.test]=b.dataset.previewAnswer;render(); }
+      if(b.dataset.color!==undefined) { state.picks[state.test].push(Number(b.dataset.color));render(); }
+      if(b.dataset.answer) { state.answer=b.dataset.answer;render(); }
+      if(b.dataset.view) { state.view=b.dataset.view;render(); }
+      if(b.dataset.move) { state.question=state.question===11?12:11;state.answer=null;render(); }
+    });
+    phone.addEventListener('change',e=>{
+      if(e.target.type==='checkbox'){state.key=e.target.checked;phone.querySelector('.sm-key-text').hidden=!state.key;}
+    });
+    render();
+    if(globalThis.Tweak) {const tweak=new Tweak({container:phone,onChange:render});tweak.addSlider(state,'font',{label:'Размер текста вопроса',min:16,max:20,step:1,unit:'px'});}
+  });
+})();
+</script>

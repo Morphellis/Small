@@ -1,0 +1,54 @@
+[
+  {
+    "selector": "[data-all]",
+    "rect": {
+      "x": 504,
+      "y": 246.890625,
+      "width": 212,
+      "height": 44
+    },
+    "label": {
+      "fits": true,
+      "textFits": true
+    }
+  },
+  {
+    "selector": "[data-tdr]",
+    "rect": {
+      "x": 724,
+      "y": 246.890625,
+      "width": 212,
+      "height": 44
+    },
+    "label": {
+      "fits": true,
+      "textFits": true
+    }
+  },
+  {
+    "selector": "[data-cancel]",
+    "rect": {
+      "x": 504,
+      "y": 737.890625,
+      "width": 196.09375,
+      "height": 48
+    },
+    "label": {
+      "fits": true,
+      "textFits": true
+    }
+  },
+  {
+    "selector": "[type=\"submit\"]",
+    "rect": {
+      "x": 708.09375,
+      "y": 737.890625,
+      "width": 227.921875,
+      "height": 48
+    },
+    "label": {
+      "fits": true,
+      "textFits": true
+    }
+  }
+]

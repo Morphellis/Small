@@ -40,9 +40,38 @@ async function click(target, label) {
 }
 async function open(hash, theme = "dark") {
   await b.goto(site.url + "#" + hash, ".panel-head");
-  await b.js(`localStorage.clear(); localStorage.setItem("trainer-theme", "${theme}");`);
+  // These scenarios deliberately exercise keyboard traversal; the product defaults to off.
+  await b.js(`localStorage.clear(); localStorage.setItem("trainer-theme", "${theme}"); localStorage.setItem("trainer-shortcuts", "on");`);
   await b.goto(site.url + "?r=" + Math.random() + "#" + hash, "#keyBtn");
+  await acceptScales();
+  await dismissShortcutHelp();
   await idle(`${hash}: первый расчёт`);
+}
+
+async function dismissShortcutHelp() {
+  if(await b.js('return !!document.querySelector(".shortcut-help");')) await click('.shortcut-help button','закрыть подсказку клавиш');
+}
+async function toggleTheme(id) {
+  if(!await b.js('return document.querySelector("#headerTools").open;')) await click('#headerTools summary','открыть действия');
+  await click('#themeBtn',id+': кнопка темы');
+}
+async function acceptScales() {
+  if(await b.js('return !!document.querySelector(".scale-picker[open]");')) await click('.scale-picker button[type="submit"]','подтвердить выбор шкал');
+}
+async function selectTest(t) {
+  await click('.test-trigger','открыть выбор теста');
+  await click('.test-switch button[data-test="'+t+'"]','выбрать '+t);
+  for(let i=0;i<100;i++){
+    if(await b.js('return location.hash==="#'+t+'" && document.querySelector(".test-switch button.on")?.dataset.test==="'+t+'";'))break;
+    await sleep(50);
+  }
+  await acceptScales();
+  await dismissShortcutHelp();
+}
+async function resetTest(id) {
+  await b.js('window.scrollTo(0,0);');
+  if(!await b.js('return document.querySelector("#headerTools").open;')) await click('#headerTools summary','открыть действия');
+  await click('#resetBtn',id+': «Сбросить»');
 }
 
 /** Дождаться, пока сервер ответит на все запросы (aria-busy) и придёт ключ. */
@@ -93,7 +122,7 @@ async function layoutChecks(where) {
 async function switching() {
   await open("smol");
   for (const t of ["smil", "mmil", "luscher8", "luscher", "smol"]) {
-    await click(`.test-switch button[data-test="${t}"]`, `переключатель: ${t}`);
+    await selectTest(t);
     for (let i = 0; i < 30 && !(await b.js(`return location.hash === "#${t}" && document.querySelector(".test-switch button.on")?.dataset.test === "${t}";`)); i++) await sleep(100);
     check(await b.js(`return document.querySelector(".test-switch button.on")?.dataset.test === "${t}";`), `переключатель открывает ${t}`);
   }
@@ -113,7 +142,7 @@ async function noLeaks() {
   const at = [];
   for (let round = 0; round < 4; round++) {
     for (const t of order) {
-      await b.js(`document.querySelector('.test-switch button[data-test="${t}"]').click();`);
+      await selectTest(t);
       for (let i = 0; i < 30 && !(await b.js(`return location.hash === "#${t}" && document.querySelector(".test-switch button.on")?.dataset.test === "${t}";`)); i++) await sleep(50);
     }
     at.push(await count());
@@ -162,7 +191,10 @@ async function questionnaire(id, total, { dk = true } = {}) {
     await click("#toggleProfile", `${id}: закрыть профиль справа`);
     check(await stripShown(), `${id}: без профиля строка шкал видна`);
   } else {
-    check(await stripShown(), `${id}: на узком экране строка шкал видна`);
+    await b.js('window.scrollTo(0,0);');
+    await click('#toggleProfile',id+': открыть результаты');
+    await sleep(350);
+    check(await stripShown(),id+': строка шкал видна в открытых результатах');
   }
 
   if ((await count("#strip [data-more]")) > 0) {
@@ -178,11 +210,6 @@ async function questionnaire(id, total, { dk = true } = {}) {
     await click("#toggleProfile", `${id}: открыть профиль справа`);
   }
   if (!wide) {
-    await b.js(`window.scrollTo(0, 400);`);
-    const bottomBtn = await b.js(`return document.getElementById("sideOpen").offsetParent !== null;`);
-    if (bottomBtn) await click("#sideOpen", `${id}: «▲ Нажмите для открытия шкал» внизу`);
-    else { await b.js(`window.scrollTo(0, 0);`); await click("#toggleProfile", `${id}: «Шкалы» в шапке`); }
-    await sleep(350);
     const side = await b.js(`const r = document.getElementById("side").getBoundingClientRect(); return { top: r.top, bottom: r.bottom, h: innerHeight, vis: getComputedStyle(document.getElementById("side")).visibility };`);
     check(side.vis === "visible" && side.top < side.h && side.bottom <= side.h + 1, `${id}: шторка профиля в пределах экрана (${Math.round(side.top)}–${Math.round(side.bottom)} из ${side.h})`);
   } else {
@@ -208,26 +235,24 @@ async function questionnaire(id, total, { dk = true } = {}) {
   check(!(await b.js(`return !!document.querySelector("#q-5 button.on");`)), `${id}: клавиша 0 снимает ответ`);
 
   await b.js(`window.scrollTo(0, 0);`);
-  await click("#validitySum", `${id}: плашка достоверности`);
-  await sleep(150);
-  const vb = await b.js(`const r = document.getElementById("validityBody").getBoundingClientRect(); return { open: document.getElementById("validity").open, l: r.left, r: r.right, w: innerWidth };`);
-  check(vb.open && vb.l >= -1 && vb.r <= vb.w + 1, `${id}: пояснение достоверности в пределах экрана`);
-  await b.key("Escape");
+  await click("#validitySum", id+': статус теста');
+  check(await b.js('return !document.querySelector("#validityBody") && document.getElementById("validity").tagName === "DIV" && !document.querySelector("#validity button, #validity summary");'),id+': статус не раскрывает пояснение');
 
   const t0 = await b.js(`return document.documentElement.dataset.theme;`);
-  await click("#themeBtn", `${id}: кнопка темы`);
+  await toggleTheme(id);
   const t1 = await b.js(`return document.documentElement.dataset.theme;`);
   check(t0 !== t1, `${id}: тема переключается`);
   await layoutChecks(`${id} ${t1}`);
   if (SHOTS) await b.screenshot(path.join(SHOTS, `${VP}-${id}.png`.replace(/[^\w.-]+/g, "_")));
-  await click("#themeBtn", `${id}: тема обратно`);
+  await toggleTheme(id);
 
   const saved = await count("#sheetGrid .cell:not(.st-empty)");
   await b.goto(site.url + "?r=" + Math.random() + "#" + id, "#sheetGrid .cell");
+  await dismissShortcutHelp();
   await idle(`${id}: после перезагрузки`);
   check((await count("#sheetGrid .cell:not(.st-empty)")) === saved, `${id}: ответы сохраняются после перезагрузки`);
   check(await b.js(`return document.querySelectorAll("#strip .sc, #scoreBody tr").length >= 5 && !/Загружаю/.test(document.getElementById("impact").textContent);`), `${id}: после перезагрузки профиль пришёл с сервера`);
-  await click("#resetBtn", `${id}: «Сбросить»`);
+  await resetTest(id);
   await sleep(200);
   check((await count("#sheetGrid .cell:not(.st-empty)")) === 0, `${id}: «Сбросить» очищает ответы`);
 }
@@ -272,7 +297,7 @@ async function luscher(id) {
   await b.js(`window.scrollTo(0, 0);`);
   await click("#undoBtn", `${id}: «← Назад»`);
   check(await b.js(`return !document.querySelector(".lu-done") && !!document.querySelector(".lu-stage [data-v], .lu-stage [data-go]");`), `${id}: «Назад» отменяет последний выбор`);
-  await click("#resetBtn", `${id}: «Сбросить»`);
+  await resetTest(id);
   await idle(`${id}: расчёт после сброса`);
   check(await b.js(`return !document.querySelector(".lu-score-head") && /Шаг 1 из/.test(document.querySelector(".lu-stage").innerText);`), `${id}: «Сбросить» начинает заново`);
 }

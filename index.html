@@ -4,17 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>Small — тренажёр психологических тестов</title>
+  <title>Small. ГДЗ от армии.</title>
   <meta name="description" content="СМОЛ, СМИЛ, ММИЛ и тест Люшера. Подсчёт баллов, профиль шкал и изменения после каждого ответа.">
   <meta name="author" content="Одиночная палата">
   <meta name="copyright" content="© 2026 «Одиночная палата». Все права защищены.">
-  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://small.morphellis.workers.dev/">
-  <meta property="og:title" content="Small — тренажёр психологических тестов">
+  <meta property="og:title" content="Small. ГДЗ от армии.">
   <meta property="og:description" content="СМОЛ, СМИЛ, ММИЛ и тест Люшера. Подсчёт баллов, профиль шкал и изменения после каждого ответа.">
   <meta property="og:image" content="https://small.morphellis.workers.dev/og.png">
   <meta property="og:image:width" content="1200">
@@ -26,6 +25,7 @@
       var t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
       try { var v = localStorage.getItem("trainer-theme"); if (v === "light" || v === "dark") t = v; } catch (e) {}
       document.documentElement.setAttribute("data-theme", t);
+      document.querySelector('meta[name="theme-color"]').setAttribute("content", t === "dark" ? "#1b2433" : "#ffffff");
     })();
   </script>
   <script type="module" src="/src/main.ts"></script>

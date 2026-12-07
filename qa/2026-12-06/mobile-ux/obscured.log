@@ -1,0 +1,86 @@
+[
+  {
+    browser: 'chromium',
+    width: 375,
+    route: 'smol',
+    textTop: 242.609375,
+    panelBottom: 281.390625
+  },
+  {
+    browser: 'chromium',
+    width: 375,
+    route: 'luscher8',
+    textTop: undefined,
+    panelBottom: 156.46875
+  },
+  {
+    browser: 'chromium',
+    width: 375,
+    route: 'luscher',
+    textTop: undefined,
+    panelBottom: 156.46875
+  },
+  {
+    browser: 'chromium',
+    width: 390,
+    route: 'smol',
+    textTop: 330.671875,
+    panelBottom: 281.390625
+  },
+  {
+    browser: 'chromium',
+    width: 390,
+    route: 'luscher8',
+    textTop: undefined,
+    panelBottom: 156.46875
+  },
+  {
+    browser: 'chromium',
+    width: 390,
+    route: 'luscher',
+    textTop: undefined,
+    panelBottom: 156.46875
+  },
+  {
+    browser: 'webkit',
+    width: 375,
+    route: 'smol',
+    textTop: 242.609375,
+    panelBottom: 282.390625
+  },
+  {
+    browser: 'webkit',
+    width: 375,
+    route: 'luscher8',
+    textTop: undefined,
+    panelBottom: 156.8125
+  },
+  {
+    browser: 'webkit',
+    width: 375,
+    route: 'luscher',
+    textTop: undefined,
+    panelBottom: 156.8125
+  },
+  {
+    browser: 'webkit',
+    width: 390,
+    route: 'smol',
+    textTop: 329.671875,
+    panelBottom: 282.390625
+  },
+  {
+    browser: 'webkit',
+    width: 390,
+    route: 'luscher8',
+    textTop: undefined,
+    panelBottom: 156.8125
+  },
+  {
+    browser: 'webkit',
+    width: 390,
+    route: 'luscher',
+    textTop: undefined,
+    panelBottom: 156.8125
+  }
+]

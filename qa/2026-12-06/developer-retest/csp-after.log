@@ -1,0 +1,47 @@
+[WebServer] (node:17980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 3 workers
+
+(node:5552) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18740) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [webkit] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (2.4s)
+  ok 3 [firefox] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (4.3s)
+  x  2 [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (30.2s)
+
+
+  1) [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.waitForEvent: Test timeout of 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for event "console"
+    ============================================================
+
+      122 |   expect(allowedRequests).toBeGreaterThan(0);
+      123 |   // Другой origin не входит в frame-ancestors.
+    > 124 |   const refusal=page.waitForEvent('console',{predicate:message=>/frame-ancestors/i.test(message.text()) && /block|refus|violat/i.test(message.text())});
+          |                      ^
+      125 |   await page.goto(baseURL!.replace("127.0.0.1", "localhost") + "/acceptance-frame");
+      126 |   await refusal;
+      127 |   await expect(page.locator('iframe')).toHaveCount(1);
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\acceptance.spec.ts:124:22
+
+    Error Context: qa\2026-12-06\developer-retest\csp-after\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\csp-after\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\csp-after\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты 
+  2 passed (31.8s)

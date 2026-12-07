@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures";
 
 async function open(page: import("@playwright/test").Page, id = "smol") {
   await page.goto("/#" + id);
@@ -11,6 +11,11 @@ test("телефон: явный предварительный статус и 
   await open(page, "smil");
   await expect(page.locator("#validitySum .vt")).toBeVisible();
   await expect(page.locator("#validitySum")).toContainText("Тест не завершён");
+  await page.locator('#validitySum').click();
+  await expect(page.locator('#validityBody, #validity summary, #validity button')).toHaveCount(0);
+  await page.locator('.test-trigger').focus();
+  await page.keyboard.press('Tab');
+  await expect(page.locator('#keyBtn')).toBeFocused();
   await expect(page.locator("#q-14 .q-text")).toContainText("(Ответить «Я не знаю»)");
   await page.locator('#q-1 button[data-a="N"]').click();
   await expect(page.locator("#panel")).toHaveAttribute("aria-busy", "false");
@@ -19,13 +24,18 @@ test("телефон: явный предварительный статус и 
   await expect(page.locator("#validitySum")).toContainText("Тест не завершён");
   const initialHeight = await page.locator("#panel").evaluate((e) => e.getBoundingClientRect().height);
   await page.locator('#q-2 button[data-a="N"]').click();
-  await expect(page.locator("#impact .imp-chip").first()).toBeVisible();
+  await expect(page.locator("#impact")).toBeHidden();
+  await expect(page.locator("#q-2 .q-impact")).toBeVisible();
+  await expect(page.locator("#impact details")).not.toHaveAttribute('open','');
   const changedHeight = await page.locator("#panel").evaluate((e) => e.getBoundingClientRect().height);
   expect(changedHeight - initialHeight).toBeLessThan(50);
 });
 
 test("фокус, отключение клавиш, прогресс и продолжение после перезагрузки", async ({ page }) => {
   await open(page);
+  await page.locator('#headerTools summary').click();
+  await page.locator('#shortcutsBtn').click();
+  await page.locator('#headerTools summary').click();
   await expect(page.locator("#validitySum")).not.toContainText("Достоверен");
   await page.locator('#q-10 button[data-a="Y"]').focus();
   await page.keyboard.press("ArrowDown");
@@ -36,7 +46,7 @@ test("фокус, отключение клавиш, прогресс и про�
   await expect(page.locator('#q-10 button[data-a="Y"]')).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator("#q-1 button.on")).toHaveCount(0);
   await expect(page.locator("#progressText")).toHaveText("Ответили 1 из 71");
-  await page.locator("#shortcutsBtn").click();
+  await page.locator("#headerTools summary").click(); await page.locator("#shortcutsBtn").click();
   await page.locator('#q-11 button[data-a="Y"]').focus();
   await page.keyboard.press("1");
   await expect(page.locator("#q-11 button.on")).toHaveCount(0);
@@ -62,7 +72,7 @@ test("медленная сеть: точная дельта последнег�
   await expect(page.locator("#impact")).not.toContainText("+2 сырых");
   page.on("dialog", (dialog) => dialog.accept());
   await page.locator('#q-4 button[data-a="Y"]').click();
-  await page.locator("#resetBtn").click();
+  await page.locator("#headerTools summary").click(); await page.locator("#resetBtn").click();
   await expect(page.locator("#panel")).toHaveAttribute("aria-busy", "false");
   await expect(page.locator("#progressText")).toHaveText("Ответили 0 из 71");
   await expect(page.locator("#impact")).not.toContainText("Вопрос 4");
@@ -73,6 +83,8 @@ test("сетевая ошибка перехода сохраняет экран
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.route("**/assets/smil-*.js", (route) => route.abort());
+  await page.locator('.test-trigger').click();
+
   await page.locator('[data-test="smil"]').click();
   await expect(page.locator(".router-notice")).toBeVisible();
   await expect(page.locator('[data-test="smol"]')).toHaveAttribute("aria-selected", "true");
@@ -110,11 +122,21 @@ for (const [width, height] of [[320, 640], [390, 844], [844, 390], [768, 1024], 
     await expect(page.locator("#side")).toBeVisible();
     if (width <= 1000) {
       await expect(page.locator('[data-view="table"]')).toBeFocused();
-      const available = await page.evaluate(() => document.querySelector("#side")!.getBoundingClientRect().top - Math.max(0, document.querySelector("#panel")!.getBoundingClientRect().bottom));
-      expect(available).toBeGreaterThan(70);
+      if (width===844 && height===390) {
+        const question=await page.locator('#q-1').boundingBox();
+        const side=await page.locator('#side').boundingBox();
+        expect(question!.x+question!.width).toBeLessThanOrEqual(side!.x);
+        await expect(page.locator('#q-1 .q-text')).toBeInViewport({ratio:1});
+        await expect(page.locator('#q-1 .q-btns')).toBeInViewport({ratio:1});
+      } else {
+        const available = await page.evaluate(() => document.querySelector("#side")!.getBoundingClientRect().top - Math.max(0, document.querySelector("#panel")!.getBoundingClientRect().bottom));
+        expect(available).toBeGreaterThan(70);
+      }
       await page.keyboard.press("Escape");
       await expect(page.locator("#toggleProfile")).toBeFocused();
     }
+    await page.locator('.test-trigger').click();
+
     await page.locator('[data-test="luscher8"]').click();
     await expect(page.locator(".lu-card")).toHaveCount(8);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -146,7 +168,9 @@ test("перенос прогресса файлом и отказ от пост
 test("отключение горячих клавиш работает и при заблокированном хранилище", async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(window, "localStorage", { get() { throw new Error("disabled"); } }));
   await open(page);
-  await page.locator("#shortcutsBtn").click();
+  await page.locator("#headerTools summary").click(); await page.locator("#shortcutsBtn").click();
+  await expect(page.locator('#shortcutsBtn')).toHaveAttribute('aria-pressed','true');
+  await page.locator('#shortcutsBtn').click();
   await page.locator('#q-1 button[data-a="Y"]').focus();
   await page.keyboard.press("1");
   await expect(page.locator("#q-1 button.on")).toHaveCount(0);

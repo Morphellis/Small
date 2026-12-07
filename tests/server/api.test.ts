@@ -39,6 +39,16 @@ describe("опросники", () => {
     }
   });
 
+  test('выбранные пользователем шкалы доступны, неизвестные отклоняются',async () => {
+    const res=await fetch(`${base}/api/questionnaire/smil/keys?scales=3,9`);
+    expect(res.status).toBe(200);
+    const {keys}=await res.json();
+    const scales=new Set(keys.flat().map((k:{scale:string})=>k.scale));
+    expect([...scales].sort()).toEqual(['3','9']);
+    const all=await (await fetch(`${base}/api/questionnaire/smil/keys?scales=${QUESTIONNAIRES.smil.scaleOrder.join(',')}`)).json();
+    for(const n of QUESTIONNAIRES.smil.controlItems ?? []) expect(all.keys[n-1]).toEqual([]);
+    for(const value of ['unknown','L,unknown','']) expect((await fetch(`${base}/api/questionnaire/smil/keys?scales=${value}`)).status).toBe(400);
+  });
   test("ключ отдаётся только по отслеживаемым шкалам", async () => {
     const def = QUESTIONNAIRES.smil;
     const res = await fetch(`${base}/api/questionnaire/smil/keys`);

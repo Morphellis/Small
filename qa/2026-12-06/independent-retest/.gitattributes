@@ -1,0 +1,2 @@
+# Immutable independent QA evidence: preserve exact bytes.
+* -text -diff

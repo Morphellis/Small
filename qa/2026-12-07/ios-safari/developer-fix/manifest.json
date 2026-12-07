@@ -1,0 +1,785 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 25,
+      "sha256": "b5360be22c97ef0c2c912fedd8408f9ea4ba47afc52c8c152a573e43ec59d055"
+    },
+    {
+      "path": "after-dark.png",
+      "bytes": 27932,
+      "sha256": "6ce92b3a6f3580a94b6a78ccf95c46aa1cd721e821805824783761b104f5e3cd"
+    },
+    {
+      "path": "after-light.png",
+      "bytes": 27312,
+      "sha256": "ffd422374869a3b52ddd97e1721958725b57a12056421256ab6d7f588ce9a6bd"
+    },
+    {
+      "path": "after.json",
+      "bytes": 429,
+      "sha256": "84940c3df7ece51eab5882d0cd300794247d8d070667e731e655dce2bb36758b"
+    },
+    {
+      "path": "before-dark.png",
+      "bytes": 27932,
+      "sha256": "6ce92b3a6f3580a94b6a78ccf95c46aa1cd721e821805824783761b104f5e3cd"
+    },
+    {
+      "path": "before-light.png",
+      "bytes": 27312,
+      "sha256": "ffd422374869a3b52ddd97e1721958725b57a12056421256ab6d7f588ce9a6bd"
+    },
+    {
+      "path": "before.json",
+      "bytes": 679,
+      "sha256": "5236f8f441f8744409eeee126bb3eb37e529aa1c246c3967d218ea94c0bf6303"
+    },
+    {
+      "path": "build.log",
+      "bytes": 2276,
+      "sha256": "193264a32a66a7f2609debdad000a53808be6f76cccf4c341fd350f38c2d8270"
+    },
+    {
+      "path": "cross-browser-artifacts/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-study-and-landscape-375x667-dark-chromium/landscape-after.png",
+      "bytes": 25349,
+      "sha256": "ea665e99ea7545f366de700f7c67d3d00e49f42e32067baab8f4a8a0ebf54e5f"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-study-and-landscape-375x667-dark-firefox/landscape-after.png",
+      "bytes": 25828,
+      "sha256": "441744e6f1cc6c4c27ec59d5b1f947b30165f3f76b554fb0312651a7161587ee"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-study-and-landscape-375x667-light-chromium/landscape-after.png",
+      "bytes": 25060,
+      "sha256": "9c9f8dcc889d27dd7ccf5b8978c5c1f409116eaa697ebf84a20c9c9d02572a98"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-study-and-landscape-375x667-light-firefox/landscape-after.png",
+      "bytes": 25357,
+      "sha256": "977f44872464fdc9a3a7b36a6fdb95a149d58e939360b05150071d0a87e48a93"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher-chromium/after.png",
+      "bytes": 32284,
+      "sha256": "93e64c6023a92cb8e8180c35f3847386e7f563c50d8844adcbc3095b1b3ff9e7"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher-firefox/after.png",
+      "bytes": 32854,
+      "sha256": "94268eca21fcfef70d25168f196faea63a5c0bc3719cfe27304030fae62e2be7"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher8-chromium/after.png",
+      "bytes": 35372,
+      "sha256": "8c626fc922895a83d21ae10abe41437bfb2b25ae1a137b412a18027b123a775e"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher8-firefox/after.png",
+      "bytes": 36880,
+      "sha256": "f68db094a306e7500859dcf20605ed982a0a6259eed5a4c6f2bcbc45d8608569"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-mmil-chromium/after.png",
+      "bytes": 28309,
+      "sha256": "19e74e5c26eaa25cceea0dfd43ce62f569abaa2ff02b2a754fd8449bcf17465a"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-mmil-firefox/after.png",
+      "bytes": 25351,
+      "sha256": "40c7b6fee286a79742e248cb3967ee9f63b1609a721a00a6b20973d6be812baf"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-smil-chromium/after.png",
+      "bytes": 29464,
+      "sha256": "1d2d2382b6223d3f2e9b33b52f3722ae730228a19de32bae8cd080cad0f67c8f"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-smil-firefox/after.png",
+      "bytes": 25927,
+      "sha256": "efff8663209d81e56894b441507d22668e73666ae7e25c3573972ce9480e3f7c"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-smol-chromium/after.png",
+      "bytes": 28160,
+      "sha256": "f7579519270d6a03918d8cae392675f420f095e8ade8cea75c40ff7a512cd834"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-dark-smol-firefox/after.png",
+      "bytes": 25539,
+      "sha256": "41d2569b8cd7acdaa16d39a7847b11d1fec807c8e329ce407c4d954940bf7caa"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher-chromium/after.png",
+      "bytes": 31362,
+      "sha256": "76269bdade2e3b2345c32d2fa7172670014449936ca6e1e0964e9268256174c0"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher-firefox/after.png",
+      "bytes": 32339,
+      "sha256": "87b1bdc761d008d3161300075439e05c15d11a920f0cded005ca9e198c131b0c"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher8-chromium/after.png",
+      "bytes": 34300,
+      "sha256": "838c17dcee65d11819fe74d4ce548bb92a510b356f563d6cca251ade7236a68b"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher8-firefox/after.png",
+      "bytes": 36210,
+      "sha256": "e8f0f59b62f27b2ab5cc335b862fcb054a5bd9d90703b421bddcea0f05f8dbfa"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-mmil-chromium/after.png",
+      "bytes": 28053,
+      "sha256": "9a2bd19b0b4100130c013394152f46ca564a01f3baf889a6264cbf798b6db717"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-mmil-firefox/after.png",
+      "bytes": 26045,
+      "sha256": "c20e6d89ff717426d3e62e357d0a53e92289f75220653c20bb3ae5849b22c1fe"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-smil-chromium/after.png",
+      "bytes": 29065,
+      "sha256": "3d4fbb1f54d0676a95cd3b2b2261fb0c38f01d167e52cbeb3644a9758ee5f596"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-smil-firefox/after.png",
+      "bytes": 26636,
+      "sha256": "c32604ae09f2fb2e204d0d4a8272981a931ea1132045d803594bdb6ef1b17218"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-smol-chromium/after.png",
+      "bytes": 27753,
+      "sha256": "a5c620090b16d2d7b90ab8fe3f478a1e9801b472ef5a33dc01426e13482928c1"
+    },
+    {
+      "path": "cross-browser-artifacts/ios-surface-iPhone-viewport-375x667-light-smol-firefox/after.png",
+      "bytes": 26150,
+      "sha256": "7a72802e8bfb62172b542c66d631d905d618f3e9eb9520df6b777035fbad34ce"
+    },
+    {
+      "path": "cross-browser.json",
+      "bytes": 50678,
+      "sha256": "6991d66b79a5b4e13c7cbe0230ffb2f566679bd0980dc2fe02e0eb8f826245fd"
+    },
+    {
+      "path": "cross-browser.log",
+      "bytes": 4363,
+      "sha256": "ff875b9c267bce3c29d1609d6e875e7ca3c1da618a41d2006d403cfd40907187"
+    },
+    {
+      "path": "regression-artifacts/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "regression-artifacts/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-webkit/attachments/csp-negative-control-2f8ba9a54d83552bd8d43acc64e09994ef0a809b.json",
+      "bytes": 237,
+      "sha256": "87531d131b1537f39a6167419fa0d77e62e6d79ebc1188aca1d06f1faf3ed613"
+    },
+    {
+      "path": "regression-artifacts/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-webkit/csp-negative-control.json",
+      "bytes": 237,
+      "sha256": "87531d131b1537f39a6167419fa0d77e62e6d79ebc1188aca1d06f1faf3ed613"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-1b8f1-able-question-smil-375-dark-webkit/AFTER-dark.png",
+      "bytes": 23027,
+      "sha256": "3d5199dbcc17fc74b9f3943003749e4666f6d5e1347a541a5460fbf968067b9e"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-1d68e-able-question-mmil-375-dark-webkit/AFTER-dark.png",
+      "bytes": 23401,
+      "sha256": "fa9bd1417113809c70aa56e129010732c2923e850a6f15fcaecb6aad48d45d7d"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-2564a-ble-question-smil-375-light-webkit/AFTER-light.png",
+      "bytes": 22532,
+      "sha256": "b496f0d97f4fcc6263523864dff2d9efbc89c7dfccb0a928601960d7a6c3e838"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-e58b5-ble-question-mmil-375-light-webkit/AFTER-light.png",
+      "bytes": 23287,
+      "sha256": "4a26630ec22544af948f0f0269b09c7548790ebc464bec25fc5c4024f61941f5"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-e8a05-able-question-smol-375-dark-webkit/AFTER-dark.png",
+      "bytes": 22905,
+      "sha256": "6b66ed093f53362f4db3c35ee2eccf8c2f08e4278c76fede0a1154961d38ff6f"
+    },
+    {
+      "path": "regression-artifacts/mobile-audit-fixes-NFQA-00-f331e-ble-question-smol-375-light-webkit/AFTER-light.png",
+      "bytes": 22450,
+      "sha256": "ff20540618dbeaee55df821d81f5fbb6177d23db058c0394609d37ffab997804"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-after.png",
+      "bytes": 13595,
+      "sha256": "75164b85cf36ab022a6bc5a535fef78b8f8b0fca6dd47135a935a9208190ca04"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-empty-error.png",
+      "bytes": 10968,
+      "sha256": "418c293cb2932e00d761387402b1a4557bd035f140b4e86ccbab3f7687ebf57f"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-focus.png",
+      "bytes": 10815,
+      "sha256": "4749a8c54b65d9fac9ce626a68bf866346bf76898aff8d97ea69e7ec4fff0c0f"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-after.png",
+      "bytes": 14063,
+      "sha256": "ce5e22ee7416045a86d2b74050dface8b9a6330866c4777f848d8d027aadeeff"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-empty-error.png",
+      "bytes": 12885,
+      "sha256": "64b529a03be1a26d46f82a9937cad4c25bac6a87793b32b2e2a8b7ed04d1cd98"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-focus.png",
+      "bytes": 12352,
+      "sha256": "ee8f069b5c61e6559465e9fa37d97e0fe422642099612b3dfe64a37b5e3f1e2d"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-after.png",
+      "bytes": 14621,
+      "sha256": "0c0f5946b54c767964edc439cdb34d1f512bb4581d8e3e32ab0b7e1940a21d8f"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-empty-error.png",
+      "bytes": 11953,
+      "sha256": "cfdac96303f4efd9e84f12556500f31ba75ee0168a00283ac809226a0b2d7a9d"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-focus.png",
+      "bytes": 11785,
+      "sha256": "e696cfdde5dd5e478bca34775dd94fa53907db61834be2c29bf7cc4d48e6e19c"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-after.png",
+      "bytes": 15004,
+      "sha256": "0701b3efece97ec42b5bec39c26ab102cc936eb95a6ed087f4c99771fe3c0b79"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-empty-error.png",
+      "bytes": 13713,
+      "sha256": "412c63bb199b2972eb46067214ed610c72fd768401a0722e992851725653473d"
+    },
+    {
+      "path": "regression-artifacts/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-focus.png",
+      "bytes": 13199,
+      "sha256": "13291e8a5fd88c1ef190bd48e05ceb6e0bd8ad7d9f0ebed944772c85f13fe2b0"
+    },
+    {
+      "path": "regression.json",
+      "bytes": 56673,
+      "sha256": "fd75726da90f7e08e2daf7337a0f21b8a6427e88dc8b26338db3616e2199fcbe"
+    },
+    {
+      "path": "regression.log",
+      "bytes": 2617,
+      "sha256": "ad64952e04df5c809c08fc23f335ed085c5f04a985c4d230d944ece44aaf9c54"
+    },
+    {
+      "path": "results.json",
+      "bytes": 937,
+      "sha256": "488f3d3e2870458bb2763450015c442df6ff24523389700d36f4839085251bcb"
+    },
+    {
+      "path": "RETEST.md",
+      "bytes": 8104,
+      "sha256": "3ed5600fe9166eb3a3670af21fac3e65d2577dc627f19dc3872aa7441757429f"
+    },
+    {
+      "path": "surface-matrix.json",
+      "bytes": 30027,
+      "sha256": "a864bf2eb95b6f4db6c5ba0ab657952db98d878fd05ee3ed1c9a33e282756c6e"
+    },
+    {
+      "path": "targeted-first-artifacts/.last-run.json",
+      "bytes": 145,
+      "sha256": "0db81cf15ad7b1f7fd1da6ff8241fa0cacbf341b31a69d165a5d2f24de1a2239"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-study-and-landscape-375x667-dark-webkit/error-context.md",
+      "bytes": 9747,
+      "sha256": "5c77e059bbcb289aae21dd742595a0389e641a61fd4808dcff99ad20383cdcb5"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-study-and-landscape-375x667-dark-webkit/trace.zip",
+      "bytes": 50344,
+      "sha256": "35a52d36adc19110812a5df1717270236d5d797ddbb8011277b1bbfab626f823"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-study-and-landscape-375x667-light-webkit/error-context.md",
+      "bytes": 9748,
+      "sha256": "888e5852f5b636183f712170a2bb0ec5c8034f05bd04459354cc09233985f744"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-study-and-landscape-375x667-light-webkit/trace.zip",
+      "bytes": 54971,
+      "sha256": "bbd5858de7dd62628c84a73eeafd7557841182d57bb42230c1a4a2d18930bda3"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher-webkit/after.png",
+      "bytes": 30616,
+      "sha256": "b00b3da9ebc715f63163e238b4289093377a957498909c61d8a29824dc474449"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher8-webkit/after.png",
+      "bytes": 34105,
+      "sha256": "25a9dfb330bd7ed63b00e2c60d2be8cb24b37a2d03c260d71eab9ec35ba8c733"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-dark-mmil-webkit/after.png",
+      "bytes": 25399,
+      "sha256": "115a5bd488dc42b0e310e9fcf1a217d8331cb6a77f032bd2b7f5d669b9bf074b"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-dark-smil-webkit/after.png",
+      "bytes": 26106,
+      "sha256": "c899021228f120a072b4e9e5de3cfdf3b5b1c15ae230386ded42b2a5b1df773a"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-dark-smol-webkit/after.png",
+      "bytes": 25242,
+      "sha256": "aec62101d49f4e47cde9c655c1fbcb25872b4c725fc70fb7daf4f1834c20271e"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher-webkit/after.png",
+      "bytes": 30559,
+      "sha256": "817cad95860c4f21aff63ee055520aca1148257a3e5863f9614a19528dda6e9e"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher8-webkit/after.png",
+      "bytes": 33881,
+      "sha256": "dc8d28a08de08f9a5d88e928e739d5b5c11f48fe2f8f78a97d31b51a402a0e3a"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-light-mmil-webkit/after.png",
+      "bytes": 25762,
+      "sha256": "74c229ef3fa8cee8f0a6c2c58b82bfdfc341bfba668ae78a98ccf84bb4934864"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-light-smil-webkit/after.png",
+      "bytes": 26427,
+      "sha256": "c371487e8b9171937d4bf2f9cf5dfcd5ebc829a9585ecd0c62e84218b7098e10"
+    },
+    {
+      "path": "targeted-first-artifacts/ios-surface-iPhone-viewport-375x667-light-smol-webkit/after.png",
+      "bytes": 25327,
+      "sha256": "67876aa2246899b3691e96bf8e2c90dabac2c68ef6f230d3078bf086fa94bf53"
+    },
+    {
+      "path": "targeted-first.json",
+      "bytes": 34503,
+      "sha256": "e5e334dcce0a00a19e010938f1e692a96388a967fa68e92aced626b9dc3dad66"
+    },
+    {
+      "path": "targeted-first.log",
+      "bytes": 7009,
+      "sha256": "5625f989068a01a2fa7846997f76fed4710eaebf7ce07fbf4ba2478c9aaee8bc"
+    },
+    {
+      "path": "typecheck.log",
+      "bytes": 52,
+      "sha256": "f897337933694188d7d812bc5abb5f22632028be4a05c055eaddf533a80fccfd"
+    },
+    {
+      "path": "unit.log",
+      "bytes": 281,
+      "sha256": "57438b1d5e7d3317aa2cf09fc1e0d92086c47459fa7484006c4a7807c135bc96"
+    },
+    {
+      "path": "webkit-artifacts/.last-run.json",
+      "bytes": 45,
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-375x667-dark-webkit/landscape-after.png",
+      "bytes": 23680,
+      "sha256": "db3f12f97787eeb04e9131eb9eb31c9d105c0905d8848a1fb4dc3446cd852850"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-375x667-light-webkit/landscape-after.png",
+      "bytes": 23387,
+      "sha256": "4b97aff25298408047ff817511fe962503ca962c925ec39bcc8506b9dfb60265"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-375x812-dark-webkit/landscape-after.png",
+      "bytes": 26475,
+      "sha256": "ec978cecf56a66ec4f8b10ed35c32835a5bf28720b8afba8ba0a691f5516096b"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-375x812-light-webkit/landscape-after.png",
+      "bytes": 26088,
+      "sha256": "5b42933a23c2fc6213fdc422fabac1395671671c4562b1842ba727ec3ac08220"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-390x844-dark-webkit/landscape-after.png",
+      "bytes": 27693,
+      "sha256": "013b9b7b91af6c4a85136219395ed20e4b6ccc62d9a4e085d744632debc2133d"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-390x844-light-webkit/landscape-after.png",
+      "bytes": 27524,
+      "sha256": "45ab7eb92e5978bba8aec161c1fa26aec6c74fc87fe04cabe31fb5885bf88377"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-393x852-dark-webkit/landscape-after.png",
+      "bytes": 28137,
+      "sha256": "a63be8cb198a1cddd068edf221b6fa828a7e5bd93e130d555362649f35250390"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-393x852-light-webkit/landscape-after.png",
+      "bytes": 27896,
+      "sha256": "94b84674c8a93d39a70ce6f52f8fe69efab4bc64dbff700e1b0f09a8c4bfd90d"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-414x896-dark-webkit/landscape-after.png",
+      "bytes": 32040,
+      "sha256": "8b89796abb906cb857a8892d1652a77e350e8c7b5137861c1683017a87c23b64"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-414x896-light-webkit/landscape-after.png",
+      "bytes": 31770,
+      "sha256": "a803c10f28cf975d5fa1298f81fdeaa9a2e5cec97798821479d4a7ecc13b02dc"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-430x932-dark-webkit/landscape-after.png",
+      "bytes": 32990,
+      "sha256": "098fbdeb00e757a7688675841c7163a886affe21e34a93a19547b3f1edabe0c8"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-study-and-landscape-430x932-light-webkit/landscape-after.png",
+      "bytes": 32825,
+      "sha256": "cb146bd83108caf680bb490c88052293d98e340f044c101aa845089b441fcfdc"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher-webkit/after.png",
+      "bytes": 30616,
+      "sha256": "b00b3da9ebc715f63163e238b4289093377a957498909c61d8a29824dc474449"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-dark-luscher8-webkit/after.png",
+      "bytes": 34080,
+      "sha256": "7ba134c8e185788b57b9c14c0d7780e1a9ff6fa65a27ad62ae7bbaaf08fdc3ab"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-dark-mmil-webkit/after.png",
+      "bytes": 25399,
+      "sha256": "115a5bd488dc42b0e310e9fcf1a217d8331cb6a77f032bd2b7f5d669b9bf074b"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-dark-smil-webkit/after.png",
+      "bytes": 26106,
+      "sha256": "c899021228f120a072b4e9e5de3cfdf3b5b1c15ae230386ded42b2a5b1df773a"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-dark-smol-webkit/after.png",
+      "bytes": 25242,
+      "sha256": "aec62101d49f4e47cde9c655c1fbcb25872b4c725fc70fb7daf4f1834c20271e"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher-webkit/after.png",
+      "bytes": 30559,
+      "sha256": "817cad95860c4f21aff63ee055520aca1148257a3e5863f9614a19528dda6e9e"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-light-luscher8-webkit/after.png",
+      "bytes": 33883,
+      "sha256": "9c0dbb46e4007471ace62142e82ba81049170edbf84a07496a46e32fc6ee7e7b"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-light-mmil-webkit/after.png",
+      "bytes": 25762,
+      "sha256": "74c229ef3fa8cee8f0a6c2c58b82bfdfc341bfba668ae78a98ccf84bb4934864"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-light-smil-webkit/after.png",
+      "bytes": 26427,
+      "sha256": "c371487e8b9171937d4bf2f9cf5dfcd5ebc829a9585ecd0c62e84218b7098e10"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x667-light-smol-webkit/after.png",
+      "bytes": 25327,
+      "sha256": "67876aa2246899b3691e96bf8e2c90dabac2c68ef6f230d3078bf086fa94bf53"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-dark-luscher-webkit/after.png",
+      "bytes": 37050,
+      "sha256": "e66f92bc2d52b181cbc54220cb6fa51bdbb621fc17ee09cec5842fbed2e38999"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-dark-luscher8-webkit/after.png",
+      "bytes": 42783,
+      "sha256": "376d3bc04e359f7ab229545402f6b61a39ce5683341d9047f549abf5a2ebfadb"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-dark-mmil-webkit/after.png",
+      "bytes": 30648,
+      "sha256": "46307a223d4bdb606ec18f07b4e03fd3510e8be2c45736294cee3e50bccda146"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-dark-smil-webkit/after.png",
+      "bytes": 31262,
+      "sha256": "c327223b76eb20664c3f0438236041e49cd9b3764a689cb86900caf02adbd858"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-dark-smol-webkit/after.png",
+      "bytes": 30549,
+      "sha256": "7cb4c422375ead0f4506da32af77c8ef4d48fd55b923acf6cd9352b865018c36"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-light-luscher-webkit/after.png",
+      "bytes": 36986,
+      "sha256": "17502d04cea5d2909ef0dde64c2ec5deaa3bd59bc6fcf304f3266d55c912de70"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-light-luscher8-webkit/after.png",
+      "bytes": 42619,
+      "sha256": "7ecb5ccb166710fae52826dbce7534424d8f4f27f97a17aa21bf3ab1dcf481f6"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-light-mmil-webkit/after.png",
+      "bytes": 31057,
+      "sha256": "eca688e91f8d6a6466382bfffbcc28e919523fe43fcf238fc234b8157f864822"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-light-smil-webkit/after.png",
+      "bytes": 31359,
+      "sha256": "a94f72b9f7d5db996f30c9522fb4b1187cbdc7f1bb17ac0a241b08a82139c0f1"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-375x812-light-smol-webkit/after.png",
+      "bytes": 30624,
+      "sha256": "542937b32f7487a7fcafc6a9a31671a5332a0ca44829d3663e20694110637e08"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-dark-luscher-webkit/after.png",
+      "bytes": 40244,
+      "sha256": "d274eebf896033bb547f57c42d4e4340b8172283430f526e02ab3418013c40eb"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-dark-luscher8-webkit/after.png",
+      "bytes": 45582,
+      "sha256": "29f2b0089b498b697abe324f8f6b308315d427394db163cbb919f0fdf48f3a7c"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-dark-mmil-webkit/after.png",
+      "bytes": 32082,
+      "sha256": "c1d244b1e605c1969fcfeeb65ba808ad23f91da521bbecab5740f082f69e500c"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-dark-smil-webkit/after.png",
+      "bytes": 32425,
+      "sha256": "1196495e2e14c913ccfa62a2cf2191b64e9e03ba6dbed3f76346832ab71888f5"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-dark-smol-webkit/after.png",
+      "bytes": 31408,
+      "sha256": "0f6ca6bb6bf05159efdee5892e0af02fb3d724618cae636e590da5d32ceb15de"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-light-luscher-webkit/after.png",
+      "bytes": 40105,
+      "sha256": "b204fe45a90b45896f6d2783afd4347a3a5cb560dbb03632b56883b688ae3bb2"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-light-luscher8-webkit/after.png",
+      "bytes": 45118,
+      "sha256": "ff9a0774f896cdbb440fef698e717cb23c08f66b89f8ff06c1b83e0ae89c4d92"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-light-mmil-webkit/after.png",
+      "bytes": 32560,
+      "sha256": "953472074a140d11d92c2be281dcb44965a396a9c945521f580b31a5ac908a9e"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-light-smil-webkit/after.png",
+      "bytes": 32450,
+      "sha256": "323b2f5a3e244e6bfc7bfa3a779416b2f280f454ebf5e8730181ee2bfd97deef"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-390x844-light-smol-webkit/after.png",
+      "bytes": 31448,
+      "sha256": "8aa6cb7d4e034baa63286488cf115e7a2eba26c54a1ef3c10a87fd7332e0a268"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-dark-luscher-webkit/after.png",
+      "bytes": 41279,
+      "sha256": "401323d34e96f7dbc3b416bc7fb57515bfd11cdb9d21375aac594f8b610e897c"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-dark-luscher8-webkit/after.png",
+      "bytes": 45811,
+      "sha256": "b96cdec6738962c841620c4dcc090cb04974aa0ad022d9aff8b0a4c050461fed"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-dark-mmil-webkit/after.png",
+      "bytes": 32949,
+      "sha256": "9a304ac4763a4eab7232f85984385b819fc1f415ceadcfd32de872582256e3c6"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-dark-smil-webkit/after.png",
+      "bytes": 32399,
+      "sha256": "d3ec69339de4242534bfaca4d15b3bca27d839eadcdfc638acc6532d519be47a"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-dark-smol-webkit/after.png",
+      "bytes": 31778,
+      "sha256": "9024e285ffa8c7e65ec4c3bcf0f150e4ee9acef848da87647b2b26f09efc43c7"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-light-luscher-webkit/after.png",
+      "bytes": 41155,
+      "sha256": "4f2e95c1315e3fc7be5a39d67d1da1a563d8ee4c5bba518767da86a6aca0a244"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-light-luscher8-webkit/after.png",
+      "bytes": 45403,
+      "sha256": "58b5094360d5b38fda0cb30fbc634356d09375d5bcd1ac3e5d2a33a38a6ed2b0"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-light-mmil-webkit/after.png",
+      "bytes": 33402,
+      "sha256": "4288d2b6e93304a54b5f48c9fe058a03522457bdffeaa5b2933d2d3a793a7550"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-light-smil-webkit/after.png",
+      "bytes": 32455,
+      "sha256": "997f30191668918f6c06dc8b5cafb28cbf30aa008702c68d3c4d4f5a5a269812"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-393x852-light-smol-webkit/after.png",
+      "bytes": 31854,
+      "sha256": "8d03ff68e9146420060bc7e00c89af9467de4f6a3b0729db7b8e16d5f7594743"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-dark-luscher-webkit/after.png",
+      "bytes": 43997,
+      "sha256": "7733fea53b9cc7e768e952dc851b25a882bbee7a77d1652c20b04c02965fe03e"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-dark-luscher8-webkit/after.png",
+      "bytes": 46387,
+      "sha256": "d6bf6f65890e4a0329808b0c14e1e74698126c79d15e5e3d6d0151b8521855a5"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-dark-mmil-webkit/after.png",
+      "bytes": 34917,
+      "sha256": "5f9de5a8cef776a73fc715cd6e21ea9bed94a9c2cfdba53c1e53990df7040949"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-dark-smil-webkit/after.png",
+      "bytes": 34104,
+      "sha256": "6e7ae490319193aea991d08a2b40fe45ebde7653056527659f7e12314e27b4ba"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-dark-smol-webkit/after.png",
+      "bytes": 34295,
+      "sha256": "a022ed389bf8939138f5dc74450e19bd9f808ea3bd6b8643ec3d700c486a6a47"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-light-luscher-webkit/after.png",
+      "bytes": 43644,
+      "sha256": "45928eaab216a4b7ce23c88ac48ea68bd06560c8f76e05eaf2510eb845b3195a"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-light-luscher8-webkit/after.png",
+      "bytes": 45916,
+      "sha256": "ba8e322fec04708d49eeaa2563ce5c631eba203642105408ddf361d1c70b6c31"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-light-mmil-webkit/after.png",
+      "bytes": 35509,
+      "sha256": "c24554b1f0a215cc0435e183b9010086290875fa36d7549243bb2d2842274c05"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-light-smil-webkit/after.png",
+      "bytes": 34032,
+      "sha256": "264d5b0cbb9d9b101bd4ed676b104db2b8fbc4f1de4dbdeca809bddecd2217b9"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-414x896-light-smol-webkit/after.png",
+      "bytes": 34155,
+      "sha256": "9b397e246d102e32d59978a3be1bad5c8e593107dc1c8f5345b6805944509153"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-dark-luscher-webkit/after.png",
+      "bytes": 45054,
+      "sha256": "b55677e552c7ffbf6216856e0648ae29ff8b15fb6af6fd698d7d32a6836c8863"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-dark-luscher8-webkit/after.png",
+      "bytes": 47871,
+      "sha256": "f7d5266ada1f8bee3be20687b96e9a7f5f9ae057a8a235239db58a0f807cd385"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-dark-mmil-webkit/after.png",
+      "bytes": 36024,
+      "sha256": "85974ee65ec5de33dae7d4f1831e5804c0f54ab4f369ca97faf98d2892f60722"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-dark-smil-webkit/after.png",
+      "bytes": 36119,
+      "sha256": "bde3eb5ce9ffeae831320271e63274f2da80ff8a3791d2a9f7a20f4617d71a94"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-dark-smol-webkit/after.png",
+      "bytes": 35518,
+      "sha256": "c4a2bede5e37fa62af5b4d79a5bf8c909272a29c0ac3fc71ab2325ed947224bc"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-light-luscher-webkit/after.png",
+      "bytes": 44657,
+      "sha256": "21561f47c325996d3f1c9d4ed96caccf169a4299359b0ff8615b425c2db9fcd5"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-light-luscher8-webkit/after.png",
+      "bytes": 47214,
+      "sha256": "80a134186bab6d0cc5ca9ca6b6bbbf1208cfd07d9e9cb7037dbffc4de61ef020"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-light-mmil-webkit/after.png",
+      "bytes": 36568,
+      "sha256": "6df26e490ab31f0ce6f7e95f8b705e002369c3bdab1aaef8a0661a9925bc4a09"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-light-smil-webkit/after.png",
+      "bytes": 36034,
+      "sha256": "db5251614a443231ec99d845899c43a07551334b902c36150e92ba13492bf9d1"
+    },
+    {
+      "path": "webkit-artifacts/ios-surface-iPhone-viewport-430x932-light-smol-webkit/after.png",
+      "bytes": 35183,
+      "sha256": "1b9fa6ee6273f5691176e72419b4fd20e8134e189965aa2fad2e5f0d2b0d4f62"
+    },
+    {
+      "path": "webkit.json",
+      "bytes": 129339,
+      "sha256": "733c947f7524ec495cb49c3e6b4886a4b72dc59ff577185f3c9f5910bb884e17"
+    },
+    {
+      "path": "webkit.log",
+      "bytes": 8801,
+      "sha256": "feca753fbe2d4c2d15e3f4b3c233b65c30a8e8e2514f4201218c7b408b449c95"
+    }
+  ]
+}

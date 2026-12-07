@@ -1,0 +1,28 @@
+[
+  {
+    "path": "/",
+    "status": 200
+  },
+  {
+    "path": "/api/health",
+    "status": 200
+  },
+  {
+    "path": "/api/questionnaire/smol/keys",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/questionnaire/smol/score",
+    "valid": true,
+    "status": 200,
+    "tL": 40
+  },
+  {
+    "method": "POST",
+    "path": "/api/questionnaire/smol/score",
+    "valid": false,
+    "status": 400,
+    "error": "ответы не подходят к тесту"
+  }
+]

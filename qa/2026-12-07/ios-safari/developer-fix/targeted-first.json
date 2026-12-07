@@ -1,0 +1,760 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/browser/ios-surface.spec.ts",
+      "--project=webkit",
+      "--grep",
+      "375x667|theme boot",
+      "--reporter=list,json",
+      "--output=qa/2026-12-07/ios-safari/developer-fix/targeted-first-artifacts"
+    ],
+    "configFile": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\playwright.config.ts",
+    "rootDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/targeted-first-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/targeted-first-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/targeted-first-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\targeted-first-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 3,
+    "webServer": {
+      "command": "node dist-server/main.mjs",
+      "url": "http://127.0.0.1:9188/api/health",
+      "env": {
+        "PORT": "9188",
+        "RATE_BURST": "100000",
+        "RATE_PER_SEC": "100000"
+      },
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "ios-surface.spec.ts",
+      "file": "ios-surface.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "iPhone viewport 375x667 light smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3716,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:49.471Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-66b86f570c5822c089ab",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 9017,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:49.458Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-68fc0f96227e862d2aaf",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6563,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:49.472Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-c3319195e040c5586141",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1516,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:53.279Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImxpZ2h0IiwKICAgICJodG1sIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAiYm9keSI6ICJyZ2IoMjQ0LCAyNDYsIDI1MCkiLAogICAgInBhbmVsIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAidGludCI6ICJyZ2IoMjU1LCAyNTUsIDI1NSkiLAogICAgIm1ldGFDb3VudCI6IDEsCiAgICAibWVkaWEiOiAiIiwKICAgICJwb3NpdGlvbiI6ICJzdGlja3kiLAogICAgInRvcCI6IDAsCiAgICAib3ZlcmZsb3ciOiBmYWxzZSwKICAgICJ2aWV3cG9ydCI6ICJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSIKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-cad3b96c3f95b8fe128d",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1511,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:54.812Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-aca6bf0b357a969e95c3",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3465,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:56.128Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-8d06fd7854d975f47c7c",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8847,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:56.339Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-4761d8c2c5849a711539",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6262,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:58.561Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-9ea092ecb9121b663e1c",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1526,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:37:59.612Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImRhcmsiLAogICAgImh0bWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJib2R5IjogInJnYigxNywgMjQsIDM2KSIsCiAgICAicGFuZWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJ0aW50IjogInJnYigyNywgMzYsIDUxKSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-c5d41b47daaa759a45c5",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1487,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:38:01.153Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-95afbbbe6bde558fb872",
+          "file": "ios-surface.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "theme boot without saved preference light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 423,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:38:02.653Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-24999d2c2617cfb95d7d",
+          "file": "ios-surface.spec.ts",
+          "line": 68,
+          "column": 46
+        },
+        {
+          "title": "theme boot without saved preference dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 445,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:38:03.089Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-b3b20498b4cf6e774df0",
+          "file": "ios-surface.spec.ts",
+          "line": 68,
+          "column": 46
+        },
+        {
+          "title": "iPhone study and landscape 375x667 light",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 359,
+                  "error": {
+                    "message": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element",
+                    "stack": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element\n    at surface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:7:15)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:17:19\n    at expectSurface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:16:3)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:79:3",
+                    "location": {
+                      "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                      "column": 15,
+                      "line": 7
+                    },
+                    "snippet": "   5 |\n   6 | async function surface(page:Page){\n>  7 |   return page.evaluate(()=>{\n     |               ^\n   8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;\n   9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name=\"theme-color\"]')];\n  10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                        "column": 15,
+                        "line": 7
+                      },
+                      "message": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element\n\n   5 |\n   6 | async function surface(page:Page){\n>  7 |   return page.evaluate(()=>{\n     |               ^\n   8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;\n   9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name=\"theme-color\"]')];\n  10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';\n    at surface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:7:15)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:17:19\n    at expectSurface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:16:3)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:79:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:38:03.550Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\targeted-first-artifacts\\ios-surface-iPhone-study-and-landscape-375x667-light-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\targeted-first-artifacts\\ios-surface-iPhone-study-and-landscape-375x667-light-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                    "column": 15,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "39288e394511471d3889-62e179823f9e7af3a317",
+          "file": "ios-surface.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "iPhone study and landscape 375x667 dark",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 419,
+                  "error": {
+                    "message": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element",
+                    "stack": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element\n    at surface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:7:15)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:17:19\n    at expectSurface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:16:3)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:79:3",
+                    "location": {
+                      "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                      "column": 15,
+                      "line": 7
+                    },
+                    "snippet": "   5 |\n   6 | async function surface(page:Page){\n>  7 |   return page.evaluate(()=>{\n     |               ^\n   8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;\n   9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name=\"theme-color\"]')];\n  10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                        "column": 15,
+                        "line": 7
+                      },
+                      "message": "Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element\n\n   5 |\n   6 | async function surface(page:Page){\n>  7 |   return page.evaluate(()=>{\n     |               ^\n   8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;\n   9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name=\"theme-color\"]')];\n  10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';\n    at surface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:7:15)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:17:19\n    at expectSurface (C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:16:3)\n    at C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts:79:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:38:04.517Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\targeted-first-artifacts\\ios-surface-iPhone-study-and-landscape-375x667-dark-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\targeted-first-artifacts\\ios-surface-iPhone-study-and-landscape-375x667-dark-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser\\ios-surface.spec.ts",
+                    "column": 15,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "39288e394511471d3889-d58eab3192f5b7a0556c",
+          "file": "ios-surface.spec.ts",
+          "line": 74,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T17:37:48.742Z",
+    "duration": 16670.313,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

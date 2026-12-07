@@ -1,4 +1,7 @@
-import { expect, test } from "@playwright/test";
+import {acceptScalePicker} from './fixtures';
+import { expect, test } from "./fixtures";
+import {createServer} from 'node:http';
+import {writeFile} from 'node:fs/promises';
 
 const key = "smol-trainer-v1";
 const start = async (page: import("@playwright/test").Page) => {
@@ -9,13 +12,18 @@ const start = async (page: import("@playwright/test").Page) => {
 test("вторая вкладка не перезаписывает ответы первой, собственные ответы доступны в файле", async ({ page, context }) => {
   await start(page);
   const other = await context.newPage();
+  await acceptScalePicker(other);
   await start(other);
   await page.locator('#q-1 button[data-a="N"]').click();
   await expect.poll(() => page.evaluate((key) => JSON.parse(localStorage.getItem(key) ?? "null")?.answers[0], key)).toBe("N");
   await expect(other.locator(".storage-notice")).toContainText("другой вкладке");
   await other.locator('#q-2 button[data-a="Y"]').click();
+  await other.locator('.test-trigger').click();
+
   await other.locator('[data-test="smil"]').click(); // dispose тоже не должен затереть чужую запись
   await expect(other.locator('[data-test="smil"]')).toHaveAttribute("aria-selected", "true");
+  await other.locator('.test-trigger').click();
+
   await other.locator('[data-test="smol"]').click();
   await expect(other.locator('#q-2 button[data-a="Y"]')).toHaveAttribute("aria-pressed", "true");
   const downloaded = other.waitForEvent("download");
@@ -32,6 +40,7 @@ test("вторая вкладка не перезаписывает ответы
 test("одновременные сохранения сериализованы между вкладками", async ({ page, context }) => {
   await start(page);
   const other = await context.newPage();
+  await acceptScalePicker(other);
   await start(other);
   await Promise.all([page.locator('#q-1 button[data-a="N"]').click(), other.locator('#q-2 button[data-a="Y"]').click()]);
   // Немедленно запрашиваем запись в обеих вкладках, не полагаясь на задержку idle callback.
@@ -101,14 +110,52 @@ test("повреждённый импорт отклоняется до подт
   await expect(page.locator("#progressText")).toHaveText("Ответили 1 из 71");
 });
 
-test("CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты", async ({ page, baseURL }) => {
+test("CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты", async ({ page, baseURL, browserName }, testInfo) => {
   const response = await page.request.get("/");
   expect(response.headers()["content-security-policy"]).toContain("frame-ancestors 'self' https://web.telegram.org https://*.web.telegram.org");
   expect(response.headers()["x-frame-options"]).toBeUndefined();
-  await page.route("**/acceptance-frame", (route) => route.fulfill({ contentType: "text/html", body: `<iframe title="trainer" src="${baseURL}/#smol"></iframe>` }));
+  const frameHtml=`<!doctype html><iframe title="trainer" src="${baseURL}/#smol"></iframe>`;
+  await page.route(`${baseURL}/acceptance-frame`, (route) => route.fulfill({ contentType: "text/html", body: frameHtml }));
+  const scoreRequests:string[]=[];
+  const consoleErrors:string[]=[];
+  const cspIssues:unknown[]=[];
+  // Chromium reports frame-ancestor violations in DevTools Issues rather than console.
+  const cdp=browserName==='chromium' ? await page.context().newCDPSession(page) : null;
+  if(cdp){cdp.on('Audits.issueAdded',event=>cspIssues.push(event.issue));await cdp.send('Audits.enable');}
+  page.on('request',request=>{
+    if(request.method()==='POST' && request.url().endsWith('/api/questionnaire/smol/score')) scoreRequests.push(request.url());
+  });
+  page.on('console',message=>{if(message.type()==='error') consoleErrors.push(message.text());});
   await page.goto("/acceptance-frame");
   await expect(page.frameLocator('iframe').locator("#progressText")).toHaveText("Ответили 0 из 71");
-  // Другой origin не входит в frame-ancestors.
-  await page.goto(baseURL!.replace("127.0.0.1", "localhost") + "/acceptance-frame");
-  await expect(page.frameLocator('iframe').locator("#progressText")).toHaveCount(0);
+  await expect(page.frameLocator('iframe').locator('#panel')).toHaveAttribute('aria-busy','false');
+  const allowedRequests=scoreRequests.length;
+  expect(allowedRequests).toBeGreaterThan(0);
+  // A real second loopback origin avoids synthetic responses being classified as
+  // unknown address space and blocked by Chromium's Local Network Access first.
+  const foreignParent=createServer((_req,res)=>res.writeHead(200,{'Content-Type':'text/html'}).end(frameHtml));
+  await new Promise<void>(resolve=>foreignParent.listen(0,'127.0.0.1',resolve));
+  const foreignPort=(foreignParent.address() as {port:number}).port;
+  try {
+  await page.goto(`http://127.0.0.1:${foreignPort}/acceptance-frame`);
+  await expect.poll(()=>cdp
+    ? cspIssues.some(issue=>/frame-ancestors/i.test(JSON.stringify(issue)) && /ContentSecurityPolicyIssue/.test(JSON.stringify(issue)))
+    : consoleErrors.some(message=>/frame-ancestors/i.test(message) && /block|refus|violat/i.test(message))
+  ).toBe(true);
+  await expect(page.locator('iframe')).toHaveCount(1);
+  // Firefox keeps an inaccessible blocked browsing context. Traversing its FrameLocator
+  // waits for an executable document forever; assert the actual CSP refusal instead.
+  expect(scoreRequests).toHaveLength(allowedRequests);
+  const proofPath=testInfo.outputPath('csp-negative-control.json');
+  await writeFile(proofPath,JSON.stringify({allowedRequests,blockedRequests:scoreRequests.length-allowedRequests,consoleErrors,cspIssues},null,2));
+  await testInfo.attach('csp-negative-control',{path:proofPath,contentType:'application/json'});
+  // Positive control again: failure to run the blocked application was not a server outage.
+  await page.goto('/acceptance-frame');
+  await expect(page.frameLocator('iframe').locator('#panel')).toHaveAttribute('aria-busy','false');
+  await expect(page.frameLocator('iframe').locator('#progressText')).toHaveText('Ответили 0 из 71');
+  expect(scoreRequests.length).toBeGreaterThan(allowedRequests);
+  } finally {
+    foreignParent.closeAllConnections();
+    await new Promise<void>((resolve,reject)=>foreignParent.close(error=>error?reject(error):resolve()));
+  }
 });

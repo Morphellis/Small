@@ -1,0 +1,64 @@
+{
+  "sourceFix": "0ba4bc6",
+  "smokeFix": "ec6e9aa",
+  "testRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+  "status": "READY_FOR_RETEST",
+  "unit": {
+    "passed": 172,
+    "files": 17
+  },
+  "browserFull": {
+    "startTime": "2026-12-07T17:01:47.287Z",
+    "duration": 1364214.7010000001,
+    "expected": 737,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "strengthenedScenarios": {
+    "startTime": "2026-12-07T17:25:14.602Z",
+    "duration": 150210.271,
+    "expected": 30,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "smoke": {
+    "widths": [
+      320,
+      390,
+      1440
+    ],
+    "pass": 1104,
+    "fail": 0,
+    "pageErrors": 0
+  },
+  "buildIntegrity": {
+    "files": 25,
+    "changed": [],
+    "unchanged": true
+  },
+  "keyLoading": {
+    "pass": 9,
+    "engines": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ]
+  },
+  "realInitialRecovery": {
+    "pass": 3,
+    "profileAnswered": 1
+  },
+  "push": false,
+  "deploy": false,
+  "notRun": [
+    "physical Android/iOS",
+    "native Telegram WebView",
+    "system zoom/screen reader",
+    "load testing",
+    "full security/clinical validation",
+    "Docker (CLI unavailable)",
+    "production Worker runtime"
+  ]
+}

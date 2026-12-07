@@ -1,0 +1,13 @@
+
+> mmpi-trainer@2.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 C:/Users/latal/.codex/worktrees/qa-retest-0612/Small-trainer
+
+
+ Test Files  16 passed (16)
+      Tests  142 passed (142)
+   Start at  15:38:39
+   Duration  1.11s (transform 64%, tests 20%, import 13%, worker 2%)
+

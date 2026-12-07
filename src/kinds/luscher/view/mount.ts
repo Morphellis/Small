@@ -32,7 +32,7 @@ function layoutHtml(ctx: AppContext): string {
     below: `<div class="lu-progress" id="luProgress"></div>`
   });
   return `${header}
-  <main class="wrap lu-main" id="testContent" role="tabpanel" aria-labelledby="test-tab-${ctx.currentId}">
+  <main class="wrap lu-main" id="testContent" aria-labelledby="test-trigger">
     <div class="lu-left">
       <details class="lu-guide" id="luGuide"></details>
       <section class="lu-stage" id="luStage" aria-live="polite"></section>

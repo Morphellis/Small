@@ -1,0 +1,274 @@
+[
+  {
+    "name": "chromium",
+    "width": 375,
+    "height": 667,
+    "route": "smol",
+    "m": {
+      "text": "В последние годы Ваше самочувствие было в основном хорошим.",
+      "rect": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 281.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 281.390625,
+        "left": 0
+      },
+      "scrollY": 7414
+    }
+  },
+  {
+    "name": "chromium",
+    "width": 375,
+    "height": 667,
+    "route": "luscher8",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 156.46875,
+        "top": 0,
+        "right": 375,
+        "bottom": 156.46875,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "chromium",
+    "width": 375,
+    "height": 667,
+    "route": "luscher",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 156.46875,
+        "top": 0,
+        "right": 375,
+        "bottom": 156.46875,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "height": 844,
+    "route": "smol",
+    "m": {
+      "text": "В последние годы Ваше самочувствие было в основном хорошим.",
+      "rect": {
+        "x": 35,
+        "y": 330.671875,
+        "width": 320,
+        "height": 54.375,
+        "top": 330.671875,
+        "right": 355,
+        "bottom": 385.046875,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 281.390625,
+        "top": 0,
+        "right": 390,
+        "bottom": 281.390625,
+        "left": 0
+      },
+      "scrollY": 7190
+    }
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "height": 844,
+    "route": "luscher8",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 156.46875,
+        "top": 0,
+        "right": 390,
+        "bottom": 156.46875,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "height": 844,
+    "route": "luscher",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 156.46875,
+        "top": 0,
+        "right": 390,
+        "bottom": 156.46875,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 375,
+    "height": 667,
+    "route": "smol",
+    "m": {
+      "text": "В последние годы Ваше самочувствие было в основном хорошим.",
+      "rect": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 282.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 282.390625,
+        "left": 0
+      },
+      "scrollY": 7415
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 375,
+    "height": 667,
+    "route": "luscher8",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 156.8125,
+        "top": 0,
+        "right": 375,
+        "bottom": 156.8125,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 375,
+    "height": 667,
+    "route": "luscher",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 156.8125,
+        "top": 0,
+        "right": 375,
+        "bottom": 156.8125,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "route": "smol",
+    "m": {
+      "text": "В последние годы Ваше самочувствие было в основном хорошим.",
+      "rect": {
+        "x": 35,
+        "y": 329.671875,
+        "width": 320,
+        "height": 54.375,
+        "top": 329.671875,
+        "right": 355,
+        "bottom": 384.046875,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 282.390625,
+        "top": 0,
+        "right": 390,
+        "bottom": 282.390625,
+        "left": 0
+      },
+      "scrollY": 7192
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "route": "luscher8",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 156.8125,
+        "top": 0,
+        "right": 390,
+        "bottom": 156.8125,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "route": "luscher",
+    "m": {
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 156.8125,
+        "top": 0,
+        "right": 390,
+        "bottom": 156.8125,
+        "left": 0
+      },
+      "scrollY": 0
+    }
+  }
+]

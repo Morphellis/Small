@@ -1,0 +1,218 @@
+[
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 209.85000610351562,
+      "textTop": 236.75,
+      "textBottom": 263.9499969482422,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 215.35000610351562,
+      "textTop": 231.9499969482422,
+      "textBottom": 286.3500061035156,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 89.04998779296875,
+      "textTop": 357.95001220703125,
+      "textBottom": 385.15000915527344,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    },
+    "after": {
+      "buttonOffset": 116.25,
+      "textTop": 330.45001220703125,
+      "textBottom": 384.8500213623047,
+      "panelBottom": 150.39999389648438
+    }
+  }
+]

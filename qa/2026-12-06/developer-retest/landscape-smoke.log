@@ -1,0 +1,33 @@
+[WebServer] (node:15620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 3 workers
+
+(node:20260) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:9480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › tests\browser\regressions.spec.ts:104:3 › адаптивность и доступность шкал 844×390 (1.7s)
+  ok 2 [webkit] › tests\browser\regressions.spec.ts:104:3 › адаптивность и доступность шкал 844×390 (2.6s)
+  x  1 [firefox] › tests\browser\regressions.spec.ts:104:3 › адаптивность и доступность шкал 844×390 (4.5s)
+
+
+  1) [firefox] › tests\browser\regressions.spec.ts:104:3 › адаптивность и доступность шкал 844×390 ─
+
+    Error: browserContext.close: Protocol error (Browser.removeBrowserContext): can't access property "_maybeDontRestoreTabs", this[#windows][aWindow.__SSi] is undefined
+
+    Error Context: qa\2026-12-06\developer-retest\landscape-smoke\regressions-адаптивность-и-доступность-шкал-844×390-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\landscape-smoke\regressions-адаптивность-и-доступность-шкал-844×390-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\landscape-smoke\regressions-адаптивность-и-доступность-шкал-844×390-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [firefox] › tests\browser\regressions.spec.ts:104:3 › адаптивность и доступность шкал 844×390 ──
+  2 passed (9.2s)

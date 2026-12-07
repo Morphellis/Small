@@ -1,0 +1,100 @@
+[
+  {
+    "name": "chromium",
+    "before": {
+      "text": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 150.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 150.390625,
+        "left": 0
+      },
+      "scrollY": 7283
+    },
+    "after": {
+      "text": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 150.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 150.390625,
+        "left": 0
+      },
+      "scrollY": 7283
+    }
+  },
+  {
+    "name": "webkit",
+    "before": {
+      "text": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 150.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 150.390625,
+        "left": 0
+      },
+      "scrollY": 7283
+    },
+    "after": {
+      "text": {
+        "x": 35,
+        "y": 242.609375,
+        "width": 305,
+        "height": 54.375,
+        "top": 242.609375,
+        "right": 340,
+        "bottom": 296.984375,
+        "left": 35
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 150.390625,
+        "top": 0,
+        "right": 375,
+        "bottom": 150.390625,
+        "left": 0
+      },
+      "scrollY": 7283
+    }
+  }
+]

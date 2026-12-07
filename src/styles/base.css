@@ -80,7 +80,8 @@
 
 [hidden] { display: none !important; }
 
-html { -webkit-text-size-adjust: 100%; }
+/* Safari extends the root background into browser insets; match the opaque header. */
+html { -webkit-text-size-adjust: 100%; background-color:var(--surface); }
 
 body {
   margin: 0;

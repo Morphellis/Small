@@ -1,0 +1,40 @@
+{
+  "commit": "432e914e0984aa52c82dfea514abe71f1857f401",
+  "status": "READY_FOR_RETEST",
+  "nativeSafari": "NOT_RUN",
+  "nativeIssue": "USER_REPORTED; root cause and actual Safari toolbar behavior remain unconfirmed",
+  "build": "PASS",
+  "typecheck": "PASS",
+  "unit": {
+    "passed": 172,
+    "files": 17
+  },
+  "runs": {
+    "webkit": {
+      "startTime": "2026-12-07T17:38:30.479Z",
+      "duration": 96334.547,
+      "expected": 74,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "crossBrowser": {
+      "startTime": "2026-12-07T17:40:12.894Z",
+      "duration": 32109.296000000002,
+      "expected": 28,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "regression": {
+      "startTime": "2026-12-07T17:41:21.121Z",
+      "duration": 44210.727999999996,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "push": false,
+  "deploy": false
+}

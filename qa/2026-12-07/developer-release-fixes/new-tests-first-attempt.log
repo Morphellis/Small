@@ -1,0 +1,385 @@
+[WebServer] (node:20060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 3 workers
+
+(node:1464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   1 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 light (8.3s)
+  x   2 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 light (8.3s)
+  x   3 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 dark (8.4s)
+(node:2232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   4 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 dark (8.3s)
+  x   5 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 light (8.3s)
+  x   6 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 dark (8.3s)
+(node:20500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [chromium] › tests\browser\release-review.spec.ts:56:1 › smol empty guidance is neutral and updates 375 (1.1s)
+  ok 10 [chromium] › tests\browser\release-review.spec.ts:56:1 › smol empty guidance is neutral and updates 390 (851ms)
+  ok 11 [chromium] › tests\browser\release-review.spec.ts:56:1 › smil empty guidance is neutral and updates 375 (2.4s)
+  ok 12 [chromium] › tests\browser\release-review.spec.ts:56:1 › smil empty guidance is neutral and updates 390 (2.2s)
+  x  13 [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 375 (1.9s)
+  x   7 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 light (8.8s)
+  x   8 [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 dark (8.8s)
+(node:17640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  14 [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 390 (1.9s)
+
+
+  1) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 light 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=F] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=F] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=F] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal error" aria-controls="goal-explanation" title="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате." aria-label="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-F-b63c4-ouch-explanations-375-light-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-F-b63c4-ouch-explanations-375-light-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-F-b63c4-ouch-explanations-375-light-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 dark 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=F] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=F] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=F] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal error" aria-controls="goal-explanation" title="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате." aria-label="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-F-9f430-touch-explanations-375-dark-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-F-9f430-touch-explanations-375-dark-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-F-9f430-touch-explanations-375-dark-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 light 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=F] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=F] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=F] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal error" aria-controls="goal-explanation" title="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате." aria-label="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-F-038d6-ouch-explanations-390-light-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-F-038d6-ouch-explanations-390-light-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-F-038d6-ouch-explanations-390-light-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 dark 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=F] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=F] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=F] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal error" aria-controls="goal-explanation" title="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате." aria-label="Достоверность: выше учебной границы 75 Т. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-F-6c7af-touch-explanations-390-dark-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-F-6c7af-touch-explanations-390-dark-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-F-6c7af-touch-explanations-390-dark-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 light 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=L] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=L] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=L] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal warning" aria-controls="goal-explanation" title="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате." aria-label="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-L-39183-ouch-explanations-375-light-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-L-39183-ouch-explanations-375-light-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-L-39183-ouch-explanations-375-light-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 dark 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=L] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=L] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=L] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal warning" aria-controls="goal-explanation" title="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате." aria-label="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-L-3f9cb-touch-explanations-375-dark-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-L-3f9cb-touch-explanations-375-dark-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-L-3f9cb-touch-explanations-375-dark-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 light 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=L] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=L] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=L] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal warning" aria-controls="goal-explanation" title="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате." aria-label="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-L-cf71a-ouch-explanations-390-light-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-L-cf71a-ouch-explanations-390-light-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-L-cf71a-ouch-explanations-390-light-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 dark 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator:  locator('#scoreBody tr[data-s=L] .scale-goal')
+    Expected: focused
+    Received: inactive
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeFocused" locator('#scoreBody tr[data-s=L] .scale-goal') with timeout 5000ms
+      - waiting for locator('#scoreBody tr[data-s=L] .scale-goal')
+        9 × locator resolved to <button type="button" aria-expanded="false" class="scale-goal warning" aria-controls="goal-explanation" title="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате." aria-label="Ложь: выше учебного диапазона, до 75 Т включительно. Достоверность профиля указана в общем результате.">…</button>
+          - unexpected value "inactive"
+
+
+      36 |     await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+      37 |     await mark.press('Enter');await expect(tip).toBeVisible();
+    > 38 |     await page.keyboard.press('Escape');await expect(tip).toBeHidden();await expect(mark).toBeFocused();
+         |                                                                                           ^
+      39 |   }
+      40 |   await page.locator('#sideClose').click();
+      41 |   // Both replacement and removal are calculated by the real API, not route.fulfill.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:38:91
+
+    Error Context: test-results\release-review-real-SMIL-L-e34e9-touch-explanations-390-dark-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-real-SMIL-L-e34e9-touch-explanations-390-dark-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-real-SMIL-L-e34e9-touch-explanations-390-dark-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 375 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      71 |   const all=await(await request.get(`/api/questionnaire/${id}/keys`)).json();
+      72 |   const changed=data.keys.findIndex((k:unknown[],i:number)=>!k.length&&all.keys[i].length);
+    > 73 |   expect(changed).toBeGreaterThanOrEqual(0);
+         |                   ^
+      74 |   await expect(page.locator(`#q-${changed+1} .q-key`)).not.toHaveClass(/is-empty/);
+      75 |   await expect(page.locator(`#q-${changed+1} .q-key .tag`).first()).toContainText('ответьте');
+      76 | });
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:73:19
+
+    Error Context: test-results\release-review-mmil-empty--e6c1a--is-neutral-and-updates-375-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-mmil-empty--e6c1a--is-neutral-and-updates-375-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-mmil-empty--e6c1a--is-neutral-and-updates-375-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 390 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      71 |   const all=await(await request.get(`/api/questionnaire/${id}/keys`)).json();
+      72 |   const changed=data.keys.findIndex((k:unknown[],i:number)=>!k.length&&all.keys[i].length);
+    > 73 |   expect(changed).toBeGreaterThanOrEqual(0);
+         |                   ^
+      74 |   await expect(page.locator(`#q-${changed+1} .q-key`)).not.toHaveClass(/is-empty/);
+      75 |   await expect(page.locator(`#q-${changed+1} .q-key .tag`).first()).toContainText('ответьте');
+      76 | });
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\release-review.spec.ts:73:19
+
+    Error Context: test-results\release-review-mmil-empty--edf55--is-neutral-and-updates-390-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-review-mmil-empty--edf55--is-neutral-and-updates-390-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-review-mmil-empty--edf55--is-neutral-and-updates-390-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10 failed
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 light 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 375 dark 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 light 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL F profile, touch explanations 390 dark 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 light 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 375 dark 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 light 
+    [chromium] › tests\browser\release-review.spec.ts:5:1 › real SMIL L profile, touch explanations 390 dark 
+    [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 375 
+    [chromium] › tests\browser\release-review.spec.ts:56:1 › mmil empty guidance is neutral and updates 390 
+  4 passed (30.8s)

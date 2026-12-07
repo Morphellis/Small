@@ -1,0 +1,68 @@
+[
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'chromium',
+    colorScheme: 'light',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  },
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'chromium',
+    colorScheme: 'dark',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  },
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'firefox',
+    colorScheme: 'light',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  },
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'firefox',
+    colorScheme: 'dark',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  },
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'webkit',
+    colorScheme: 'light',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  },
+  {
+    case: 'NFQA-001 enlarged regression',
+    browser: 'webkit',
+    colorScheme: 'dark',
+    metrics: {
+      height: 904,
+      scrollHeight: 904,
+      formOverflow: 'auto',
+      active: '<input type="checkbox" value="L" name="scale">'
+    }
+  }
+]

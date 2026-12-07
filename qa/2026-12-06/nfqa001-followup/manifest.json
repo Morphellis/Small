@@ -1,0 +1,1317 @@
+{
+  "counts": {
+    "chromium": {
+      "pass": 158,
+      "fail": 0,
+      "skip": 0
+    },
+    "firefox": {
+      "pass": 157,
+      "fail": 0,
+      "skip": 1
+    },
+    "webkit": {
+      "pass": 158,
+      "fail": 0,
+      "skip": 0
+    }
+  },
+  "proof": [
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--chromium/actions.json",
+      "sha256": "31ab4b722c44d03e9bd930d7c9e8f72d52168fe0a89f849d529a63678e177785"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--chromium/measurements.json",
+      "sha256": "6ea7f297c76246b807df0928cf8de6ec643d8d349164f7dcab6a5e57c4736bd4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--firefox/actions.json",
+      "sha256": "5094a7dedc4582a055166d7bf4ba8758dc1ed2c2f6c64f97a603fecf077e9c10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--firefox/measurements.json",
+      "sha256": "6ea7f297c76246b807df0928cf8de6ec643d8d349164f7dcab6a5e57c4736bd4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--webkit/actions.json",
+      "sha256": "53c2cc335ddaa9cd8936850a3bb96e21ee37f8156bcf274f4ce90052c6bd8232"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-100--webkit/measurements.json",
+      "sha256": "6ea7f297c76246b807df0928cf8de6ec643d8d349164f7dcab6a5e57c4736bd4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--chromium/actions.json",
+      "sha256": "2cdc1779c70ccddb5a8b9e84c04e3451bdd980a407a6cf33999ea0f938b8ba96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--chromium/measurements.json",
+      "sha256": "b287f45167830af25223741ae7d4951507ccd10f70014d79270b284a5cfe1126"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--firefox/actions.json",
+      "sha256": "a410feb67a3fd5971dcc982ee3fcb96f538e81a165bd929ea0eb71975a6e64be"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--firefox/measurements.json",
+      "sha256": "b287f45167830af25223741ae7d4951507ccd10f70014d79270b284a5cfe1126"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--webkit/actions.json",
+      "sha256": "2cdc1779c70ccddb5a8b9e84c04e3451bdd980a407a6cf33999ea0f938b8ba96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-dark-200--webkit/measurements.json",
+      "sha256": "b287f45167830af25223741ae7d4951507ccd10f70014d79270b284a5cfe1126"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--chromium/actions.json",
+      "sha256": "31ab4b722c44d03e9bd930d7c9e8f72d52168fe0a89f849d529a63678e177785"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--chromium/measurements.json",
+      "sha256": "7504e6601089ad78ce523f626b0fd74e1eb1eeb31cb95e4c1d25fdce11aa265a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--firefox/actions.json",
+      "sha256": "5094a7dedc4582a055166d7bf4ba8758dc1ed2c2f6c64f97a603fecf077e9c10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--firefox/measurements.json",
+      "sha256": "7504e6601089ad78ce523f626b0fd74e1eb1eeb31cb95e4c1d25fdce11aa265a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--webkit/actions.json",
+      "sha256": "53c2cc335ddaa9cd8936850a3bb96e21ee37f8156bcf274f4ce90052c6bd8232"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-100--webkit/measurements.json",
+      "sha256": "7504e6601089ad78ce523f626b0fd74e1eb1eeb31cb95e4c1d25fdce11aa265a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--chromium/actions.json",
+      "sha256": "2cdc1779c70ccddb5a8b9e84c04e3451bdd980a407a6cf33999ea0f938b8ba96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--chromium/measurements.json",
+      "sha256": "de541c075135d3c47201b5568fb88e24ebe0222f90d13b0586218ed876f4b579"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--firefox/actions.json",
+      "sha256": "a410feb67a3fd5971dcc982ee3fcb96f538e81a165bd929ea0eb71975a6e64be"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--firefox/measurements.json",
+      "sha256": "de541c075135d3c47201b5568fb88e24ebe0222f90d13b0586218ed876f4b579"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--webkit/actions.json",
+      "sha256": "2cdc1779c70ccddb5a8b9e84c04e3451bdd980a407a6cf33999ea0f938b8ba96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-1440×900-light-200--webkit/measurements.json",
+      "sha256": "de541c075135d3c47201b5568fb88e24ebe0222f90d13b0586218ed876f4b579"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--chromium/actions.json",
+      "sha256": "ce2bd73ede7e21f53bc62be999d8eb874481234c624ca27f4f4ec7518f4368b0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--chromium/measurements.json",
+      "sha256": "ea2d0134beb1874dad3315f5193f519510220d6f59ba4e5619018a0c279eef6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--firefox/actions.json",
+      "sha256": "b1ec91018ceca328900fabf1dcd4ce37303c7a74b27e8b10e354a9cd9dcfd2f6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--firefox/measurements.json",
+      "sha256": "ea2d0134beb1874dad3315f5193f519510220d6f59ba4e5619018a0c279eef6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--webkit/actions.json",
+      "sha256": "24725fd1c860cf9a1fdc177f6a3b98b41ff1022c71317158f86a9bb77f4fe6be"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-100--webkit/measurements.json",
+      "sha256": "ea2d0134beb1874dad3315f5193f519510220d6f59ba4e5619018a0c279eef6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--chromium/actions.json",
+      "sha256": "913773186448e71e63330b28b9a7ec4fa363940e06195e57d8349cb5d43e72a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--chromium/measurements.json",
+      "sha256": "fa6250dedf4366d18528cd63cade9cff3d63fc8498889336ab35744dadcd16fa"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--firefox/actions.json",
+      "sha256": "070f1ef1c524796268b4dedfe66f8331d277da5b41407148fb6da9ab2fa999e0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--firefox/measurements.json",
+      "sha256": "fa6250dedf4366d18528cd63cade9cff3d63fc8498889336ab35744dadcd16fa"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--webkit/actions.json",
+      "sha256": "913773186448e71e63330b28b9a7ec4fa363940e06195e57d8349cb5d43e72a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-dark-200--webkit/measurements.json",
+      "sha256": "fa6250dedf4366d18528cd63cade9cff3d63fc8498889336ab35744dadcd16fa"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--chromium/actions.json",
+      "sha256": "ce2bd73ede7e21f53bc62be999d8eb874481234c624ca27f4f4ec7518f4368b0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--chromium/measurements.json",
+      "sha256": "e55f0e72d4ea3cfa856f7ece5e1f5d4069343bafd7a85eb778328ccb567d1b27"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--firefox/actions.json",
+      "sha256": "b1ec91018ceca328900fabf1dcd4ce37303c7a74b27e8b10e354a9cd9dcfd2f6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--firefox/measurements.json",
+      "sha256": "e55f0e72d4ea3cfa856f7ece5e1f5d4069343bafd7a85eb778328ccb567d1b27"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--webkit/actions.json",
+      "sha256": "24725fd1c860cf9a1fdc177f6a3b98b41ff1022c71317158f86a9bb77f4fe6be"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-100--webkit/measurements.json",
+      "sha256": "e55f0e72d4ea3cfa856f7ece5e1f5d4069343bafd7a85eb778328ccb567d1b27"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--chromium/actions.json",
+      "sha256": "913773186448e71e63330b28b9a7ec4fa363940e06195e57d8349cb5d43e72a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--chromium/measurements.json",
+      "sha256": "9a6aa50dd6f309e129890d5038ad4e37c599e91c24e4c27477f4513b3c815def"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--firefox/actions.json",
+      "sha256": "070f1ef1c524796268b4dedfe66f8331d277da5b41407148fb6da9ab2fa999e0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--firefox/measurements.json",
+      "sha256": "9a6aa50dd6f309e129890d5038ad4e37c599e91c24e4c27477f4513b3c815def"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--webkit/actions.json",
+      "sha256": "913773186448e71e63330b28b9a7ec4fa363940e06195e57d8349cb5d43e72a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×320-light-200--webkit/measurements.json",
+      "sha256": "9a6aa50dd6f309e129890d5038ad4e37c599e91c24e4c27477f4513b3c815def"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--chromium/actions.json",
+      "sha256": "d9657866fc591c0c628b20141dc9714967914835508bdbb7824cdd9a3c4ad4f8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--chromium/measurements.json",
+      "sha256": "8e04818eb32739e0d36fe17c2a95faabdacf3de35829cc0b1b869effb156df09"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--firefox/actions.json",
+      "sha256": "64121aa278740df4325f503824196302fc795d5d712b0c013ae9e095bf1017ab"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--firefox/measurements.json",
+      "sha256": "8e04818eb32739e0d36fe17c2a95faabdacf3de35829cc0b1b869effb156df09"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--webkit/actions.json",
+      "sha256": "efb673e45eeb46bbc78aaad3283e796264d70e65c9c2d8ab34d4d17160de953a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-100--webkit/measurements.json",
+      "sha256": "8e04818eb32739e0d36fe17c2a95faabdacf3de35829cc0b1b869effb156df09"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--chromium/actions.json",
+      "sha256": "57bb99202b745f6c826f05cc23ad26248a62850a70d9202b6962374708743308"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--chromium/measurements.json",
+      "sha256": "93b1d4d3488bbe9a34e2777acdd83c4ffa8d10195b438df7e90e02fc95393e2b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--chromium/NFQA-001-boundary.png",
+      "sha256": "a11d4db2d139e8b289dc96d9f1ff529c8c00ab9ed623e6a9dd05be16dfc20a7f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--firefox/actions.json",
+      "sha256": "00cf33b0dcc6b66156f2deb9acaceb85317cac81ab4ef37c35d9a9f6d9db95a7"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--firefox/measurements.json",
+      "sha256": "93b1d4d3488bbe9a34e2777acdd83c4ffa8d10195b438df7e90e02fc95393e2b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--firefox/NFQA-001-boundary.png",
+      "sha256": "57b947aa5a7a148e4efc610c8b5fea03ce42ce6f3603f15f192148ff51c6467c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--webkit/actions.json",
+      "sha256": "57bb99202b745f6c826f05cc23ad26248a62850a70d9202b6962374708743308"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--webkit/measurements.json",
+      "sha256": "93b1d4d3488bbe9a34e2777acdd83c4ffa8d10195b438df7e90e02fc95393e2b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-dark-200--webkit/NFQA-001-boundary.png",
+      "sha256": "d2b1675aa22d1f8163cd0b929b68962173a336ce6396cd81e5b4d0a361765997"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--chromium/actions.json",
+      "sha256": "d9657866fc591c0c628b20141dc9714967914835508bdbb7824cdd9a3c4ad4f8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--chromium/measurements.json",
+      "sha256": "b62c7f5efbd1eade1211fc20d8103a85453de6ef780ff7d01de4ec7da084e338"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--firefox/actions.json",
+      "sha256": "64121aa278740df4325f503824196302fc795d5d712b0c013ae9e095bf1017ab"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--firefox/measurements.json",
+      "sha256": "b62c7f5efbd1eade1211fc20d8103a85453de6ef780ff7d01de4ec7da084e338"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--webkit/actions.json",
+      "sha256": "efb673e45eeb46bbc78aaad3283e796264d70e65c9c2d8ab34d4d17160de953a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-100--webkit/measurements.json",
+      "sha256": "b62c7f5efbd1eade1211fc20d8103a85453de6ef780ff7d01de4ec7da084e338"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--chromium/actions.json",
+      "sha256": "57bb99202b745f6c826f05cc23ad26248a62850a70d9202b6962374708743308"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--chromium/measurements.json",
+      "sha256": "cceca6c892e75402d850bf8bef846210c0096c4de124b880fbd1bc4d23f9a220"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--chromium/NFQA-001-boundary.png",
+      "sha256": "78fa7625e68bfee08ba49da325c619d539070c321362f84d05d4ab315c23f1c5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--firefox/actions.json",
+      "sha256": "00cf33b0dcc6b66156f2deb9acaceb85317cac81ab4ef37c35d9a9f6d9db95a7"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--firefox/measurements.json",
+      "sha256": "cceca6c892e75402d850bf8bef846210c0096c4de124b880fbd1bc4d23f9a220"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--firefox/NFQA-001-boundary.png",
+      "sha256": "b6ee1fef52fa8061b34ddcc7cd92e7786ef9dba7541f13efd31606970b5cf389"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--webkit/actions.json",
+      "sha256": "57bb99202b745f6c826f05cc23ad26248a62850a70d9202b6962374708743308"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--webkit/measurements.json",
+      "sha256": "cceca6c892e75402d850bf8bef846210c0096c4de124b880fbd1bc4d23f9a220"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×400-light-200--webkit/NFQA-001-boundary.png",
+      "sha256": "9756bdccbf28812ebabc22c81a70c1f9fcb9e66f46c4d09c609c8c297a491e07"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--chromium/actions.json",
+      "sha256": "9fea8937f14fba2591902b36b50b7da202a707406c739629bd5fba1c4cfd7348"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--chromium/measurements.json",
+      "sha256": "d32a724560d9e1e72a72ec063007d3e4caca3931168f5014a7278f874a3ad01f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--firefox/actions.json",
+      "sha256": "863df952a8b3cbb32cb2421eb8857ba46afd734feefb36adedbc8c80d2b5d1b2"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--firefox/measurements.json",
+      "sha256": "d32a724560d9e1e72a72ec063007d3e4caca3931168f5014a7278f874a3ad01f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--webkit/actions.json",
+      "sha256": "a15903a21ed1b4c477188122b74baf601473920e6f19a2934fc134eb311f1555"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-100--webkit/measurements.json",
+      "sha256": "d32a724560d9e1e72a72ec063007d3e4caca3931168f5014a7278f874a3ad01f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--chromium/actions.json",
+      "sha256": "7fcd49c47c77defef7f7ec5acd83203afe87af98fa6afb067cacd6cd15265e0c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--chromium/measurements.json",
+      "sha256": "83c34d69d68f41012d0e04059cbab0a4f52279a6e45372fdcf02dc61dee2e4ef"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--chromium/NFQA-001-boundary.png",
+      "sha256": "0b83aa5b24600f5c642d317fddd2462a3fbcf542571e3f7ef862190fb3ad571a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--firefox/actions.json",
+      "sha256": "370b274f617697dbc811d4519b82ec75b71da1785dfc68bfc761708a619cada0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--firefox/measurements.json",
+      "sha256": "83c34d69d68f41012d0e04059cbab0a4f52279a6e45372fdcf02dc61dee2e4ef"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--firefox/NFQA-001-boundary.png",
+      "sha256": "986d7bfe7c5feb79db037092d2dda093ae4928c01c3c40b0e9af8185017b45d9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--webkit/actions.json",
+      "sha256": "7fcd49c47c77defef7f7ec5acd83203afe87af98fa6afb067cacd6cd15265e0c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--webkit/measurements.json",
+      "sha256": "83c34d69d68f41012d0e04059cbab0a4f52279a6e45372fdcf02dc61dee2e4ef"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-dark-200--webkit/NFQA-001-boundary.png",
+      "sha256": "70ee50bb2daf04588ef7023158e5de7a00bf0778accada61788039844d56ec2c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--chromium/actions.json",
+      "sha256": "9fea8937f14fba2591902b36b50b7da202a707406c739629bd5fba1c4cfd7348"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--chromium/measurements.json",
+      "sha256": "a3ffff4badfa645d36a70e468e93e1ca389c21fde4b5cfef8f3a27bf6e484144"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--firefox/actions.json",
+      "sha256": "863df952a8b3cbb32cb2421eb8857ba46afd734feefb36adedbc8c80d2b5d1b2"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--firefox/measurements.json",
+      "sha256": "a3ffff4badfa645d36a70e468e93e1ca389c21fde4b5cfef8f3a27bf6e484144"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--webkit/actions.json",
+      "sha256": "a15903a21ed1b4c477188122b74baf601473920e6f19a2934fc134eb311f1555"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-100--webkit/measurements.json",
+      "sha256": "a3ffff4badfa645d36a70e468e93e1ca389c21fde4b5cfef8f3a27bf6e484144"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--chromium/actions.json",
+      "sha256": "7fcd49c47c77defef7f7ec5acd83203afe87af98fa6afb067cacd6cd15265e0c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--chromium/measurements.json",
+      "sha256": "f69364b6bb9ce2154d6528f65cb01c81745ad1e05a876e3dc10cce16e0b1db9a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--chromium/NFQA-001-boundary.png",
+      "sha256": "8a979e2cfba4a5e46b68c79097670a0d12ab3f840fd15f7a61f53ecdd9770197"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--firefox/actions.json",
+      "sha256": "370b274f617697dbc811d4519b82ec75b71da1785dfc68bfc761708a619cada0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--firefox/measurements.json",
+      "sha256": "f69364b6bb9ce2154d6528f65cb01c81745ad1e05a876e3dc10cce16e0b1db9a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--firefox/NFQA-001-boundary.png",
+      "sha256": "77f15bf91ecefe7d0b98397333161e9e577449028c016e88e1d3c8138a3b0602"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--webkit/actions.json",
+      "sha256": "7fcd49c47c77defef7f7ec5acd83203afe87af98fa6afb067cacd6cd15265e0c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--webkit/measurements.json",
+      "sha256": "f69364b6bb9ce2154d6528f65cb01c81745ad1e05a876e3dc10cce16e0b1db9a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×401-light-200--webkit/NFQA-001-boundary.png",
+      "sha256": "55274a9f2b8154ea2fbffa43b5292b89b54d86955b419e1463e44d30e236586a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--chromium/actions.json",
+      "sha256": "ed083429c016f07549bd23a0df827ed768a939ee7a6155428fae515009276544"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--chromium/measurements.json",
+      "sha256": "1413c55977937daf2a03212773f7259194b30fbeff996a814325b170a11d8647"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--firefox/actions.json",
+      "sha256": "38ff0b4f462a1b90774b7297fcf5cc46870cb6e54ca4173f5c35792576b28e82"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--firefox/measurements.json",
+      "sha256": "1413c55977937daf2a03212773f7259194b30fbeff996a814325b170a11d8647"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--webkit/actions.json",
+      "sha256": "f6128669f12b1030750aa2147cf01e9649e86190788f9dd6869b897aa566d1cc"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-100--webkit/measurements.json",
+      "sha256": "1413c55977937daf2a03212773f7259194b30fbeff996a814325b170a11d8647"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--chromium/actions.json",
+      "sha256": "dcb93d8b9ed166f350d04db54e8c653588d6a1118709d1524305bcdda0e0cb10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--chromium/measurements.json",
+      "sha256": "6d1af82ddf41d6220024355bf9d9c7c7874807ce3358792eb357d2a9c8c6229a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--chromium/NFQA-001-actions.png",
+      "sha256": "464a97c73b357346d5b74e653530e55ac24b3b4033c5f9cc0767948012b97ab1"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--chromium/NFQA-001-boundary.png",
+      "sha256": "d6d7fd2d54c9469cb25471d5b011320d79598a8ae1f328cef9126ea058d82e66"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--firefox/actions.json",
+      "sha256": "78c493c8933048943260ed321fc5d914e339afcf771f301973f105ee05f81376"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--firefox/measurements.json",
+      "sha256": "6d1af82ddf41d6220024355bf9d9c7c7874807ce3358792eb357d2a9c8c6229a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--firefox/NFQA-001-actions.png",
+      "sha256": "cb32ccdd4eab072e6f410a4dabcc309f752aefaa48fafb59220ee106d51a8516"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--firefox/NFQA-001-boundary.png",
+      "sha256": "42ad2624700549c3ac0e97ef9ce45f362fb9de477ea28bf5909dd1592d6339ed"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--webkit/actions.json",
+      "sha256": "dcb93d8b9ed166f350d04db54e8c653588d6a1118709d1524305bcdda0e0cb10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--webkit/measurements.json",
+      "sha256": "6d1af82ddf41d6220024355bf9d9c7c7874807ce3358792eb357d2a9c8c6229a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--webkit/NFQA-001-actions.png",
+      "sha256": "c39a745079a0718a01839b268cd4c4cf75f7925fa7a94a373b4ba9015a42c91f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-dark-200--webkit/NFQA-001-boundary.png",
+      "sha256": "bf1aa0eded82c60e414e647b8688dfa99ca7b544540d32c3ee1205c8ab1c4897"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--chromium/actions.json",
+      "sha256": "ed083429c016f07549bd23a0df827ed768a939ee7a6155428fae515009276544"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--chromium/measurements.json",
+      "sha256": "e805e48cb93e0eeae4131e8a9db32058cf04239c16fcc6a62e5c2b7f7bb16a4b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--firefox/actions.json",
+      "sha256": "38ff0b4f462a1b90774b7297fcf5cc46870cb6e54ca4173f5c35792576b28e82"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--firefox/measurements.json",
+      "sha256": "e805e48cb93e0eeae4131e8a9db32058cf04239c16fcc6a62e5c2b7f7bb16a4b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--webkit/actions.json",
+      "sha256": "f6128669f12b1030750aa2147cf01e9649e86190788f9dd6869b897aa566d1cc"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-100--webkit/measurements.json",
+      "sha256": "e805e48cb93e0eeae4131e8a9db32058cf04239c16fcc6a62e5c2b7f7bb16a4b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--chromium/actions.json",
+      "sha256": "dcb93d8b9ed166f350d04db54e8c653588d6a1118709d1524305bcdda0e0cb10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--chromium/measurements.json",
+      "sha256": "91af98a9d35122ee754a3cdcc372b3c1e7cef44ba444d1bbf062c0f7021b9ee4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--chromium/NFQA-001-actions.png",
+      "sha256": "53b898d1c6d0c0c321451eb7e6cb403a7c997b486f7c6378ea612649e59c12ed"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--chromium/NFQA-001-boundary.png",
+      "sha256": "31d2de1838d8ee76910ce190f3d1389478533f789573bb2a83f7ba33a7059d21"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--firefox/actions.json",
+      "sha256": "78c493c8933048943260ed321fc5d914e339afcf771f301973f105ee05f81376"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--firefox/measurements.json",
+      "sha256": "91af98a9d35122ee754a3cdcc372b3c1e7cef44ba444d1bbf062c0f7021b9ee4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--firefox/NFQA-001-actions.png",
+      "sha256": "ce53bc07bc33773d1317e5593aa2ddad67d3d25010c7737b8e4ebb043d30e0b7"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--firefox/NFQA-001-boundary.png",
+      "sha256": "040d0f90bd65882f3607cbe6b4d889143da45817f7f80d2021d94948eae13ac8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--webkit/actions.json",
+      "sha256": "dcb93d8b9ed166f350d04db54e8c653588d6a1118709d1524305bcdda0e0cb10"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--webkit/measurements.json",
+      "sha256": "91af98a9d35122ee754a3cdcc372b3c1e7cef44ba444d1bbf062c0f7021b9ee4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--webkit/NFQA-001-actions.png",
+      "sha256": "acdf9ba3d3f23066122d49bc4a7fc008735ec5d5368f50064df000cc62d66b2a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×480-light-200--webkit/NFQA-001-boundary.png",
+      "sha256": "0b3588668fb500950ade57d62a1d2d901eaa7c57aa389ae3a05d94d1957997fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--chromium/actions.json",
+      "sha256": "fe2a34e7f566dc1c03e4111258a6a8571d30827bd2a83d33dd102cc2d0131150"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--chromium/measurements.json",
+      "sha256": "05054830a670822d2b544b09de2cc30686012cab0b4eeaa4b7034f784a09d9f0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--firefox/actions.json",
+      "sha256": "e00dfc5cbe312725fc8ac5eebb15985ce8c890e6991c224f2f2604c01423145e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--firefox/measurements.json",
+      "sha256": "05054830a670822d2b544b09de2cc30686012cab0b4eeaa4b7034f784a09d9f0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--webkit/actions.json",
+      "sha256": "da5b7dbf922941dbb2619d12665bedce8d821136ab793562508057ad4ffb8a12"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-100--webkit/measurements.json",
+      "sha256": "05054830a670822d2b544b09de2cc30686012cab0b4eeaa4b7034f784a09d9f0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--chromium/actions.json",
+      "sha256": "df21be2ff28e44780c74887c505d90e2f5c9383f4ddf5d3d0efeef225365eb96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--chromium/measurements.json",
+      "sha256": "2b58cc4a94f1f1bbec8af5f4a541e41b4be4ec9eafa41bbba1e844727bd45ca3"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--firefox/actions.json",
+      "sha256": "2a3cc1d11e2674a40c8ca54327dd464630eab19602db6028c407cc327e9d836d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--firefox/measurements.json",
+      "sha256": "2b58cc4a94f1f1bbec8af5f4a541e41b4be4ec9eafa41bbba1e844727bd45ca3"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--webkit/actions.json",
+      "sha256": "df21be2ff28e44780c74887c505d90e2f5c9383f4ddf5d3d0efeef225365eb96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-dark-200--webkit/measurements.json",
+      "sha256": "2b58cc4a94f1f1bbec8af5f4a541e41b4be4ec9eafa41bbba1e844727bd45ca3"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--chromium/actions.json",
+      "sha256": "fe2a34e7f566dc1c03e4111258a6a8571d30827bd2a83d33dd102cc2d0131150"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--chromium/measurements.json",
+      "sha256": "3f412cb4702887125343ad6964e3575352f1032ea02eef13ed78b4424036bc6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--firefox/actions.json",
+      "sha256": "e00dfc5cbe312725fc8ac5eebb15985ce8c890e6991c224f2f2604c01423145e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--firefox/measurements.json",
+      "sha256": "3f412cb4702887125343ad6964e3575352f1032ea02eef13ed78b4424036bc6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--webkit/actions.json",
+      "sha256": "da5b7dbf922941dbb2619d12665bedce8d821136ab793562508057ad4ffb8a12"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-100--webkit/measurements.json",
+      "sha256": "3f412cb4702887125343ad6964e3575352f1032ea02eef13ed78b4424036bc6f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--chromium/actions.json",
+      "sha256": "df21be2ff28e44780c74887c505d90e2f5c9383f4ddf5d3d0efeef225365eb96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--chromium/measurements.json",
+      "sha256": "b700813530b9631b1ad2e6838c40ca621c9acaedf195eaf28c72747c86bad3dc"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--firefox/actions.json",
+      "sha256": "2a3cc1d11e2674a40c8ca54327dd464630eab19602db6028c407cc327e9d836d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--firefox/measurements.json",
+      "sha256": "b700813530b9631b1ad2e6838c40ca621c9acaedf195eaf28c72747c86bad3dc"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--webkit/actions.json",
+      "sha256": "df21be2ff28e44780c74887c505d90e2f5c9383f4ddf5d3d0efeef225365eb96"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×500-light-200--webkit/measurements.json",
+      "sha256": "b700813530b9631b1ad2e6838c40ca621c9acaedf195eaf28c72747c86bad3dc"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--chromium/actions.json",
+      "sha256": "2ec0f39612a234ac22baecbc6adc349055943007ef0eba6007a2121350b9d1a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--chromium/measurements.json",
+      "sha256": "a3012852c102fa48a210c1e6c7f1754d087d95725f7611acfb62e5375ac68b9d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--firefox/actions.json",
+      "sha256": "780cc08f98ee11a1d2b1880b239ec46ea6dce87083045958578414d4fbc547df"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--firefox/measurements.json",
+      "sha256": "a3012852c102fa48a210c1e6c7f1754d087d95725f7611acfb62e5375ac68b9d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--webkit/actions.json",
+      "sha256": "50265eb8421194e6a51586a3a3accf1ab6c90d64a4777258322c14c4b0923519"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-100--webkit/measurements.json",
+      "sha256": "a3012852c102fa48a210c1e6c7f1754d087d95725f7611acfb62e5375ac68b9d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--chromium/actions.json",
+      "sha256": "c96101e4d3955738ef90d7339cc4899e59c47d545a7506fd728e5ae10898d964"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--chromium/measurements.json",
+      "sha256": "c1c9634b9e9641b3d84c61dfc5d61f7122c7ee2646e2e0e3cbfd3a4cd67ddfb8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--chromium/NFQA-001-boundary.png",
+      "sha256": "4410472538e21bd9e2e6b1822fb6d7954e3050bb32e7ba77f718bdf8c411afca"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--firefox/actions.json",
+      "sha256": "ffcf8e8dd8fadebf0f4a800fdbeaee3f99c1c12b57c3fcb347d95375f22f301d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--firefox/measurements.json",
+      "sha256": "c1c9634b9e9641b3d84c61dfc5d61f7122c7ee2646e2e0e3cbfd3a4cd67ddfb8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--firefox/NFQA-001-boundary.png",
+      "sha256": "a3a031843d6b6378eb0b97ff7fb5d422731a86d8dc0264f2cb68ea0337de4f08"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--webkit/actions.json",
+      "sha256": "c96101e4d3955738ef90d7339cc4899e59c47d545a7506fd728e5ae10898d964"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--webkit/measurements.json",
+      "sha256": "c1c9634b9e9641b3d84c61dfc5d61f7122c7ee2646e2e0e3cbfd3a4cd67ddfb8"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-dark-200--webkit/NFQA-001-boundary.png",
+      "sha256": "98f53722bf61248cc9a64916dbb875577f55343a1fd797a9fde4f84ac2f44399"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--chromium/actions.json",
+      "sha256": "2ec0f39612a234ac22baecbc6adc349055943007ef0eba6007a2121350b9d1a5"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--chromium/measurements.json",
+      "sha256": "6e23352228482099af4a1c2d71aa18683b0c3e7de2915583024ec46eef158be6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--firefox/actions.json",
+      "sha256": "780cc08f98ee11a1d2b1880b239ec46ea6dce87083045958578414d4fbc547df"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--firefox/measurements.json",
+      "sha256": "6e23352228482099af4a1c2d71aa18683b0c3e7de2915583024ec46eef158be6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--webkit/actions.json",
+      "sha256": "50265eb8421194e6a51586a3a3accf1ab6c90d64a4777258322c14c4b0923519"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-100--webkit/measurements.json",
+      "sha256": "6e23352228482099af4a1c2d71aa18683b0c3e7de2915583024ec46eef158be6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--chromium/actions.json",
+      "sha256": "c96101e4d3955738ef90d7339cc4899e59c47d545a7506fd728e5ae10898d964"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--chromium/measurements.json",
+      "sha256": "aaef4924bc4662c8b383c2ae2a8e35ade77b456251a9f06485f8ead512922e9e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--chromium/NFQA-001-boundary.png",
+      "sha256": "39711b6d03206c6e4491a89bc6e07063d1ea2b5f8c7998bb07f9f501b9839cdd"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--firefox/actions.json",
+      "sha256": "ffcf8e8dd8fadebf0f4a800fdbeaee3f99c1c12b57c3fcb347d95375f22f301d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--firefox/measurements.json",
+      "sha256": "aaef4924bc4662c8b383c2ae2a8e35ade77b456251a9f06485f8ead512922e9e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--firefox/NFQA-001-boundary.png",
+      "sha256": "b0230d37ba2483ad1c86ece8992f030f77729cf29c95ac52cad1ee567fc22d63"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--webkit/actions.json",
+      "sha256": "c96101e4d3955738ef90d7339cc4899e59c47d545a7506fd728e5ae10898d964"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--webkit/measurements.json",
+      "sha256": "aaef4924bc4662c8b383c2ae2a8e35ade77b456251a9f06485f8ead512922e9e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×501-light-200--webkit/NFQA-001-boundary.png",
+      "sha256": "5e37696d88b1f6fbf4c7755d8c8061a8009b92d3fe5e71d451daec776994cc65"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--chromium/actions.json",
+      "sha256": "3610b5f9963b8cfb7fc72b154a67eec1b854928e450481160a287793940d7167"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--chromium/measurements.json",
+      "sha256": "99708410236bd4e69746a766fdac308e70fab1d8c76a7ecf7a51a42fb3e7c0d4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--firefox/actions.json",
+      "sha256": "3ef55f264480c75fb2d7ca03827889193773c7e5cd36ae44469d5542e10a437d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--firefox/measurements.json",
+      "sha256": "99708410236bd4e69746a766fdac308e70fab1d8c76a7ecf7a51a42fb3e7c0d4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--webkit/actions.json",
+      "sha256": "23edc2c49fd30a0bd8d02dcfab4238b7e8d44f08608535460bf3bff40379a070"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-100--webkit/measurements.json",
+      "sha256": "99708410236bd4e69746a766fdac308e70fab1d8c76a7ecf7a51a42fb3e7c0d4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--chromium/actions.json",
+      "sha256": "0ab97afd7259dc8378f585b3dd97152cb17b6ecf02de7b9c5583d39d1f39e269"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--chromium/measurements.json",
+      "sha256": "72478085186bf0d84039b48f972da8c7ccb180aab3937157198a632cf4662033"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--chromium/NFQA-001-boundary.png",
+      "sha256": "5f13a4de312a69e41aedbb11dae59861216e9eeee7b168955c75cd1ec8dce732"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--firefox/actions.json",
+      "sha256": "8950089535fe9d860104aabed432641befba27b131e4313453a1d63be8a31add"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--firefox/measurements.json",
+      "sha256": "72478085186bf0d84039b48f972da8c7ccb180aab3937157198a632cf4662033"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--firefox/NFQA-001-boundary.png",
+      "sha256": "c6246a67ad1cf4bbf02c33da489907bb1a39e9bcd7b808775622e8befb29b3ec"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--webkit/actions.json",
+      "sha256": "0ab97afd7259dc8378f585b3dd97152cb17b6ecf02de7b9c5583d39d1f39e269"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--webkit/measurements.json",
+      "sha256": "72478085186bf0d84039b48f972da8c7ccb180aab3937157198a632cf4662033"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-dark-200--webkit/NFQA-001-boundary.png",
+      "sha256": "54a95abc170f8f04bc2454367b31833ae3e7d7bb49f96847f523581a530c8c2a"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--chromium/actions.json",
+      "sha256": "3610b5f9963b8cfb7fc72b154a67eec1b854928e450481160a287793940d7167"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--chromium/measurements.json",
+      "sha256": "42c9cfb4f5a6e3118d2e6ceb4fdcc703f5e8c458f7f0323ef2ed4547101f9bde"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--firefox/actions.json",
+      "sha256": "3ef55f264480c75fb2d7ca03827889193773c7e5cd36ae44469d5542e10a437d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--firefox/measurements.json",
+      "sha256": "42c9cfb4f5a6e3118d2e6ceb4fdcc703f5e8c458f7f0323ef2ed4547101f9bde"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--webkit/actions.json",
+      "sha256": "23edc2c49fd30a0bd8d02dcfab4238b7e8d44f08608535460bf3bff40379a070"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-100--webkit/measurements.json",
+      "sha256": "42c9cfb4f5a6e3118d2e6ceb4fdcc703f5e8c458f7f0323ef2ed4547101f9bde"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--chromium/actions.json",
+      "sha256": "0ab97afd7259dc8378f585b3dd97152cb17b6ecf02de7b9c5583d39d1f39e269"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--chromium/measurements.json",
+      "sha256": "6dbb97957b9cf54e1c0a932193437c724d8934f135b9d6eb587b01e1fa32da3d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--chromium/NFQA-001-boundary.png",
+      "sha256": "53a441b2066ae82e0c83e85a7aa151b6fcf01b59f3868f3697c7cde20e70eaa4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--firefox/actions.json",
+      "sha256": "8950089535fe9d860104aabed432641befba27b131e4313453a1d63be8a31add"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--firefox/measurements.json",
+      "sha256": "6dbb97957b9cf54e1c0a932193437c724d8934f135b9d6eb587b01e1fa32da3d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--firefox/NFQA-001-boundary.png",
+      "sha256": "be5cb1f76bf5aac67e9b67c1e1fe0196b25a3f7559a364e1922ef1807b3fdb01"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--webkit/actions.json",
+      "sha256": "0ab97afd7259dc8378f585b3dd97152cb17b6ecf02de7b9c5583d39d1f39e269"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--webkit/measurements.json",
+      "sha256": "6dbb97957b9cf54e1c0a932193437c724d8934f135b9d6eb587b01e1fa32da3d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×568-light-200--webkit/NFQA-001-boundary.png",
+      "sha256": "469bffffc66ca09fa48d1c3b6d8f9ec898dd6e0f524b43ad9c07a84ea0fa4a2c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--chromium/actions.json",
+      "sha256": "0dc2698effc3eae49c9d7eeaff2c2ddf1ac85bed864ab5a34b016b8634d4f4fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--chromium/measurements.json",
+      "sha256": "394051a133e8e7586c187a719babce1569b6fb70e4217e0565fb7385554b4b47"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--firefox/actions.json",
+      "sha256": "693cd98ed80beb2ab8a4573c43c3708b956829762e1cce57987106eb80ee2916"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--firefox/measurements.json",
+      "sha256": "394051a133e8e7586c187a719babce1569b6fb70e4217e0565fb7385554b4b47"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--webkit/actions.json",
+      "sha256": "4ba8e5473fb9c78e5cabbd41ddd50c11fb2040c895e59be56cb713275499c039"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-100--webkit/measurements.json",
+      "sha256": "394051a133e8e7586c187a719babce1569b6fb70e4217e0565fb7385554b4b47"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--chromium/actions.json",
+      "sha256": "017417f35babaf802864761a7ac0fd522e21db01fc89193f0243550a18c0d679"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--chromium/measurements.json",
+      "sha256": "597d943ed1194a3724040af8b8ff6548fc1ab58bfd71e8cf71cf40806021acf9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--firefox/actions.json",
+      "sha256": "50efd8ff8c361a45786b83de3f121a53f65775fd173c708d7e95ab8ba0f1d467"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--firefox/measurements.json",
+      "sha256": "597d943ed1194a3724040af8b8ff6548fc1ab58bfd71e8cf71cf40806021acf9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--webkit/actions.json",
+      "sha256": "017417f35babaf802864761a7ac0fd522e21db01fc89193f0243550a18c0d679"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-dark-200--webkit/measurements.json",
+      "sha256": "597d943ed1194a3724040af8b8ff6548fc1ab58bfd71e8cf71cf40806021acf9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--chromium/actions.json",
+      "sha256": "0dc2698effc3eae49c9d7eeaff2c2ddf1ac85bed864ab5a34b016b8634d4f4fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--chromium/measurements.json",
+      "sha256": "a8dc39b406832e02cdd87a3bde0017522e45e3569ffe42b005bf0f663264a013"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--firefox/actions.json",
+      "sha256": "693cd98ed80beb2ab8a4573c43c3708b956829762e1cce57987106eb80ee2916"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--firefox/measurements.json",
+      "sha256": "a8dc39b406832e02cdd87a3bde0017522e45e3569ffe42b005bf0f663264a013"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--webkit/actions.json",
+      "sha256": "4ba8e5473fb9c78e5cabbd41ddd50c11fb2040c895e59be56cb713275499c039"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-100--webkit/measurements.json",
+      "sha256": "a8dc39b406832e02cdd87a3bde0017522e45e3569ffe42b005bf0f663264a013"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--chromium/actions.json",
+      "sha256": "017417f35babaf802864761a7ac0fd522e21db01fc89193f0243550a18c0d679"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--chromium/measurements.json",
+      "sha256": "bf1302aa45339cfc5b526009e9182fd3e20b05f8c4071cf71fe1d3e9402cbf81"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--firefox/actions.json",
+      "sha256": "50efd8ff8c361a45786b83de3f121a53f65775fd173c708d7e95ab8ba0f1d467"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--firefox/measurements.json",
+      "sha256": "bf1302aa45339cfc5b526009e9182fd3e20b05f8c4071cf71fe1d3e9402cbf81"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--webkit/actions.json",
+      "sha256": "017417f35babaf802864761a7ac0fd522e21db01fc89193f0243550a18c0d679"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-320×640-light-200--webkit/measurements.json",
+      "sha256": "bf1302aa45339cfc5b526009e9182fd3e20b05f8c4071cf71fe1d3e9402cbf81"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--chromium/actions.json",
+      "sha256": "474c816a67b20be1f2dc0d09bb57f8cef508b00583315cb4aa6fa6a6902b9f53"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--chromium/measurements.json",
+      "sha256": "6a83270d0a78b0a784a7512901f32d929aadab4f1f400c14d2469ac1fb144533"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--firefox/actions.json",
+      "sha256": "5450926fbe0be391d5282b59f5be4756b053f7f67f97684de591aa801e85bc03"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--firefox/measurements.json",
+      "sha256": "6a83270d0a78b0a784a7512901f32d929aadab4f1f400c14d2469ac1fb144533"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--webkit/actions.json",
+      "sha256": "a19f909824c911c4bf4e248fa74568ccbd2ab798c62248ecab1639d21a29b4e4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-100--webkit/measurements.json",
+      "sha256": "6a83270d0a78b0a784a7512901f32d929aadab4f1f400c14d2469ac1fb144533"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--chromium/actions.json",
+      "sha256": "2a39c89bc8dfdf98f61d00cba196d3825e8ed18440fa69847104f2dda5a2f25f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--chromium/measurements.json",
+      "sha256": "42a161c40b240b56cd8b990b2d701cd4b7baccf37a5e684f3def96bcc02a0ad1"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--firefox/actions.json",
+      "sha256": "4745d0b87a378c53ef7a638a014ac246e8fc0f140741bb1b136ca47ac64c23ca"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--firefox/measurements.json",
+      "sha256": "42a161c40b240b56cd8b990b2d701cd4b7baccf37a5e684f3def96bcc02a0ad1"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--webkit/actions.json",
+      "sha256": "2a39c89bc8dfdf98f61d00cba196d3825e8ed18440fa69847104f2dda5a2f25f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-dark-200--webkit/measurements.json",
+      "sha256": "42a161c40b240b56cd8b990b2d701cd4b7baccf37a5e684f3def96bcc02a0ad1"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--chromium/actions.json",
+      "sha256": "474c816a67b20be1f2dc0d09bb57f8cef508b00583315cb4aa6fa6a6902b9f53"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--chromium/measurements.json",
+      "sha256": "f7e47eef93547096823f4b3dd55a8b87311331cc8732a74586a67a4c30c9a17f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--firefox/actions.json",
+      "sha256": "5450926fbe0be391d5282b59f5be4756b053f7f67f97684de591aa801e85bc03"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--firefox/measurements.json",
+      "sha256": "f7e47eef93547096823f4b3dd55a8b87311331cc8732a74586a67a4c30c9a17f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--webkit/actions.json",
+      "sha256": "a19f909824c911c4bf4e248fa74568ccbd2ab798c62248ecab1639d21a29b4e4"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-100--webkit/measurements.json",
+      "sha256": "f7e47eef93547096823f4b3dd55a8b87311331cc8732a74586a67a4c30c9a17f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--chromium/actions.json",
+      "sha256": "2a39c89bc8dfdf98f61d00cba196d3825e8ed18440fa69847104f2dda5a2f25f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--chromium/measurements.json",
+      "sha256": "a1f736248f8d2fb03053ec75990cc9d6c5fe98c749e0c9ce70ba2cce37882acb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--firefox/actions.json",
+      "sha256": "4745d0b87a378c53ef7a638a014ac246e8fc0f140741bb1b136ca47ac64c23ca"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--firefox/measurements.json",
+      "sha256": "a1f736248f8d2fb03053ec75990cc9d6c5fe98c749e0c9ce70ba2cce37882acb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--webkit/actions.json",
+      "sha256": "2a39c89bc8dfdf98f61d00cba196d3825e8ed18440fa69847104f2dda5a2f25f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-375×568-light-200--webkit/measurements.json",
+      "sha256": "a1f736248f8d2fb03053ec75990cc9d6c5fe98c749e0c9ce70ba2cce37882acb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--chromium/actions.json",
+      "sha256": "9f1ed6ef2a06334db67d608e8a1c5b0eeaf4c9b43855743bcc1ad7cc0ed9b61d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--chromium/measurements.json",
+      "sha256": "3659e1bf66b9541ab45255323745a5f891419de6b65fa70d9f034de7ac93d7fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--firefox/actions.json",
+      "sha256": "1f826d16883eb0cbeac51d3b853dcac1f068066d71f085c2947f78977cf22e27"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--firefox/measurements.json",
+      "sha256": "3659e1bf66b9541ab45255323745a5f891419de6b65fa70d9f034de7ac93d7fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--webkit/actions.json",
+      "sha256": "ce813d17a3ab7fa22a879d16d73e37bb5b2333fb7e61a8459644f0f114f5b274"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-100--webkit/measurements.json",
+      "sha256": "3659e1bf66b9541ab45255323745a5f891419de6b65fa70d9f034de7ac93d7fb"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--chromium/actions.json",
+      "sha256": "f74412eefd1556652ec40a3f626a2f807a662012ba1fc3e1072bba14ccb5047f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--chromium/measurements.json",
+      "sha256": "80ce3f6b1e67ae049c7d8849009542b09a7efb76dc2c2cc4471250a2115d382b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--firefox/actions.json",
+      "sha256": "96884cfef786b364a5999c98325ad251327e2156392abbc37881c1cc402bb653"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--firefox/measurements.json",
+      "sha256": "80ce3f6b1e67ae049c7d8849009542b09a7efb76dc2c2cc4471250a2115d382b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--webkit/actions.json",
+      "sha256": "f74412eefd1556652ec40a3f626a2f807a662012ba1fc3e1072bba14ccb5047f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-dark-200--webkit/measurements.json",
+      "sha256": "80ce3f6b1e67ae049c7d8849009542b09a7efb76dc2c2cc4471250a2115d382b"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--chromium/actions.json",
+      "sha256": "9f1ed6ef2a06334db67d608e8a1c5b0eeaf4c9b43855743bcc1ad7cc0ed9b61d"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--chromium/measurements.json",
+      "sha256": "ce92ebe24c1dd52c8cb8afb96983163885cb6de58b57aa061688a6144eb5c298"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--firefox/actions.json",
+      "sha256": "1f826d16883eb0cbeac51d3b853dcac1f068066d71f085c2947f78977cf22e27"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--firefox/measurements.json",
+      "sha256": "ce92ebe24c1dd52c8cb8afb96983163885cb6de58b57aa061688a6144eb5c298"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--webkit/actions.json",
+      "sha256": "ce813d17a3ab7fa22a879d16d73e37bb5b2333fb7e61a8459644f0f114f5b274"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-100--webkit/measurements.json",
+      "sha256": "ce92ebe24c1dd52c8cb8afb96983163885cb6de58b57aa061688a6144eb5c298"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--chromium/actions.json",
+      "sha256": "f74412eefd1556652ec40a3f626a2f807a662012ba1fc3e1072bba14ccb5047f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--chromium/measurements.json",
+      "sha256": "c38be76e2a5fd9f2246d64ad8ce7166f5f8180e104835c179729c330a9f7868e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--firefox/actions.json",
+      "sha256": "96884cfef786b364a5999c98325ad251327e2156392abbc37881c1cc402bb653"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--firefox/measurements.json",
+      "sha256": "c38be76e2a5fd9f2246d64ad8ce7166f5f8180e104835c179729c330a9f7868e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--webkit/actions.json",
+      "sha256": "f74412eefd1556652ec40a3f626a2f807a662012ba1fc3e1072bba14ccb5047f"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-390×844-light-200--webkit/measurements.json",
+      "sha256": "c38be76e2a5fd9f2246d64ad8ce7166f5f8180e104835c179729c330a9f7868e"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--chromium/actions.json",
+      "sha256": "98e67a5665f54b6006752037401e27f93432712a15592a3f006150f46ad569a6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--chromium/measurements.json",
+      "sha256": "b192c28adb2882368f7f44d1de038ac87e2059a1d94492970acf9ac62bd5c916"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--firefox/actions.json",
+      "sha256": "a65af21d1bb1025c844eab42709f82669d30c33c0f888c2362d18ecea557334c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--firefox/measurements.json",
+      "sha256": "b192c28adb2882368f7f44d1de038ac87e2059a1d94492970acf9ac62bd5c916"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--webkit/actions.json",
+      "sha256": "d19acead4b9b333e2bfe47b6d51bd84bf519285a7606db95c66cc124be3dee85"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-100--webkit/measurements.json",
+      "sha256": "b192c28adb2882368f7f44d1de038ac87e2059a1d94492970acf9ac62bd5c916"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--chromium/actions.json",
+      "sha256": "eeb5a3e5ac1964019aa3d1f242f359b1c92c0316475dc122187d7b5d0dfceff0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--chromium/measurements.json",
+      "sha256": "6a482c0913d8ab2b169b2832ff443dad18188c8c6b654cb9abbaf49f575a2dff"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--firefox/actions.json",
+      "sha256": "8ad9c40c05c2d4b21a87f60be1dccd5019f586142b737ea18b589c89f231eaf0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--firefox/measurements.json",
+      "sha256": "6a482c0913d8ab2b169b2832ff443dad18188c8c6b654cb9abbaf49f575a2dff"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--webkit/actions.json",
+      "sha256": "eeb5a3e5ac1964019aa3d1f242f359b1c92c0316475dc122187d7b5d0dfceff0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-dark-200--webkit/measurements.json",
+      "sha256": "6a482c0913d8ab2b169b2832ff443dad18188c8c6b654cb9abbaf49f575a2dff"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--chromium/actions.json",
+      "sha256": "98e67a5665f54b6006752037401e27f93432712a15592a3f006150f46ad569a6"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--chromium/measurements.json",
+      "sha256": "105c8854dbad454eae225412efb4e31bb4e1cc9d8408a4796882948111174fe9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--firefox/actions.json",
+      "sha256": "a65af21d1bb1025c844eab42709f82669d30c33c0f888c2362d18ecea557334c"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--firefox/measurements.json",
+      "sha256": "105c8854dbad454eae225412efb4e31bb4e1cc9d8408a4796882948111174fe9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--webkit/actions.json",
+      "sha256": "d19acead4b9b333e2bfe47b6d51bd84bf519285a7606db95c66cc124be3dee85"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-100--webkit/measurements.json",
+      "sha256": "105c8854dbad454eae225412efb4e31bb4e1cc9d8408a4796882948111174fe9"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--chromium/actions.json",
+      "sha256": "eeb5a3e5ac1964019aa3d1f242f359b1c92c0316475dc122187d7b5d0dfceff0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--chromium/measurements.json",
+      "sha256": "81b6780d1695583a5c9b41caa1c9cf9530d2d9bc91e33ee2f3d11b8a80949b71"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--firefox/actions.json",
+      "sha256": "8ad9c40c05c2d4b21a87f60be1dccd5019f586142b737ea18b589c89f231eaf0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--firefox/measurements.json",
+      "sha256": "81b6780d1695583a5c9b41caa1c9cf9530d2d9bc91e33ee2f3d11b8a80949b71"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--webkit/actions.json",
+      "sha256": "eeb5a3e5ac1964019aa3d1f242f359b1c92c0316475dc122187d7b5d0dfceff0"
+    },
+    {
+      "file": "proof/nfqa-boundaries-NFQA-001-границы-768×1024-light-200--webkit/measurements.json",
+      "sha256": "81b6780d1695583a5c9b41caa1c9cf9530d2d9bc91e33ee2f3d11b8a80949b71"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[WebServer] (node:20204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 3 workers
+
+(node:20932) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19332) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smol 320×568 (1.1s)
+  ok  4 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smol 390×844 (981ms)
+  ok  5 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smol 768×1024 (967ms)
+  ok  6 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smol 1440×900 (749ms)
+  ok  2 [chromium] › tests\browser\mobile-layout.spec.ts:29:3 › мобильный браузер с сенсорным экраном › ключи, окно выбора и поворот без уменьшения масштаба (4.2s)
+  ok  7 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smil 320×568 (2.7s)
+  ok  8 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smil 390×844 (2.7s)
+  ok  3 [chromium] › tests\browser\nfqa.spec.ts:51:1 › NFQA-001: выбор сохраняется отдельно для трёх опросников (7.3s)
+  ok 10 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smil 1440×900 (2.0s)
+  ok  9 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression smil 768×1024 (2.5s)
+  ok 11 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression mmil 320×568 (2.0s)
+  ok 14 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression mmil 1440×900 (1.5s)
+  ok 13 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression mmil 768×1024 (1.9s)
+  ok 12 [chromium] › tests\browser\nfqa.spec.ts:73:114 › NFQA-002 regression mmil 390×844 (2.0s)
+
+  14 passed (12.0s)

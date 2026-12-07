@@ -1,0 +1,1374 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/browser/release-review.spec.ts",
+      "tests/browser/acceptance-second.spec.ts",
+      "--grep",
+      "real SMIL|зависший первоначальный",
+      "--reporter=list,json",
+      "--output=qa/2026-12-07/developer-release-fixes/strengthened-artifacts"
+    ],
+    "configFile": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\playwright.config.ts",
+    "rootDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/developer-release-fixes/strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/developer-release-fixes/strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/developer-release-fixes/strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\developer-release-fixes\\strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\developer-release-fixes\\strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\developer-release-fixes\\strengthened-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 3,
+    "webServer": {
+      "command": "node dist-server/main.mjs",
+      "url": "http://127.0.0.1:9188/api/health",
+      "env": {
+        "PORT": "9188",
+        "RATE_BURST": "100000",
+        "RATE_PER_SEC": "100000"
+      },
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "acceptance-second.spec.ts",
+      "file": "acceptance-second.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11779,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:15.465Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-8bd5917049e941b6afca",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        },
+        {
+          "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 11566,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:15.498Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-69a3e42fa7e4b5cf31bf",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        },
+        {
+          "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 15969,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:47.669Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-960da2fe13dcf5263700",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        },
+        {
+          "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:47.856Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-fb91572f5e674fb26651",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        },
+        {
+          "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12022,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:41.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-8a58af0be0f1f0552a54",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        },
+        {
+          "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 11627,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:50.926Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-c4d78021164785b01eb7",
+          "file": "acceptance-second.spec.ts",
+          "line": 228,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "release-review.spec.ts",
+      "file": "release-review.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "real SMIL F profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 8360,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:15.467Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-12f454a7f8d6b6f74211",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 9185,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:23.973Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-5a1ce6dfde9ea63de22f",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 9965,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:27.220Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-9bc826b70fe2748bec2d",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9889,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:27.402Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-a334ee6d9ca753f1eb86",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 9422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:33.176Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-a7c6fd3ebcd913996fa4",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 9758,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:37.209Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-905510d3417c1eca1478",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9773,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:37.314Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-0efda920964dd6de7c69",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 9360,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:42.611Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-de8c8beeebe2251b92f4",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 22335,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:25:52.708Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-671fc36a15e971741ee9",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 17961,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:04.512Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-889e081b9e1546618297",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16999,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:06.289Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-79f8ae2a7c482c25ba42",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 16685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:16.059Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-57deedfcda392bc6ed37",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 16702,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:22.498Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-ff8ac6d07b842f46a425",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16507,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:23.315Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-519d6e45696bdd14f43e",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 16524,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:32.768Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-fd89bc40afe55a32e294",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 15737,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:39.221Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-2cc88424a562e49790cc",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16608,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:53.779Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-a1ec9bdad5d6f20a3e8a",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 16055,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:26:56.460Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-69873f3abde2d9620796",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 17076,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:02.652Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-ef51b777b5a12ac2244c",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL F profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16161,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:10.407Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMiwKICAgICAgIjIiOiAzNSwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAyMSwKICAgICAgIjUiOiAyOCwKICAgICAgIjYiOiAxNiwKICAgICAgIjciOiAxMSwKICAgICAgIjgiOiAxNSwKICAgICAgIjkiOiA2LAogICAgICAiTCI6IDAsCiAgICAgICJGIjogMTIsCiAgICAgICJLIjogMAogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDAsCiAgICAgICI0IjogMCwKICAgICAgIjciOiAwLAogICAgICAiOCI6IDAsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzUsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMjEsCiAgICAgICI1IjogMjgsCiAgICAgICI2IjogMTYsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTUsCiAgICAgICI5IjogNiwKICAgICAgIkwiOiAwLAogICAgICAiRiI6IDEyLAogICAgICAiSyI6IDAKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NSwKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1NiwKICAgICAgIjUiOiA2NSwKICAgICAgIjYiOiA3NCwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzNiwKICAgICAgIjkiOiAyMywKICAgICAgIkwiOiAzNSwKICAgICAgIkYiOiA3NiwKICAgICAgIksiOiAyNwogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogImhpZ2giLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAibm9ybSIsCiAgICAgICJGIjogImhpZ2giLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjQsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNCwKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogdHJ1ZSwKICAgICAgImNoZWNrcyI6IFsKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiTCIsCiAgICAgICAgICAidmFsdWUiOiAzNSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkYiLAogICAgICAgICAgInZhbHVlIjogNzYsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA4MCwKICAgICAgICAgICJleGNlZWRlZCI6IGZhbHNlLAogICAgICAgICAgInJlYXNvbiI6IG51bGwKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJLIiwKICAgICAgICAgICJ2YWx1ZSI6IDI3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogNzAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-0d76c823bd6c17a95d05",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 16230,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:12.603Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-727a97ecfad842c8ed35",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 16156,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:19.750Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-94ecc4c4547559453d96",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:26.590Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-a65c3bf0632bfb7bbd38",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "real SMIL L profile, touch explanations 390 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 15714,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:27:28.850Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "real-profile",
+                      "contentType": "application/json",
+                      "body": "ewogICJwcm9maWxlIjogewogICAgInJhdyI6IHsKICAgICAgIjAiOiA0MSwKICAgICAgIjEiOiAyMSwKICAgICAgIjIiOiAzNiwKICAgICAgIjMiOiAzOCwKICAgICAgIjQiOiAxOCwKICAgICAgIjUiOiAyOSwKICAgICAgIjYiOiAxMywKICAgICAgIjciOiAxMCwKICAgICAgIjgiOiAxMSwKICAgICAgIjkiOiA4LAogICAgICAiTCI6IDExLAogICAgICAiRiI6IDEsCiAgICAgICJLIjogMQogICAgfSwKICAgICJrQWRkIjogewogICAgICAiMSI6IDEsCiAgICAgICI0IjogMSwKICAgICAgIjciOiAxLAogICAgICAiOCI6IDEsCiAgICAgICI5IjogMAogICAgfSwKICAgICJjb3JyZWN0ZWQiOiB7CiAgICAgICIwIjogNDEsCiAgICAgICIxIjogMjIsCiAgICAgICIyIjogMzYsCiAgICAgICIzIjogMzgsCiAgICAgICI0IjogMTksCiAgICAgICI1IjogMjksCiAgICAgICI2IjogMTMsCiAgICAgICI3IjogMTEsCiAgICAgICI4IjogMTIsCiAgICAgICI5IjogOCwKICAgICAgIkwiOiAxMSwKICAgICAgIkYiOiAxLAogICAgICAiSyI6IDEKICAgIH0sCiAgICAidCI6IHsKICAgICAgIjAiOiA2NiwKICAgICAgIjEiOiA3OCwKICAgICAgIjIiOiA5NywKICAgICAgIjMiOiA5MCwKICAgICAgIjQiOiA1MSwKICAgICAgIjUiOiA2NywKICAgICAgIjYiOiA2NSwKICAgICAgIjciOiAyNiwKICAgICAgIjgiOiAzMCwKICAgICAgIjkiOiAyOCwKICAgICAgIkwiOiA3MywKICAgICAgIkYiOiAzNywKICAgICAgIksiOiAyOQogICAgfSwKICAgICJleHRyYXBvbGF0ZWQiOiB7CiAgICAgICIwIjogZmFsc2UsCiAgICAgICIxIjogZmFsc2UsCiAgICAgICIyIjogZmFsc2UsCiAgICAgICIzIjogZmFsc2UsCiAgICAgICI0IjogZmFsc2UsCiAgICAgICI1IjogZmFsc2UsCiAgICAgICI2IjogZmFsc2UsCiAgICAgICI3IjogZmFsc2UsCiAgICAgICI4IjogZmFsc2UsCiAgICAgICI5IjogZmFsc2UsCiAgICAgICJMIjogZmFsc2UsCiAgICAgICJGIjogZmFsc2UsCiAgICAgICJLIjogZmFsc2UKICAgIH0sCiAgICAibGV2ZWwiOiB7CiAgICAgICIwIjogIm5vcm0iLAogICAgICAiMSI6ICJoaWdoIiwKICAgICAgIjIiOiAiaGlnaCIsCiAgICAgICIzIjogImhpZ2giLAogICAgICAiNCI6ICJub3JtIiwKICAgICAgIjUiOiAibm9ybSIsCiAgICAgICI2IjogIm5vcm0iLAogICAgICAiNyI6ICJsb3ciLAogICAgICAiOCI6ICJub3JtIiwKICAgICAgIjkiOiAibG93IiwKICAgICAgIkwiOiAiaGlnaCIsCiAgICAgICJGIjogIm5vcm0iLAogICAgICAiSyI6ICJsb3ciCiAgICB9LAogICAgImRvbnRLbm93IjogMjcsCiAgICAiYW5zd2VyZWQiOiA1NjYsCiAgICAiY29udHJvbENvcnJlY3QiOiAyNywKICAgICJjb250cm9sVG90YWwiOiAyNywKICAgICJ2YWxpZGl0eSI6IHsKICAgICAgInZhbGlkIjogZmFsc2UsCiAgICAgICJjaGVja3MiOiBbCiAgICAgICAgewogICAgICAgICAgInNjYWxlIjogIkwiLAogICAgICAgICAgInZhbHVlIjogNzMsCiAgICAgICAgICAidW5pdCI6ICLQoiIsCiAgICAgICAgICAibGltaXQiOiA3MCwKICAgICAgICAgICJleGNlZWRlZCI6IHRydWUsCiAgICAgICAgICAicmVhc29uIjogItC/0L7QstGL0YjQtdC90L3QsNGPINGH0LDRgdGC0L7RgtCwINGB0L7RhtC40LDQu9GM0L3QviDQttC10LvQsNGC0LXQu9GM0L3Ri9GFINC+0YLQstC10YLQvtCyOiDQvtGC0YDQuNGG0LDQvdC40LUg0YDQsNC30LTRgNCw0LbQtdC90LjRjyDQuCDRgdC/0LvQtdGC0LXQvSwg0L/QvtC70L7QttC40YLQtdC70YzQvdCw0Y8g0L7RhtC10L3QutCwINCy0YHQtdGFINC30L3QsNC60L7QvNGL0YUuINCS0L7Qt9C80L7QttC90LAg0L3QtdC00L7RgdGC0LDRgtC+0YfQvdCw0Y8g0LjRgdC60YDQtdC90L3QvtGB0YLRjCDQvtGC0LLQtdGC0L7QsiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJzY2FsZSI6ICJGIiwKICAgICAgICAgICJ2YWx1ZSI6IDM3LAogICAgICAgICAgInVuaXQiOiAi0KIiLAogICAgICAgICAgImxpbWl0IjogODAsCiAgICAgICAgICAiZXhjZWVkZWQiOiBmYWxzZSwKICAgICAgICAgICJyZWFzb24iOiBudWxsCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAic2NhbGUiOiAiSyIsCiAgICAgICAgICAidmFsdWUiOiAyOSwKICAgICAgICAgICJ1bml0IjogItCiIiwKICAgICAgICAgICJsaW1pdCI6IDcwLAogICAgICAgICAgImV4Y2VlZGVkIjogZmFsc2UsCiAgICAgICAgICAicmVhc29uIjogbnVsbAogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "311485367967fc7f3480-c30640ece8c190e35abb",
+          "file": "release-review.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T17:25:14.602Z",
+    "duration": 150210.271,
+    "expected": 30,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

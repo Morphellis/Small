@@ -1,0 +1,23 @@
+[
+  {
+    engine: 'chromium',
+    count: 2,
+    elapsedMs: 11231,
+    progress: 'Ответили 1 из 71',
+    busy: 'false'
+  },
+  {
+    engine: 'firefox',
+    count: 2,
+    elapsedMs: 11902,
+    progress: 'Ответили 1 из 71',
+    busy: 'false'
+  },
+  {
+    engine: 'webkit',
+    count: 2,
+    elapsedMs: 11284,
+    progress: 'Ответили 1 из 71',
+    busy: 'false'
+  }
+]

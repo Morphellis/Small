@@ -1,0 +1,85 @@
+[WebServer] (node:1144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 21 tests using 3 workers
+
+(node:16368) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21784) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [chromium] › tests\browser\study.spec.ts:68:1 › HTML-карточка переключает тесты и открывает правильный startapp (481ms)
+(node:22604) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\browser\scale-picker.spec.ts:128:1 › учебные подсказки и названия шкал доступны на телефоне (1.7s)
+(node:15792) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › tests\browser\scale-picker.spec.ts:74:1 › изменение и замена ответа показывают серверные Т-баллы (2.7s)
+(node:16748) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 [firefox] › tests\browser\acceptance-second.spec.ts:12:3 › smil: последняя граница, замена и снятие ответа (9.8s)
+  ok  6 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 light (10.5s)
+  ok  7 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 light (5.4s)
+  ok  8 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 light (4.8s)
+  x   5 [firefox] › tests\browser\acceptance-second.spec.ts:85:1 › Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку (12.5s)
+(node:19952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 light (4.7s)
+  ok 10 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 light (5.1s)
+  ok 12 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 dark (5.4s)
+  ok 13 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 dark (5.2s)
+  ok 14 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 dark (4.9s)
+  ok 11 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 dark (11.9s)
+  ok 16 [firefox] › tests\browser\scale-picker.spec.ts:74:1 › изменение и замена ответа показывают серверные Т-баллы (2.9s)
+  ok 15 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 dark (5.2s)
+  ok 18 [firefox] › tests\browser\study.spec.ts:68:1 › HTML-карточка переключает тесты и открывает правильный startapp (558ms)
+  ok 17 [firefox] › tests\browser\scale-picker.spec.ts:128:1 › учебные подсказки и названия шкал доступны на телефоне (2.3s)
+(node:22484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8324) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 20 [webkit] › tests\browser\study.spec.ts:68:1 › HTML-карточка переключает тесты и открывает правильный startapp (900ms)
+  ok 21 [webkit] › tests\browser\scale-picker.spec.ts:128:1 › учебные подсказки и названия шкал доступны на телефоне (3.1s)
+  ok 19 [webkit] › tests\browser\scale-picker.spec.ts:74:1 › изменение и замена ответа показывают серверные Т-баллы (4.5s)
+
+
+  1) [firefox] › tests\browser\acceptance-second.spec.ts:85:1 › Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: locator('#panel')
+    Expected: "false"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" locator('#panel') with timeout 5000ms
+      - waiting for locator('#panel')
+
+
+      4 | const open = async (page: Page, id = 'smol') => {
+      5 |   await page.goto('/#' + id);
+    > 6 |   await expect(page.locator('#panel')).toHaveAttribute('aria-busy','false');
+        |                                        ^
+      7 |   await expect(page.locator(`[data-test="${id}"]`)).toHaveAttribute('aria-selected', 'true');
+      8 | };
+      9 | const answer = (page: Page, n: number, a: string) => page.locator(`#q-${n} button[data-a="${a}"]`);
+        at open (C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\acceptance-second.spec.ts:6:40)
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\acceptance-second.spec.ts:86:3
+
+    Error Context: test-results\acceptance-second-Люшер-от-f8fb1-у-и-переживает-перезагрузку-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\acceptance-second-Люшер-от-f8fb1-у-и-переживает-перезагрузку-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\acceptance-second-Люшер-от-f8fb1-у-и-переживает-перезагрузку-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [firefox] › tests\browser\acceptance-second.spec.ts:85:1 › Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку 
+  20 passed (43.4s)

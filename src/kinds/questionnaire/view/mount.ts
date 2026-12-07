@@ -20,11 +20,14 @@ import { applyAnswer, emptySession, lastAnswer, loadSaved, toSaved, type LastAns
 import type { Answer, KeysResponse, Profile, QuestionnaireSpec, ScoreResponse } from "../types";
 import { createViewCtx, setKeys } from "./context";
 import { layoutHtml } from "./layout";
-import { fitValidityBody, renderImpact, renderStrip, renderValidity, type ValidityEls } from "./panel";
+import { renderImpact, renderStrip, renderValidity, type ValidityEls } from "./panel";
 import { renderTable } from "./profileTable";
 import { renderBars, renderChart, type ProfileViewData } from "./profileViews";
 import { applyKeys, buildQuestions, renderQuestion } from "./questions";
 import { buildSheet, renderSheetCell } from "./sheet";
+import { bindScalePicker } from './scalePicker';
+import { bindSheetSize } from './sheetSize';
+import { bindTrainingGoals } from './trainingGoals';
 
 const KEY_ANSWER: Record<string, Answer> = { Digit1: "Y", Numpad1: "Y", KeyY: "Y", Digit2: "N", Numpad2: "N", KeyN: "N", Digit3: "?", Numpad3: "?", Slash: "?" };
 
@@ -33,8 +36,10 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   const scope = createScope();
   const WIDE = window.matchMedia("(min-width: 1001px)");
   const NARROW = window.matchMedia("(max-width: 1000px)");
+  const SHORT_LANDSCAPE = window.matchMedia('(min-width:600px) and (max-width:1000px) and (max-height:500px)');
 
   root.innerHTML = layoutHtml(ctx, v.dk);
+  bindTrainingGoals(root,scope);
   const el = {
     panel: byId(root, "panel"),
     layout: byId(root, "layout"),
@@ -54,7 +59,17 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
     questions: byId(root, "questions"),
     sheetGrid: byId(root, "sheetGrid")
   };
-  const validity: ValidityEls = { root: byId<HTMLDetailsElement>(root, "validity"), summary: byId(root, "validitySum"), body: byId(root, "validityBody") };
+  const validity: ValidityEls = { root: byId(root, "validity"), summary: byId(root, "validitySum") };
+  const headerFeedback = el.impact.parentElement!;
+  function placeStrip() {
+    const host = WIDE.matches ? headerFeedback : byId(root, 'resultStrip');
+    host.append(el.impact, el.strip);
+    const details = el.impact.querySelector<HTMLDetailsElement>('.impact-details');
+    if (details) details.open = WIDE.matches;
+  }
+  placeStrip();
+  bindSheetSize(root, el.side, scope);
+  scope.on(WIDE, 'change', placeStrip);
 
   // ---------- состояние ----------
   const saved = readProgress<Saved>(def.storageKey);
@@ -87,7 +102,7 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   function renderRow(i: number) {
     const a = session.answers[i];
     const isLast = lastQ === i;
-    renderQuestion(v, questionEl(i), i, a, { cur: i === cur, last: isLast });
+    renderQuestion(v, questionEl(i), i, a, { cur: i === cur, last: isLast }, scoreCurrent && last?.q === i ? last : null);
     renderSheetCell(sheetCell(i), i, a, session.history[i], isLast);
   }
 
@@ -168,7 +183,6 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
     const answered = session.answers.filter((a) => a !== null).length;
     validity.root.className = "validity pending";
     validity.summary.textContent = answered < v.n ? "Тест не завершён · ожидание расчёта" : "Ожидание расчёта";
-    validity.body.textContent = "Результат текущих ответов ещё не получен. Предыдущие баллы не относятся к текущему набору ответов.";
   }
 
   function renderScores() {
@@ -178,10 +192,9 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
       el.chart.replaceChildren();
       el.bars.replaceChildren();
       el.scoreBody.replaceChildren();
-      el.strip.replaceChildren();
+      el.strip.innerHTML = '<div class="loading-skeleton" aria-hidden="true"></div>'.repeat(4);
       validity.root.className = "validity pending";
       validity.summary.textContent = "… Расчёт";
-      validity.body.textContent = "Ожидание расчёта текущих ответов.";
       el.impact.className = "impact";
       el.impact.innerHTML = `<span class="impact-empty">Загрузка баллов…</span>`;
       return;
@@ -196,9 +209,12 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
 
   function renderLayout() {
     el.layout.classList.toggle("no-side", !prefs.showProfile);
+    const compare = SHORT_LANDSCAPE.matches && prefs.showProfile;
+    el.layout.classList.toggle('comparison',compare);
+    el.panel.classList.toggle('comparison',compare);
     el.sideOpen.hidden = prefs.showProfile;
-    // Открытый профиль уже показывает шкалы; на телефоне не дублируем их в шапке.
-    el.strip.hidden = prefs.showProfile;
+    // На узком экране полоска находится внутри результатов, на широком — в шапке.
+    el.strip.hidden = WIDE.matches && prefs.showProfile;
     setPressed(el.toggleProfile, prefs.showProfile);
     el.toggleProfile.setAttribute("aria-expanded", String(prefs.showProfile));
     const view = prefs.profileView;
@@ -214,6 +230,10 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
       b.tabIndex = on ? 0 : -1;
     }
     setPressed(el.keyBtn, prefs.keyMode);
+    const keyLabel = 'Решебник';
+    el.keyBtn.querySelector('.long')!.textContent = keyLabel;
+    el.keyBtn.querySelector('.short')!.textContent = keyLabel;
+    el.keyBtn.setAttribute('aria-label',keyLabel);
     document.body.classList.toggle("keymode", prefs.keyMode);
     for (const k of el.questions.querySelectorAll<HTMLElement>(".q-key")) k.hidden = !prefs.keyMode;
     updatePanelHeight();
@@ -299,12 +319,14 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   }
 
   function setPrefs(change: Partial<typeof prefs>) {
+    const returnFocus=change.showProfile===false && el.side.contains(document.activeElement);
     Object.assign(prefs, change);
     renderLayout();
     saver.schedule();
     if (change.showProfile === true && NARROW.matches) {
       el.side.querySelector<HTMLElement>('[role="tab"][aria-selected="true"]')?.focus({ preventScroll: true });
-    } else if (change.showProfile === false && el.side.contains(document.activeElement)) {
+      if (SHORT_LANDSCAPE.matches) questionEl(cur).scrollIntoView({block:'start'});
+    } else if (returnFocus) {
       el.toggleProfile.focus({ preventScroll: true });
     }
   }
@@ -348,8 +370,17 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
       delete el.strip.dataset.stale;
       byId(root, "scoreState").hidden = true;
       renderScores();
+      if (q !== null) renderRow(q);
       // Строка «что изменил ответ» в шапке могла стать выше и закрыть вопрос, к которому только что перешли.
       if (followCur || restoreCur) scrollToQuestion(cur);
+      else if (q !== null && q === cur && NARROW.matches) {
+        // Keep the statement readable after asynchronous feedback, including when
+        // removing a previous card's details changes document flow above it.
+        updatePanelHeight();
+        const text = questionEl(q).querySelector('.q-text')!.getBoundingClientRect();
+        const top = Math.max(8, el.panel.getBoundingClientRect().bottom + 8);
+        if (text.top < top) window.scrollBy({ top: text.top - top, behavior: 'instant' });
+      }
       restoreCur = false;
       followCur = false;
     },
@@ -360,12 +391,13 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
     onError() {
       el.impact.className = "impact miss";
       el.impact.innerHTML = `<span class="imp-note">Соединение с сервером отсутствует. Ответы сохранены. Расчёт возобновится после восстановления соединения.</span>`;
+      toast('Нет соединения. Ответы сохранены; расчёт продолжится после восстановления связи.');
     }
   });
 
   /** Ключ по отслеживаемым шкалам и свой список ответов: строки ключа, подсветка, «что дал ответ». */
   const keys = createSync(scope, {
-    send: (signal) => api<KeysResponse>(`api/questionnaire/${def.id}/keys`, { signal }),
+    send: (signal) => api<KeysResponse>(`api/questionnaire/${def.id}/keys?scales=${encodeURIComponent([...v.focus].join(','))}`, { signal }),
     onResult(r) {
       setKeys(v, r);
       applyKeys(v, el.questions);
@@ -375,10 +407,19 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   });
 
   // ---------- события ----------
+  const scaleDialog = bindScalePicker(v,root,scope,() => {
+    v.keysReady = false;
+    v.keys = def.questions.map(() => []);
+    if (last) last = lastAnswer(def,last.q,last.before,last.after,v.focus);
+    applyKeys(v,el.questions);
+    for (let i=0;i<v.n;i++) if(session.answers[i] !== null) renderRow(i);
+    renderScores();
+    keys.request();
+  });
   scope.on(el.questions, "focusin", (e) => {
     const li = (e.target as Element).closest<HTMLElement>(".q");
     if (li) {
-      if (NARROW.matches && prefs.showProfile) setPrefs({ showProfile: false });
+      if (NARROW.matches && prefs.showProfile && !SHORT_LANDSCAPE.matches) setPrefs({ showProfile: false });
       if (Number(li.dataset.i) !== cur) setCur(Number(li.dataset.i), false);
       if ((e.target as Element).matches(":focus-visible")) scrollToQuestion(cur);
     }
@@ -403,7 +444,7 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   });
 
   scope.on(el.sheetGrid, "focusin", () => {
-    if (NARROW.matches && prefs.showProfile) setPrefs({ showProfile: false });
+    if (NARROW.matches && prefs.showProfile && !SHORT_LANDSCAPE.matches) setPrefs({ showProfile: false });
   });
   scope.on(el.sheetGrid, "click", (e) => {
     const c = (e.target as Element).closest<HTMLElement>(".cell");
@@ -426,19 +467,25 @@ export function mountQuestionnaire(def: QuestionnaireSpec, root: HTMLElement, ct
   for (const b of el.viewButtons) scope.on(b, "click", () => setPrefs({ profileView: b.dataset.view as ProfileView }));
   scope.on(el.toggleProfile, "click", () => setPrefs({ showProfile: !prefs.showProfile }));
   scope.on(el.sideOpen, "click", () => setPrefs({ showProfile: true }));
-  scope.on(byId(root, "sideClose"), "click", () => setPrefs({ showProfile: false }));
+  function closeProfile() {
+    setPrefs({showProfile:false});
+    // WebKit does not necessarily focus a button on pointer click.
+    el.toggleProfile.focus();
+  }
+  scope.on(byId(root, "sideClose"), "click", closeProfile);
   // При смене ширины (поворот телефона, окно) — к умолчанию: справа колонка, на узком экране шторка закрыта.
   scope.on(WIDE, "change", () => setPrefs({ showProfile: WIDE.matches }));
+  scope.on(SHORT_LANDSCAPE, 'change', () => {
+    renderLayout();
+    if (SHORT_LANDSCAPE.matches && prefs.showProfile) questionEl(cur).scrollIntoView({block:'start'});
+  });
   scope.on(byId(root, "resetBtn"), "click", resetAll);
-  scope.on(validity.root, "toggle", () => fitValidityBody(validity));
-  // Пояснение к достоверности открывается поверх вопросов — закрываем его кликом мимо.
-  scope.on(document, "click", (e) => { if (validity.root.open && !validity.root.contains(e.target as Node)) validity.root.open = false; });
 
   scope.on(document, "keydown", (e) => {
+    if (scaleDialog.open) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.code === "Escape") {
-      if (validity.root.open) validity.root.open = false;
-      else if (!WIDE.matches && prefs.showProfile) setPrefs({ showProfile: false });
+      if (!WIDE.matches && prefs.showProfile) closeProfile();
       return;
     }
     if (!shortcutsEnabled() || e.repeat || e.isComposing || isTyping(e.target)) return;

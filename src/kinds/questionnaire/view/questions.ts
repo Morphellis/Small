@@ -5,30 +5,29 @@
  */
 import { escapeHtml } from "../../../app/html";
 import { answerEffect } from "../model";
+import type { LastAnswer } from "../model";
 import type { Answer, MaybeAnswer } from "../types";
+import { keyDirections } from '../training';
 import { WORD, type ViewCtx } from "./context";
 
-const scalesWord = (list: string[]) => (list.length > 1 ? "шкалы " : "шкала ") + list.join(", ");
-
-/** Строка ключа: «Ответ: «Нет» · Ключ: «Да» → шкалы F, 1 · «Нет» → шкала 3». */
+/** Направление ответа по прямому ключу выбранных шкал. */
 function keyLineHtml(v: ViewCtx, i: number): string {
-  if (!v.keysReady) return `<span class="key-label">Ключ:</span><span class="none">загружается…</span>`;
+  if (!v.keysReady) return `<span class="key-label">Решебник:</span><span class="none">загружается…</span>`;
   const keys = v.keys[i].filter((k) => v.focus.has(k.scale));
-  const hint = v.useHints ? v.hints[i + 1] : undefined;
-  const ans = hint ? `<span class="key-label">Ответ:</span><b class="ans-${hint === "?" ? "dk" : hint}">«${WORD[hint]}»</b><span class="sep">·</span>` : "";
-  if (!keys.length) return `${ans}<span class="key-label">Ключ:</span><span class="none">не влияет на отслеживаемые шкалы</span>`;
-  const parts = (["Y", "N"] as const).flatMap((a) => {
-    const list = keys.filter((k) => k.answer === a).map((k) => k.scale);
-    return list.length ? [`<span class="tag"><b class="ans-${a}">«${WORD[a]}»</b> → ${scalesWord(list)}</span>`] : [];
-  });
-  return `${ans}<span class="key-label">Ключ:</span>${parts.join(`<span class="sep">·</span>`)}`;
+  if (!keys.length) return `<span class="none">Нет подсказок для выбранных шкал.</span>`;
+  const directions = keyDirections(keys,v.focus);
+  const parts = (['raise','hold'] as const).flatMap(goal=>(['Y','N'] as const).flatMap(a=>{
+    const list=directions.filter(k=>k.answer===a&&k.goal===goal).map(k=>k.scale);
+    const action=goal==='hold'?'НЕ повышать':'повысить';
+    return list.length?[`<span class="tag" data-answer="${a}" data-goal="${goal}">Чтобы ${action} ${list.length>1?'шкалы':'шкалу'} ${escapeHtml(list.map(s=>v.def.scaleInfo[s].name).join(', '))}, ответьте <b class="ans-${a}">«${WORD[a]}»</b>.</span>`]:[];
+  }));
+  const conflict=new Set(directions.map(k=>k.answer)).size>1?'<span class="key-conflict">Для этих шкал нужны разные ответы.</span>':'';
+  return `<span class="key-label">Решебник:</span>${parts.join(`<span class="sep">·</span>`)}${conflict}`;
 }
 
-/** Какие кнопки подсвечивать в режиме ключа: свой «правильный» ответ или все ответы, дающие баллы. */
+/** Подсветка следует учебным направлениям: L/F не повышаем, остальные повышаем. */
 function keyAnswers(v: ViewCtx, i: number): Answer[] {
-  if (v.useHints) return v.hints[i + 1] ? [v.hints[i + 1]] : [];
-  if (!v.keyHighlight) return [];
-  return [...new Set(v.keys[i].filter((k) => v.focus.has(k.scale)).map((k) => k.answer))];
+  return [...new Set(keyDirections(v.keys[i],v.focus).map(k=>k.answer))];
 }
 
 export function buildQuestions(v: ViewCtx, list: HTMLElement): void {
@@ -37,18 +36,21 @@ export function buildQuestions(v: ViewCtx, list: HTMLElement): void {
   const html = v.def.questions.map((text, i) =>
     `<li class="q" id="q-${i + 1}" data-i="${i}">` +
     `<span class="q-num">${i + 1}</span>` +
-    `<div class="q-body"><p class="q-text">${escapeHtml(text)}</p><div class="q-key" hidden>${keyLineHtml(v, i)}</div><div class="q-impact" hidden></div></div>` +
-    `<div class="q-btns" role="group" aria-label="Ответ на вопрос ${i + 1}">${buttons}</div></li>`
+    `<div class="q-body"><p class="q-text">${escapeHtml(text)}</p><div class="q-key" hidden>${keyLineHtml(v, i)}</div></div>` +
+    `<div class="q-btns" role="group" aria-label="Ответ на вопрос ${i + 1}">${buttons}</div><div class="q-impact" hidden></div></li>`
   );
   // Одна вставка целиком быстрее, чем сотни отдельных (566 вопросов СМИЛ).
   list.innerHTML = html.join("");
 }
 
-/** Ключ пришёл: строки ключа под вопросами и подсветка ответов, которые дают баллы. */
+/** Ключ пришёл: пояснения и подсветка ответов для выбранных учебных целей. */
 export function applyKeys(v: ViewCtx, list: HTMLElement): void {
   for (const li of list.children) {
     const i = Number((li as HTMLElement).dataset.i);
-    li.querySelector(".q-key")!.innerHTML = keyLineHtml(v, i);
+    const key=li.querySelector(".q-key")!;
+    key.innerHTML = keyLineHtml(v, i);
+    key.classList.toggle("is-empty",v.keysReady&&!v.keys[i].some(k=>v.focus.has(k.scale)));
+    li.querySelectorAll('.scores-key').forEach(b => b.classList.remove('scores-key'));
     for (const a of keyAnswers(v, i)) li.querySelector(`button[data-a="${a}"]`)!.classList.add("scores-key");
   }
 }
@@ -59,7 +61,7 @@ export function noScoreText(v: ViewCtx, i: number, a: Answer): string {
   if (!v.keysReady) return "";
   const { other, alt } = answerEffect(v.keys[i], v.focus, a);
   return other.length
-    ? `Ответ «${WORD[a]}» не добавляет баллы. Ответ «${WORD[alt]}» добавляет баллы по шкалам: ${other.join(", ")}`
+    ? `«${WORD[a]}» не добавляет баллы по выбранным шкалам. «${WORD[alt]}» добавляет баллы: ${escapeHtml(other.map(s => `${s}: ${v.def.scaleInfo[s].title}`).join(', '))}`
     : "Ответ не влияет на отслеживаемые шкалы";
 }
 
@@ -70,12 +72,12 @@ export function noScoreText(v: ViewCtx, i: number, a: Answer): string {
 function impactHtml(v: ViewCtx, i: number, a: Answer): string {
   if (a !== "?") {
     const { mine } = answerEffect(v.keys[i], v.focus, a);
-    if (mine.length) return `<span class="lead">Ответ «${WORD[a]}»:</span>` + mine.map((s) => `<span class="chip plus"><b>${s}</b><i>+1</i></span>`).join("");
+    if (mine.length) return `<span class="lead">Ответ «${WORD[a]}» добавляет баллы:</span>` + mine.map((s) => `<span class="chip plus"><b>${escapeHtml(s)}: ${escapeHtml(v.def.scaleInfo[s].title)}</b></span>`).join("");
   }
   return `<span class="quiet">${noScoreText(v, i, a)}</span>`;
 }
 
-export function renderQuestion(v: ViewCtx, li: HTMLElement, i: number, a: MaybeAnswer, state: { cur: boolean; last: boolean }): void {
+export function renderQuestion(v: ViewCtx, li: HTMLElement, i: number, a: MaybeAnswer, state: { cur: boolean; last: boolean }, change: LastAnswer | null = null): void {
   for (const b of li.querySelectorAll<HTMLButtonElement>("button")) {
     const on = b.dataset.a === a;
     b.classList.toggle("on", on);
@@ -84,6 +86,10 @@ export function renderQuestion(v: ViewCtx, li: HTMLElement, i: number, a: MaybeA
   const impact = li.querySelector<HTMLElement>(".q-impact")!;
   impact.hidden = a === null || !v.keysReady;
   if (!impact.hidden) impact.innerHTML = impactHtml(v, i, a!);
+  if (change?.changed.length) {
+    impact.hidden = false;
+    impact.innerHTML = `<span class="lead">${a === null ? 'Ответ снят.' : `После ответа «${WORD[a]}»:`}</span>` + change.changed.map(s => `<span class="chip plus"><b>${escapeHtml(s)}: ${escapeHtml(v.def.scaleInfo[s].title)}</b><span>Т-балл: ${v.fmtT(change.before.t[s], change.before.extrapolated[s])} → ${v.fmtT(change.after.t[s], change.after.extrapolated[s])}</span></span>`).join('');
+  }
   li.classList.toggle("last", state.last && a !== null);
   li.classList.toggle("cur", state.cur);
 }

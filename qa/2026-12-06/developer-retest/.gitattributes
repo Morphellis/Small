@@ -1,0 +1,4 @@
+# Keep evidence hashes stable across checkout platforms; logs are raw tool output.
+* -text
+*.log -diff
+original/* -diff

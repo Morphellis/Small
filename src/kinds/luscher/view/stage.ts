@@ -88,6 +88,5 @@ export function stageHtml(def: LuscherDef, d: Derived, keyMode: boolean, layout:
       ${step.kind === "pause" ? "" : `<p class="lu-ask${isDislikePhase(def.variant, step, k) ? " dis" : ""}">${questionHtml(def, step, k)}</p>`}
       ${note}
       ${bodyHtml(step, picks, k, hint, layout)}
-      ${chosen}
-      <p class="keys-hint">Клавиши: <kbd>1</kbd>, <kbd>2</kbd>… — карточка по порядку · <kbd>Backspace</kbd> отменить выбор${step.kind === "pause" ? " · <kbd>Enter</kbd> продолжить" : ""}</p>`;
+      ${chosen}`;
 }

@@ -1,0 +1,16 @@
+[
+  { height: 320, large: false, listHeight: 672, focus: true },
+  { height: 320, large: true, listHeight: 904, focus: true },
+  { height: 400, large: false, listHeight: 672, focus: true },
+  { height: 400, large: true, listHeight: 904, focus: true },
+  { height: 401, large: false, listHeight: 672, focus: true },
+  { height: 401, large: true, listHeight: 904, focus: true },
+  { height: 480, large: false, listHeight: 672, focus: true },
+  { height: 480, large: true, listHeight: 904, focus: true },
+  { height: 500, large: false, listHeight: 672, focus: true },
+  { height: 500, large: true, listHeight: 904, focus: true },
+  { height: 501, large: false, listHeight: 672, focus: true },
+  { height: 501, large: true, listHeight: 904, focus: true },
+  { height: 568, large: false, listHeight: 672, focus: true },
+  { height: 568, large: true, listHeight: 904, focus: true }
+]

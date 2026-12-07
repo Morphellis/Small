@@ -1,0 +1,26 @@
+[
+  {
+    "theme": "light",
+    "html": "rgb(255, 255, 255)",
+    "body": "rgb(244, 246, 250)",
+    "panel": "rgb(255, 255, 255)",
+    "meta": [
+      {
+        "content": "#fff",
+        "media": ""
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "html": "rgb(27, 36, 51)",
+    "body": "rgb(17, 24, 36)",
+    "panel": "rgb(27, 36, 51)",
+    "meta": [
+      {
+        "content": "#1b2433",
+        "media": ""
+      }
+    ]
+  }
+]

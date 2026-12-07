@@ -1,0 +1,190 @@
+[
+  {
+    "theme": "light",
+    "name": "Шаг 1 из 9\nАхроматические цвета-like",
+    "file": "stable-luscher-full-light-1.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 1 из 9\nАхроматические цвета-dislike",
+    "file": "stable-luscher-full-light-2.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 2 из 9\nВосьмицветовой ряд, выбор 1-like",
+    "file": "stable-luscher-full-light-3.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 2 из 9\nВосьмицветовой ряд, выбор 1-dislike",
+    "file": "stable-luscher-full-light-4.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 3 из 9\nТаблица 3: основные цвета-like",
+    "file": "stable-luscher-full-light-5.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 4 из 9\nТаблица 4: оттенки синего-like",
+    "file": "stable-luscher-full-light-6.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 5 из 9\nТаблица 5: оттенки зелёного-like",
+    "file": "stable-luscher-full-light-7.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 6 из 9\nТаблица 6: оттенки красного-like",
+    "file": "stable-luscher-full-light-8.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 7 из 9\nТаблица 7: оттенки жёлтого-like",
+    "file": "stable-luscher-full-light-9.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 8 из 9\nФигуры-like",
+    "file": "stable-luscher-full-light-10.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 8 из 9\nФигуры-dislike",
+    "file": "stable-luscher-full-light-11.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 9 из 9\nВосьмицветовой ряд, выбор 2-like",
+    "file": "stable-luscher-full-light-12.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "Шаг 9 из 9\nВосьмицветовой ряд, выбор 2-dislike",
+    "file": "stable-luscher-full-light-13.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "name": "done-like",
+    "file": "stable-luscher-full-light-14.png",
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "finished": true
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 1 из 9\nАхроматические цвета-like",
+    "file": "stable-luscher-full-dark-1.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 1 из 9\nАхроматические цвета-dislike",
+    "file": "stable-luscher-full-dark-2.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 2 из 9\nВосьмицветовой ряд, выбор 1-like",
+    "file": "stable-luscher-full-dark-3.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 2 из 9\nВосьмицветовой ряд, выбор 1-dislike",
+    "file": "stable-luscher-full-dark-4.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 3 из 9\nТаблица 3: основные цвета-like",
+    "file": "stable-luscher-full-dark-5.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 4 из 9\nТаблица 4: оттенки синего-like",
+    "file": "stable-luscher-full-dark-6.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 5 из 9\nТаблица 5: оттенки зелёного-like",
+    "file": "stable-luscher-full-dark-7.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 6 из 9\nТаблица 6: оттенки красного-like",
+    "file": "stable-luscher-full-dark-8.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 7 из 9\nТаблица 7: оттенки жёлтого-like",
+    "file": "stable-luscher-full-dark-9.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 8 из 9\nФигуры-like",
+    "file": "stable-luscher-full-dark-10.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 8 из 9\nФигуры-dislike",
+    "file": "stable-luscher-full-dark-11.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 9 из 9\nВосьмицветовой ряд, выбор 2-like",
+    "file": "stable-luscher-full-dark-12.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "Шаг 9 из 9\nВосьмицветовой ряд, выбор 2-dislike",
+    "file": "stable-luscher-full-dark-13.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "name": "done-like",
+    "file": "stable-luscher-full-dark-14.png",
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "finished": true
+  },
+  {
+    "id": "smil",
+    "question": 41,
+    "length": 138,
+    "overflow": false
+  },
+  {
+    "id": "mmil",
+    "question": 79,
+    "length": 139,
+    "overflow": false
+  }
+]

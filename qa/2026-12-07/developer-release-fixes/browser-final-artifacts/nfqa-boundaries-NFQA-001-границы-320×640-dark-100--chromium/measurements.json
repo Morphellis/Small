@@ -1,0 +1,31 @@
+{
+  "width": 320,
+  "height": 640,
+  "theme": "dark",
+  "large": false,
+  "measurements": {
+    "listHeight": 672,
+    "scrollHeight": 672,
+    "formOverflow": "auto",
+    "dialog": {
+      "x": 12,
+      "y": 12,
+      "width": 296,
+      "height": 616,
+      "top": 12,
+      "right": 308,
+      "bottom": 628,
+      "left": 12
+    },
+    "form": {
+      "x": 25,
+      "y": 25,
+      "width": 270,
+      "height": 590,
+      "top": 25,
+      "right": 295,
+      "bottom": 615,
+      "left": 25
+    }
+  }
+}

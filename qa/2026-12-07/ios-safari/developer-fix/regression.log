@@ -1,0 +1,28 @@
+[WebServer] (node:19732) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 15 tests using 3 workers
+
+(node:10064) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [webkit] › tests\browser\acceptance.spec.ts:113:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (1.2s)
+  ok  2 [webkit] › tests\browser\acceptance-second.spec.ts:145:1 › поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель (3.2s)
+  ok  3 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 light (8.4s)
+  ok  5 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 light (11.5s)
+  ok  4 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 light (14.3s)
+  ok  6 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 dark (8.1s)
+  ok  8 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 dark (11.4s)
+  ok  9 [webkit] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 light text=100% (11.2s)
+  ok  7 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 dark (14.3s)
+  ok 10 [webkit] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 light text=200% (11.3s)
+  ok 11 [webkit] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 dark text=100% (10.8s)
+  ok 12 [webkit] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 dark text=200% (10.5s)
+  ok 13 [webkit] › tests\browser\nfqa.spec.ts:75:114 › NFQA-002 regression smol 390×844 (2.2s)
+  ok 15 [webkit] › tests\browser\nfqa.spec.ts:75:114 › NFQA-002 regression mmil 390×844 (3.5s)
+  ok 14 [webkit] › tests\browser\nfqa.spec.ts:75:114 › NFQA-002 regression smil 390×844 (4.7s)
+
+  15 passed (44.2s)

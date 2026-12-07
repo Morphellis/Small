@@ -29,8 +29,8 @@ export function buttonHtml(b: ButtonSpec): string {
     `<span class="long">${escapeHtml(b.label)}</span><span class="short">${escapeHtml(b.short ?? b.label)}</span></button>`;
 }
 
-/** Кнопка «Эталонные ответы» (режим ключа) — есть у всех тренажёров. Включена — кнопка залита зелёным. */
-export const keyButton = (pressed = false): ButtonSpec => ({ id: "keyBtn", label: "Эталонные ответы", cls: "btn-key", pressed });
+/** «Решебник» включает подсказки по ключу; состояние отражается в aria-pressed. */
+export const keyButton = (pressed = false): ButtonSpec => ({ id: "keyBtn", label: "Решебник", cls: "btn-key", pressed });
 
 export interface HeaderOptions {
   id?: string;
@@ -41,6 +41,7 @@ export interface HeaderOptions {
   afterSwitch?: string;
   /** Кнопки теста перед темой и «Сбросить». */
   actions?: string[];
+  extraActions?: string[];
   /** Строки под шапкой внутри липкой панели. */
   below?: string;
   resetTitle?: string;
@@ -56,9 +57,12 @@ export function headerHtml(ctx: AppContext, o: HeaderOptions = {}): string {
         <span class="spacer"></span>
         <div class="header-actions">
         ${(o.actions ?? []).join("\n        ")}
-        <button type="button" class="btn btn-shortcuts" id="shortcutsBtn" aria-label="Горячие клавиши" aria-pressed="true">⌨</button>
+        <details class="header-tools" id="headerTools"><summary aria-label="Настройки" title="Настройки">···</summary><div class="header-tools-menu">
+        ${(o.extraActions ?? []).join('\n')}
+        <button type="button" class="btn btn-shortcuts" id="shortcutsBtn" aria-label="Горячие клавиши: выключены" aria-pressed="false"><span>Горячие клавиши</span><span class="shortcut-state" aria-hidden="true">Выкл</span></button>
         <button type="button" class="btn btn-theme" id="themeBtn" aria-label="Переключить тему"></button>
         ${buttonHtml({ id: "resetBtn", label: "Сбросить", short: "↺", cls: "btn-reset", title: o.resetTitle ?? "Сбросить результаты" })}
+        </div></details>
         </div>
       </div>
       ${o.below ?? ""}
@@ -69,8 +73,11 @@ export function headerHtml(ctx: AppContext, o: HeaderOptions = {}): string {
 /** Оживить общую часть шапки: переключатель тестов и кнопку темы. */
 export function bindHeader(root: ParentNode, ctx: AppContext, scope: Scope): void {
   bindTestSwitch(root, ctx, scope.signal);
-  bindShortcuts(root.querySelector<HTMLElement>("#shortcutsBtn")!, scope.signal);
+  bindShortcuts(root.querySelector<HTMLElement>("#shortcutsBtn")!, scope.signal, ctx.currentId.startsWith('luscher'));
   bindThemeButton(root.querySelector<HTMLElement>("#themeBtn")!, scope.signal);
+  const tools = root.querySelector<HTMLDetailsElement>('#headerTools')!;
+  scope.on(document,'click',e => { if(!tools.contains(e.target as Node)) tools.open=false; });
+  scope.on(document,'keydown',e => { if(e.key==='Escape' && tools.open){ tools.open=false; tools.querySelector('summary')?.focus(); } });
 }
 
 /** Показать состояние кнопки-переключателя. */

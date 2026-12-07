@@ -1,7 +1,9 @@
-import { expect, test, type Page } from '@playwright/test';
+import {acceptScalePicker} from './fixtures';
+import { expect, test, type Page } from './fixtures';
 
-const open = async (page: Page, id = 'smol') => {
+const open = async (page: Page, id = 'smol', waitForScore = true) => {
   await page.goto('/#' + id);
+  if (waitForScore && ['smol','smil','mmil'].includes(id)) await expect(page.locator('#panel')).toHaveAttribute('aria-busy','false');
   await expect(page.locator(`[data-test="${id}"]`)).toHaveAttribute('aria-selected', 'true');
 };
 const answer = (page: Page, n: number, a: string) => page.locator(`#q-${n} button[data-a="${a}"]`);
@@ -24,10 +26,14 @@ for (const [id, count] of [['smol', 71], ['smil', 566], ['mmil', 377]] as const)
 test('изоляция ответов трёх опросников при циклических переходах', async ({ page }) => {
   await open(page);
   for (const id of ['smol', 'smil', 'mmil']) {
+    await page.locator('.test-trigger').click();
+
     await page.locator(`[data-test="${id}"]`).click();
     await answer(page, 7, id === 'smil' ? '?' : id === 'smol' ? 'Y' : 'N').click();
   }
   for (const [id, a, total] of [['smol', 'Y', 71], ['smil', '?', 566], ['mmil', 'N', 377]]) {
+    await page.locator('.test-trigger').click();
+
     await page.locator(`[data-test="${id}"]`).click();
     await expect(answer(page, 7, String(a))).toHaveAttribute('aria-pressed', 'true');
     await expect(page.locator('#progressText')).toHaveText(`Ответили 1 из ${total}`);
@@ -38,7 +44,7 @@ test('отмена сброса и импорта не меняет ответы
   await open(page);
   await answer(page, 9, 'Y').click();
   page.on('dialog', dialog => dialog.dismiss());
-  await page.locator('#resetBtn').click();
+  await page.locator('#headerTools summary').click(); await page.locator('#resetBtn').click();
   await expect(answer(page, 9, 'Y')).toHaveAttribute('aria-pressed', 'true');
   await page.locator('#importProgress').setInputFiles({ name: 'empty.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({format:'trainer-progress',version:1,entries:{'smol-trainer-v1':null}})) });
   await page.reload();
@@ -48,6 +54,8 @@ test('отмена сброса и импорта не меняет ответы
 test('перенос двух опросников в новый независимый браузерный контекст', async ({ page, browser }, info) => {
   await open(page);
   await answer(page, 71, '?').click();
+  await page.locator('.test-trigger').click();
+
   await page.locator('[data-test="mmil"]').click();
   await answer(page, 377, 'N').click();
   await page.locator('.progress-transfer summary').click();
@@ -58,12 +66,17 @@ test('перенос двух опросников в новый независ�
   const other = await browser.newContext();
   try {
     const fresh = await other.newPage();
+    await acceptScalePicker(fresh);
     await fresh.goto('http://127.0.0.1:9188/#smol');
     fresh.on('dialog', d => d.accept());
     await fresh.locator('#importProgress').setInputFiles(path);
     await expect(answer(fresh, 71, '?')).toHaveAttribute('aria-pressed', 'true');
+    await fresh.locator('.test-trigger').click();
+
     await fresh.locator('[data-test="mmil"]').click();
     await expect(answer(fresh, 377, 'N')).toHaveAttribute('aria-pressed', 'true');
+    await fresh.locator('.test-trigger').click();
+
     await fresh.locator('[data-test="smil"]').click();
     await expect(fresh.locator('#progressText')).toHaveText('Ответили 0 из 566');
   } finally { await other.close(); }
@@ -89,11 +102,15 @@ test('быстрый переход во время задержанного п�
     await route.continue().catch(() => {});
   });
   await answer(page, 1, 'N').click();
+  await page.locator('.test-trigger').click();
+
   await page.locator('[data-test="luscher8"]').click();
   await expect(page.locator('.lu-card')).toHaveCount(8);
   await page.waitForTimeout(1000);
   await expect(page.locator('#progressText')).toHaveCount(0);
   await expect(page.locator('.lu-card')).toHaveCount(8);
+  await page.locator('.test-trigger').click();
+
   await page.locator('[data-test="smol"]').click();
   await expect(answer(page, 1, 'N')).toHaveAttribute('aria-pressed', 'true');
 });
@@ -219,10 +236,15 @@ for (const id of ['smol', 'luscher8']) {
       await route.continue().catch(() => {});
     });
     try {
-      await open(page, id);
+      // Navigation stays usable while the initial score request is pending.
+      await open(page, id, false);
+      const recovered = id === 'smol'
+        ? page.waitForResponse(r=>r.url().endsWith('/smol/score')&&r.status()===200)
+        : null;
       if (id === 'smol') await answer(page, 2, 'Y').click();
       else await page.locator('#luStage button[data-v]').first().click();
       await expect.poll(() => requests, {timeout:18000}).toBeGreaterThan(1);
+      if(recovered) expect((await(await recovered).json()).profile.answered).toBe(1);
       await expect(page.locator(id === 'smol' ? '#panel' : '#luResults')).toHaveAttribute('aria-busy','false');
       if (id === 'smol') await expect(page.locator('#progressText')).toHaveText('Ответили 1 из 71');
       else await expect(page.locator('.lu-chosen .lu-chip')).toHaveCount(1);

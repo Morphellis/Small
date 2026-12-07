@@ -8,34 +8,33 @@ import { signed, WORD, type ViewCtx } from "./context";
 import { noScoreText } from "./questions";
 
 /*
- * Что сделал именно последний ответ: по каждой затронутой шкале из focus — на сколько изменились сырые
- * баллы (или поправка K) и как сдвинулся Т-балл. Остальные затронутые шкалы перечислены мелко в конце.
+ * Изменение Т-баллов после последнего ответа, включая влияние поправки K.
  */
 export function renderImpact(v: ViewCtx, box: HTMLElement, last: LastAnswer | null, answer: MaybeAnswer): void {
   if (!last) {
     box.className = "impact is-empty";
-    box.innerHTML = `<span class="impact-empty">Выберите ответ для просмотра изменений шкал.</span>`;
+    box.innerHTML = `<span class="impact-empty">Ответьте на вопрос. Здесь появятся изменения шкал.</span>`;
     return;
   }
   const { q: i, before, after } = last;
   const badge = answer === null ? `<span class="ans none">снят</span>` : `<span class="ans ${answer === "?" ? "dk" : answer}">${WORD[answer]}</span>`;
   const chips = last.changed.map((s) => {
-    const dRaw = after.raw[s] - before.raw[s];
     const dT = after.t[s] - before.t[s];
-    const down = dRaw < 0 || (dRaw === 0 && dT < 0);
-    const what = dRaw !== 0 ? `${signed(dRaw, 0)} <small>сырых</small>` : "поправка K";
-    return `<span class="imp-chip${down ? " minus" : ""}" title="${v.scaleLabel(s)}"><b>${s}</b>` +
-      `<span class="d">${what}</span><span class="t">Т ${v.fmtT(before.t[s], before.extrapolated[s])} → ${v.fmtT(after.t[s], after.extrapolated[s])}</span></span>`;
+    const down = dT < 0;
+    return `<span class="imp-chip${down ? " minus" : ""}" title="${escapeHtml(v.scaleLabel(s))}"><b>${escapeHtml(s)}</b><span class="imp-scale-name">${escapeHtml(v.def.scaleInfo[s].title)}</span>` +
+      `<span class="t">Т-балл: ${v.fmtT(before.t[s], before.extrapolated[s])} → ${v.fmtT(after.t[s], after.extrapolated[s])}</span></span>`;
   });
   const others = last.changedAll.filter((s) => !v.focus.has(s));
-  const more = others.length ? `<span class="imp-more">Другие шкалы: ${others.join(", ")}</span>` : "";
+  const more = others.length ? `<span class="imp-more">Изменились шкалы вне выбранного списка: ${escapeHtml(others.map(s => `${s}: ${v.def.scaleInfo[s].title}`).join(', '))}</span>` : "";
   const body = chips.length
     ? `<span class="imp-label">Изменились:</span>${chips.join("")}${more}`
-    : `<span class="imp-note">${answer === null ? "Ответ снят. Отслеживаемые шкалы не изменились." : noScoreText(v, i, answer)}</span>${more}`;
+    : `<span class="imp-note">${others.length ? "Выбранные шкалы не изменились." : answer === null ? "Ответ снят. Шкалы не изменились." : noScoreText(v, i, answer)}</span>${more}`;
   box.className = "impact " + (chips.length ? "hit" : "miss");
-  box.innerHTML =
+  const first = last.changed[0];
+  const preview = first ? `${escapeHtml(v.def.scaleInfo[first].title)}: Т ${v.fmtT(before.t[first], before.extrapolated[first])} → ${v.fmtT(after.t[first], after.extrapolated[first])}${last.changed.length > 1 ? ` · ещё ${last.changed.length - 1}` : ''}` : (others.length ? 'Изменились шкалы вне выбранного списка' : 'Выбранные шкалы без изменений');
+  box.innerHTML = `<details class="impact-details"${matchMedia('(min-width:1001px)').matches ? ' open' : ''}><summary>Вопрос ${i + 1} · ${preview}<span class="impact-expand">Подробнее</span></summary>` +
     `<div class="imp-q"><div class="imp-q-head">Вопрос ${i + 1} ${badge}</div><div class="imp-q-text">${escapeHtml(v.def.questions[i])}</div></div>` +
-    `<div class="imp-body">${body}</div>`;
+    `<div class="imp-body">${body}</div></details>`;
 }
 
 /** Полоска шкал. Неотслеживаемые свёрнуты в кнопку «ещё N шкал» (кроме только что изменившихся). */
@@ -69,9 +68,8 @@ export function renderStrip(v: ViewCtx, box: HTMLElement, profile: Profile, last
 }
 
 export interface ValidityEls {
-  root: HTMLDetailsElement;
+  root: HTMLElement;
   summary: HTMLElement;
-  body: HTMLElement;
 }
 
 export function renderValidity(v: ViewCtx, els: ValidityEls, profile: Profile): void {
@@ -85,24 +83,12 @@ export function renderValidity(v: ViewCtx, els: ValidityEls, profile: Profile): 
     const counts = checks.map((c) => (c.unit ? `${c.scale} ${c.value}${unit(c)}, до ${c.limit}` : `${c.scale} ${c.value} из ${c.limit}`)).join(" · ");
     els.summary.innerHTML = incomplete
       ? `<b><span class="vt">Тест не завершён</span></b><span class="v-counts">${profile.answered} из ${v.n}</span>`
-      : `<b>✓<span class="vt"> Достоверен</span></b><span class="v-counts">${counts}</span>`;
-    els.body.innerHTML = `<p>${incomplete ? "Опросник не завершён. Профиль предварительный. " : ""}${v.def.validityRule} Контрольные пороги не превышены.</p>`;
+      : `<b>${v.def.id==='smol'?'':'✓'}<span class="vt"> Достоверен</span></b><span class="v-counts">${counts}</span>`;
     return;
   }
   const bad = checks.filter((c) => c.exceeded);
   els.summary.innerHTML = incomplete
     ? `<b><span class="vt">Тест не завершён</span></b><span class="v-counts">${profile.answered} из ${v.n}</span>`
-    : `<b>✗<span class="vt"> Недостоверен</span></b><span class="v-counts">${bad.map((c) => `${c.scale} = ${c.value}${unit(c)}, допустимо до ${c.limit}`).join(" · ")}</span>`;
-  els.body.innerHTML =
-    (incomplete ? "<p>Опросник не завершён. Профиль предварительный.</p>" : "") +
-    bad.map((c) => `<p><b>${c.scale} = ${c.value}${unit(c)}</b> (${v.def.scaleInfo[c.scale].name.toLowerCase()}, допустимо не больше ${c.limit}${unit(c)}): ${c.reason}.</p>`).join("") +
-    `<p>По методике ${v.def.title} такой профиль не подлежит интерпретации. Необходимо повторное прохождение теста.</p>`;
-}
+    : `<b>${v.def.id==='smol'?'':'✗'}<span class="vt"> Недостоверен</span></b><span class="v-counts">${bad.map((c) => `${c.scale} = ${c.value}${unit(c)}, допустимо до ${c.limit}`).join(" · ")}</span>`;
 
-/** Пояснение к достоверности не должно вылезать за правый край экрана (плашка бывает у самого края). */
-export function fitValidityBody(els: ValidityEls): void {
-  els.body.style.left = "";
-  if (!els.root.open || getComputedStyle(els.body).position !== "absolute") return;
-  const over = els.body.getBoundingClientRect().right - (document.documentElement.clientWidth - 8);
-  if (over > 0) els.body.style.left = -over + "px";
 }

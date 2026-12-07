@@ -24,7 +24,8 @@ const TYPES: Record<string, string> = {
  */
 export function contentSecurityPolicy(indexHtml: string): string {
   const hashes = [...indexHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)]
-    .map((m) => `'sha256-${createHash("sha256").update(m[1]).digest("base64")}'`);
+    // HTML parsers normalize line endings before checking inline-script hashes.
+    .map((m) => `'sha256-${createHash("sha256").update(m[1].replace(/\r\n?/g,"\n")).digest("base64")}'`);
   return [
     "default-src 'self'",
     `script-src 'self' ${hashes.join(" ")}`.trim(),

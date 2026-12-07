@@ -1,0 +1,357 @@
+{
+  "commit": "6de7ce452b90a930799a77411746891a5007b564",
+  "counts": {
+    "chromium": {
+      "pass": 107,
+      "fail": 0,
+      "skip": 0
+    },
+    "firefox": {
+      "pass": 106,
+      "fail": 0,
+      "skip": 1
+    },
+    "webkit": {
+      "pass": 107,
+      "fail": 0,
+      "skip": 0
+    }
+  },
+  "files": [
+    {
+      "file": "proof/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium/csp-negative-control.json",
+      "source": "acceptance-final/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium/csp-negative-control.json",
+      "sha256": "d9042148c1bdd25505b25492fadd63ddaba212ed553fb29e3bbea663ab770e1d"
+    },
+    {
+      "file": "proof/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-firefox/csp-negative-control.json",
+      "source": "acceptance-final/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-firefox/csp-negative-control.json",
+      "sha256": "111f25fc703fbe86fbcd0967a3a4f082afe8984cc6279be9fa63a76166f84c82"
+    },
+    {
+      "file": "proof/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-webkit/csp-negative-control.json",
+      "source": "acceptance-final/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-webkit/csp-negative-control.json",
+      "sha256": "87531d131b1537f39a6167419fa0d77e62e6d79ebc1188aca1d06f1faf3ed613"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-after.png",
+      "sha256": "2026dfc992f44c13487fa4d2e50186ed5dcc1669839f72dabd5f2e161bd620c8"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-empty-error.png",
+      "sha256": "4ef090bff69edb8cc2bbf3701399131ac11da44e2bd3ed9b5d4c74db83f9d937"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--chromium/NFQA-001-focus.png",
+      "sha256": "6f7db2036df6ec96e9e94a3990d4a0d3b9585a54fa6de38d79020118d1dce8b5"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-after.png",
+      "sha256": "1b9e991f42aac99cb8cf73a04f65461c62cca09680f0afa3cd60ad15329b9e4c"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-empty-error.png",
+      "sha256": "e572525ccecec4b898ab93585e2a0818903d3d4f0325e1be6d958d2b6caa3034"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--firefox/NFQA-001-focus.png",
+      "sha256": "9fd5b6982174a1fe5f95be674c205118cde7a5a51fa1d0166e9b21d63c4da8e5"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-after.png",
+      "sha256": "26e08381d0d148ba22b5443d363bbd4522b3368da7d7229710f4b4f7f6885cd2"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-empty-error.png",
+      "sha256": "f56dec4c42cf93dce044a126e8659709d9dfb67d167429da0fafe064eb3f0961"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-100--webkit/NFQA-001-focus.png",
+      "sha256": "c5c72533b7efa9ed10ce8b41d18e4b97221d85a50d325a9eb51831214947c55e"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-after.png",
+      "sha256": "c2ff3241421a11cd02933a29ca3f1cde6d1d233823567dd9cd3f994492826635"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-empty-error.png",
+      "sha256": "f5898ca8a685107d3b42887c337d2f8dabf3bc9b7c32d2d4e53edbb1b68f29bd"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--chromium/NFQA-001-focus.png",
+      "sha256": "ad217ef0dcaba7470551ad12633a5416ed4f4fd4818700e54231ad24e2e79013"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-after.png",
+      "sha256": "3a509b0fa44bcad9dc06333a63ae739d54eae7075c122aef4a5fdddd61e4a8d4"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-empty-error.png",
+      "sha256": "89f76f45f1b782ba14a868a0f9bff4e68bf0cfedd621ba95d4e1d947e5fc76b4"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--firefox/NFQA-001-focus.png",
+      "sha256": "0094bf55880178e304da2ae75a259fd7b59379c113267ee343b51dfcda2dea6a"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-after.png",
+      "sha256": "be3c92538af1c2a0a861f82cf599a6f3b8b33829f5d2f750669482b63fa266f2"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-empty-error.png",
+      "sha256": "8074a59a42a0c4dee98fd317da22fce3341308cb13fa96d72572f931c18319d2"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-dark-text-200--webkit/NFQA-001-focus.png",
+      "sha256": "e3cb3351026a8dd68bad83b263594e2edb998f2f3f5f9caa31ea5b6e4395ab83"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-after.png",
+      "sha256": "6c6f83828d4c9862afaa5c86d7733493f4a1c056a9c73e861f5e0f3248831766"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-empty-error.png",
+      "sha256": "626ab4e74944ac218b59ad0fe5fb1a97d205408c9ae4bedf930235fd473cf1f1"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--chromium/NFQA-001-focus.png",
+      "sha256": "c47a29d18be8b7ef6c5433a6448d264dd874f40214bc16d0dd4b7f9d1278b22d"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-after.png",
+      "sha256": "09ecd66ca9f2acb93ece73044a800f3d1992d463d67af17ff270098261e0fd8b"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-empty-error.png",
+      "sha256": "e358b539e0513db40251d5d9564842859af18e774180016fac001512bf526052"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--firefox/NFQA-001-focus.png",
+      "sha256": "31338daea2bd25477d62a713e1357dff32ebe40cc93e69d731c8b25266e2c7a5"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-after.png",
+      "sha256": "8990977d1fb6537279dc979bfba0df4c41ef5aed191a77904701f8c4d9822336"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-empty-error.png",
+      "sha256": "bc6d948ebb7b208528bc09203975b716eebd7bf209da4f62c212887831700e5b"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-100--webkit/NFQA-001-focus.png",
+      "sha256": "9a6ecb5c77c55c79fcf249a850a02f275a872851a67e8c86b930b40dc37585a0"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-after.png",
+      "sha256": "375442af756377b66af565bd5bc368f01c5b8252c5ffaa7c1f5d57c2e3946e28"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-empty-error.png",
+      "sha256": "1cb8f66299ffac0be20a2a03974a1131e49d57afa7075b3e48b2c7538ca67841"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--chromium/NFQA-001-focus.png",
+      "sha256": "8418da62507564abe0df81fa2a61b5dbe75a1be43179f55aabb8271be69e2142"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-after.png",
+      "sha256": "38e3bed845ea195db66a396d6525be705bf3d21f3f9f9868cb33f55561c373f9"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-empty-error.png",
+      "sha256": "2191513eca91c5e972b1eb0d78202a469c455843a3c2409382a59928bc1d2ad2"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--firefox/NFQA-001-focus.png",
+      "sha256": "83e80c96d6642e6fa57a23b230a2aa1f3d06191eb93f095b1b94fc2beb6a2b6e"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-after.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-after.png",
+      "sha256": "75283a42d42880f9a07d33787dd371ee2d9f4d46f1332449067a42eb6d2a5f9c"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-empty-error.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-empty-error.png",
+      "sha256": "adcfeb75aa59df9e9ab96148f23b5dc61f155257da48b644217b26c0cbb8e93f"
+    },
+    {
+      "file": "proof/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-focus.png",
+      "source": "acceptance-final/nfqa-NFQA-001-320×320-light-text-200--webkit/NFQA-001-focus.png",
+      "sha256": "864671295af150690485e0c8c352379bc0e70f3ddd743094a7720f1be1cf34a1"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "ce87434dec80dc0723871a1c6cd3e8f26ce53d13f8a10e812d7635facbaca4d4"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "5e80d01bbf7004edccb7852deee2fbd26e3cb994c6b7e5df16455b1c0e4d9894"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-bars-от-e398c-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "a4b18ed98946bffead4fc686369e0041b2eab0446005cc6592f2aeb53d6dbe69"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "9be1afa4ec1bef5290da6f923888ce1fbb42e658b7a7e8ebf274a163ef360685"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "dfd2a3286b5f8c2ea5787fa42eda4ad53d4ffe2c4f920044392a335e20f9ddac"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-chart-о-f67c7-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "f7cd44d626b59ebb38bec00e2a395da5b6cb9f27944850644bc916005153b546"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "9882df89f48fe6dfd3e6d3dc65ee4c750ea760cbfe91fab7cff53ce60018e6a2"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "cf0a2175e39e28b9161456e7d5933509b749d50add965963d09ee115942142cc"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-mmil-table-о-db7c7-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "d99238424d299aee116d68c812589691640cf97208a1f5a25b3b87f53f028f79"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "eb64fb2db1e2827dfe2a0622e42133079f1d0323abf1384b2bb0efe6a7455fcd"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "851e65439ff7548b7aa2094356f197422751b6a58be4446e8bf55a1cb50e5957"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-bars-от-fccc3-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "387848aace1178d52351f0caf214abf5898bd3579c2c6f42c31a887185b749c7"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "c060ef8e0633974571412691215febe20294219424478482cf8ec9e97b1edcf8"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "5aba5c662a1a3380a36f8164ea2ff5f75a6f1bc3e499c9708a68cad9cc22332c"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-chart-о-cfb9a-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "10f0859551e00ea8b875c6811169008a0309537f8cd9698c59acf93781847be3"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "badf539c780caca0591e17d5dae2d2a8a7cf78a8a1ccb96465c432cd4b57e3b5"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "5c711faa300e1dcd37e771b9a881c153417c9e28e4eafda5bf29ebde248b24af"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smil-table-о-ac070-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "27febce161d5082bc76998a9e86b900642329d44ef1d37373191e05a07ef1489"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "6585997b7bfed3911dda1e2a5f6aa71db68f2c7f00d85e1b4ca6087e414759f8"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "b9bab263e7d269709118c21668344df0d86c0b5b523009470a8c4a725083115a"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "07b3dc9f98894b01a69e10a0b6db98592da95e015f963198b8d2c7c83a8e4e5c"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "40cbeabe020dd1a32a94f2b8539b51fb5110573bb837d7a5fa38edd3b847ee03"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "030517b6ce2b5e1296f7bff80a1649b3958eee08d948471e0a0ff277e310d747"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "f93ed5fac2a344719d7c008d3bf3d8febd1c5082d25bc086576be0849bfa0288"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-chromium/NFQA-002-after-answer.png",
+      "sha256": "5053283353276fb7024996d88a34ee3cd205b603aecad268e9899b9de21456ec"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-firefox/NFQA-002-after-answer.png",
+      "sha256": "e5d09924990820020d66497c1e50fae199bdcbd9d66c6be6a3eecbcffae8a33e"
+    },
+    {
+      "file": "proof/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "source": "acceptance-final/nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-webkit/NFQA-002-after-answer.png",
+      "sha256": "eeba5e690cc138dbaf1a2edddec7bd7c716cf9c24ba3184b646d4c5ef836bc26"
+    },
+    {
+      "file": "proof/csp-firefox-before-trace.zip",
+      "source": "csp-before/acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-firefox/trace.zip",
+      "sha256": "abde7c2a439b9ddb85a6b119d227219112e4809aa5e2a923cea9db2272504a26"
+    }
+  ]
+}

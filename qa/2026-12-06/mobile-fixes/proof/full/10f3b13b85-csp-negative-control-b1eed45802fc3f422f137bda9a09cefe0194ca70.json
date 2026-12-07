@@ -1,0 +1,40 @@
+{
+  "allowedRequests": 1,
+  "blockedRequests": 0,
+  "consoleErrors": [
+    "Framing 'http://127.0.0.1:9188/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://web.telegram.org https://*.web.telegram.org\". The request has been blocked.\n"
+  ],
+  "cspIssues": [
+    {
+      "code": "ContentSecurityPolicyIssue",
+      "details": {
+        "contentSecurityPolicyIssueDetails": {
+          "blockedURL": "http://127.0.0.1:9188/",
+          "violatedDirective": "frame-ancestors",
+          "isReportOnly": false,
+          "contentSecurityPolicyViolationType": "kURLViolation",
+          "frameAncestor": {
+            "frameId": "EF719A20E798B877CCB5AB1737FB39E4"
+          },
+          "sourceCodeLocation": {
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          }
+        }
+      }
+    },
+    {
+      "code": "QuirksModeIssue",
+      "details": {
+        "quirksModeIssueDetails": {
+          "isLimitedQuirksMode": false,
+          "documentNodeId": 10,
+          "url": "chrome-error://chromewebdata/",
+          "frameId": "0529BC653F149959DB3834B36BF71A9D",
+          "loaderId": "556F6A5E5F4499113E7DE897D5AF9D45"
+        }
+      }
+    }
+  ]
+}

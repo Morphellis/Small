@@ -1,0 +1,110 @@
+[
+  {
+    "name": "chromium",
+    "colorScheme": "light",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  },
+  {
+    "name": "chromium",
+    "colorScheme": "dark",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  },
+  {
+    "name": "firefox",
+    "colorScheme": "light",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  },
+  {
+    "name": "firefox",
+    "colorScheme": "dark",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  },
+  {
+    "name": "webkit",
+    "colorScheme": "light",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  },
+  {
+    "name": "webkit",
+    "colorScheme": "dark",
+    "visibleCount": 13,
+    "labels": [
+      {
+        "label": "Отмена",
+        "fit": true
+      },
+      {
+        "label": "Продолжить",
+        "fit": true
+      }
+    ],
+    "emptyValidation": true,
+    "singleSaved": true,
+    "cancelAndEscape": true
+  }
+]

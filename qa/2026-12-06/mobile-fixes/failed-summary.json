@@ -1,0 +1,245 @@
+{
+  "codeCommit": "e3dcfdf83c26b223e1134135449d39b03b30fbe3",
+  "stats": {
+    "startTime": "2026-12-06T20:04:09.789Z",
+    "duration": 43370.738000000005,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "records": [
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2704
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1721
+        }
+      ]
+    },
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2903
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2274
+        }
+      ]
+    },
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4515
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3092
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 481
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 558
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 900
+        }
+      ]
+    },
+    {
+      "title": "smil: последняя граница, замена и снятие ответа",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9833
+        }
+      ]
+    },
+    {
+      "title": "Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 12548,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#panel')\nExpected: \u001b[32m\"false\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('#panel') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#panel')\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 10540
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5421
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4760
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4749
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5126
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11884
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5374
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5192
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4926
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5187
+        }
+      ]
+    }
+  ]
+}

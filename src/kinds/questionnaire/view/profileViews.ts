@@ -3,6 +3,7 @@
  * Рисуют по готовому профилю и ничего не хранят.
  */
 import type { Profile, QuestionnaireSpec } from "../types";
+import { trainingGoalHtml } from './trainingGoals';
 
 export interface ProfileViewData {
   def: QuestionnaireSpec;
@@ -38,6 +39,7 @@ export function renderBars(box: HTMLElement, { def, profile, changed, before, fo
     }
     (rowEl.children[1].firstChild as HTMLElement).style.width = w.toFixed(1) + "%";
     rowEl.children[2].innerHTML = (profile.extrapolated[s] ? "≈" : "") + String(Math.round(t)).replace("-", "−") + d;
+    if(rowEl.children[3])rowEl.children[3].innerHTML=trainingGoalHtml(def.id,s,t);
   }
 }
 
@@ -46,18 +48,21 @@ function buildBars(box: HTMLElement, def: QuestionnaireSpec): void {
   const pct = (t: number) => (((t - T_MIN) / (T_MAX - T_MIN)) * 100).toFixed(2) + "%";
   const { low, high } = def.thresholds;
   box.style.setProperty("--cell", (500 / (T_MAX - T_MIN)).toFixed(4) + "%");
+  const statuses=def.id==='smil';
+  box.classList.toggle('has-training-goals',statuses);
+  const statusCell=statuses?'<span class="bar-status"></span>':'';
   const row = (s: string, label: string) =>
     `<div class="bar-row" data-s="${s}" title="${scaleLabel(def, s)}"><span class="bar-name">${label}</span>` +
-    `<span class="bar-track"><span class="bar-fill" style="width:0"></span></span><span class="bar-val"></span></div>`;
+    `<span class="bar-track"><span class="bar-fill" style="width:0"></span></span><span class="bar-val"></span>${statusCell}</div>`;
   const group = (g: string) => def.scaleOrder.filter((s) => def.scaleInfo[s].group === g);
   const clinical = group("clinical").map((s) => row(s, `${s}. ${def.scaleInfo[s].title}`)).join("");
   const control = group("control").map((s) => row(s, `${def.scaleInfo[s].title} (${s})`)).join("");
   box.innerHTML =
     `<div class="bars-h">Базисные шкалы</div>${clinical}<div class="bars-h">Контрольные шкалы</div>${control}` +
     `<div class="bar-row bar-axis"><span class="bar-name"></span><span class="bar-track axis">` +
-    `<i style="left:0"><b class="lo">[${T_MIN}</b></i><i class="c" style="left:${pct(low + 1)}"><b class="lo">${low}]</b><b class="mid">[${low + 1}</b></i>` +
-    `<i class="c" style="left:${pct(high)}"><b class="mid">${high - 1}]</b><b class="hi">[${high}</b></i><i style="right:0"><b class="hi">${T_MAX}]</b></i></span><span class="bar-val"></span></div>` +
-    `<div class="bars-legend"><span class="lo">низкие</span> ⇒ <span class="mid">средние</span> ⇒ <span class="hi">высокие значения</span></div>`;
+    `<i style="left:0"><b>${T_MIN}</b></i><i class="c" style="left:${pct(low + 1)}"><b>${low + 1}</b></i>` +
+    `<i class="c" style="left:${pct(high)}"><b>${high}</b></i><i style="right:0"><b>${T_MAX}</b></i></span><span class="bar-val">Т</span>${statusCell}</div>` +
+    `<div class="bars-legend"><span>Низкие: до ${low}</span><span>Средние: ${low + 1}–${high - 1}</span><span>Высокие: от ${high}</span></div>`;
 }
 
 /**

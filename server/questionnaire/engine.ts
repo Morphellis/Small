@@ -30,7 +30,12 @@ const publicCache = new WeakMap<QuestionnaireDef, KeysResponse>();
  * строка ключа и «что дал ответ», — и свой список «правильных» ответов. Ключи остальных шкал, нормы
  * и формулы остаются на сервере.
  */
-export function publicKeys(def: QuestionnaireDef): KeysResponse {
+export function publicKeys(def: QuestionnaireDef, selected?: readonly string[]): KeysResponse {
+  if (selected) {
+    const focus = new Set(selected);
+    const control = new Set(def.controlItems ?? []);
+    return {keys:questionKeys(def).map((list,i) => control.has(i+1) ? [] : list.filter(k => focus.has(k.scale))),hints:def.hints};
+  }
   let r = publicCache.get(def);
   if (r) return r;
   const focus = new Set(def.ui.focus);

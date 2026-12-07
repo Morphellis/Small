@@ -1,0 +1,31 @@
+{
+  "before": {
+    "clientHeight": 0,
+    "scrollHeight": 672,
+    "rect": {
+      "x": 42.5,
+      "y": 230.78125,
+      "width": 235,
+      "height": 0,
+      "top": 230.78125,
+      "right": 277.5,
+      "bottom": 230.78125,
+      "left": 42.5
+    }
+  },
+  "after": {
+    "clientHeight": 0,
+    "scrollHeight": 672,
+    "rect": {
+      "x": 42.5,
+      "y": 230.78125,
+      "width": 235,
+      "height": 0,
+      "top": 230.78125,
+      "right": 277.5,
+      "bottom": 230.78125,
+      "left": 42.5
+    },
+    "focus": "<input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">"
+  }
+}

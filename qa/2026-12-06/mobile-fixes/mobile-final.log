@@ -1,0 +1,182 @@
+[WebServer] (node:8852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 123 tests using 3 workers
+
+(node:17024) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok   3 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 light (4.6s)
+  ok   2 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 light (6.6s)
+  ok   4 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 light (3.1s)
+  ok   1 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 light (7.8s)
+  ok   5 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 light (4.4s)
+  ok   8 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 light (3.1s)
+  ok   7 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 light (6.5s)
+  ok   6 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 light (7.7s)
+  ok   9 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 light (4.3s)
+  ok  12 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 light (3.1s)
+  ok  11 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 light (6.4s)
+  ok  10 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 light (7.6s)
+  ok  13 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 light (4.5s)
+  ok  15 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 light (6.4s)
+  ok  16 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 light (3.1s)
+  ok  14 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 light (7.7s)
+  ok  17 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 light (4.5s)
+  ok  20 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 light (3.1s)
+  ok  19 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 light (6.5s)
+  ok  18 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 light (7.5s)
+  ok  21 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 dark (4.5s)
+  ok  23 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 dark (6.4s)
+  ok  24 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 dark (3.1s)
+  ok  22 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 dark (7.6s)
+  ok  25 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 dark (4.4s)
+  ok  27 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 dark (6.3s)
+  ok  28 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 dark (3.0s)
+  ok  26 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 dark (7.5s)
+  ok  29 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 dark (4.3s)
+  ok  32 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 dark (3.1s)
+  ok  31 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 dark (6.4s)
+  ok  30 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 dark (7.6s)
+  ok  33 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 dark (4.3s)
+  ok  36 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 dark (3.1s)
+  ok  35 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 dark (6.4s)
+  ok  34 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 dark (7.6s)
+  ok  37 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 dark (4.4s)
+  ok  39 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 dark (6.3s)
+  ok  38 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 dark (7.6s)
+  ok  40 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 dark (3.2s)
+(node:17436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  41 [chromium] › tests\browser\mobile-audit-fixes.spec.ts:90:1 › test dropdown: keyboard, dismissal, short viewport, all tests and independent progress (3.3s)
+(node:22564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  43 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 light (11.1s)
+  ok  44 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 light (12.4s)
+  ok  45 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 light (5.0s)
+  ok  42 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 light (16.0s)
+  ok  46 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 light (5.0s)
+  ok  48 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 light (7.7s)
+  ok  49 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 light (4.7s)
+  ok  47 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 light (10.5s)
+  ok  50 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 light (6.5s)
+  ok  52 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 light (8.0s)
+  ok  51 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 light (11.3s)
+  ok  53 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 light (5.2s)
+  ok  54 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 light (5.3s)
+  ok  56 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 light (8.2s)
+  ok  57 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 light (4.8s)
+  ok  55 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 light (10.3s)
+  ok  58 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 light (5.0s)
+  ok  61 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 light (4.8s)
+  ok  60 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 light (7.9s)
+  ok  59 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 light (10.6s)
+  ok  62 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 dark (5.2s)
+  ok  64 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 dark (7.9s)
+  ok  65 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 dark (5.0s)
+  ok  63 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 dark (11.3s)
+  ok  66 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 dark (5.1s)
+  ok  68 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 dark (8.0s)
+  ok  69 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 dark (5.5s)
+  ok  67 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 dark (11.3s)
+  ok  70 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 dark (5.1s)
+  ok  72 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 dark (7.7s)
+  ok  73 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 dark (5.4s)
+  ok  71 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 dark (10.4s)
+  ok  74 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 dark (5.5s)
+  ok  76 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 dark (7.9s)
+  ok  77 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 dark (4.9s)
+  ok  75 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 dark (11.1s)
+  ok  78 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 dark (5.0s)
+  ok  81 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 dark (4.9s)
+  ok  80 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 dark (8.1s)
+  ok  79 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 dark (11.0s)
+(node:7340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  82 [firefox] › tests\browser\mobile-audit-fixes.spec.ts:90:1 › test dropdown: keyboard, dismissal, short viewport, all tests and independent progress (4.5s)
+(node:23444) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  83 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 light (7.4s)
+  ok  86 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 light (5.3s)
+  ok  85 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 light (10.4s)
+  ok  84 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 light (13.1s)
+  ok  87 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 light (7.3s)
+  ok  90 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 light (5.1s)
+  ok  89 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 light (10.3s)
+  ok  88 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 light (13.1s)
+  ok  91 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 light (7.2s)
+  ok  93 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 light (10.1s)
+  ok  94 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 light (5.2s)
+  ok  92 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 light (13.0s)
+  ok  95 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 light (7.2s)
+  ok  97 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 light (10.3s)
+  ok  98 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 light (5.5s)
+  ok  96 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 light (13.3s)
+  ok  99 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 light (7.3s)
+  ok 102 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 light (5.2s)
+  ok 101 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 light (10.3s)
+  ok 100 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 light (12.9s)
+  ok 103 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 360 dark (7.2s)
+  ok 105 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 360 dark (10.2s)
+  ok 106 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 360 dark (5.1s)
+  ok 104 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 360 dark (12.9s)
+  ok 107 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 375 dark (7.2s)
+  ok 109 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 375 dark (10.1s)
+  ok 110 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 375 dark (5.1s)
+  ok 108 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 375 dark (13.0s)
+  ok 111 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 390 dark (7.2s)
+  ok 114 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 390 dark (5.2s)
+  ok 113 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 390 dark (10.2s)
+  ok 112 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 390 dark (13.2s)
+  ok 115 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 412 dark (7.2s)
+  ok 118 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 412 dark (5.2s)
+  ok 117 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 412 dark (10.2s)
+  ok 116 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 412 dark (13.2s)
+  ok 119 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smol 430 dark (7.3s)
+  ok 121 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question mmil 430 dark (10.3s)
+  ok 122 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:44:3 › NFQA-006/007 bars 430 dark (5.2s)
+  ok 123 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:90:1 › test dropdown: keyboard, dismissal, short viewport, all tests and independent progress (5.2s)
+  x  120 [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 dark (30.6s)
+
+
+  1) [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 dark 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#q-37').locator('button[data-a="Y"]')
+        - locator resolved to <button data-a="Y" class="on" type="button" aria-pressed="true">Да</button>
+      - attempting click action
+        - waiting for element to be visible, enabled and stable
+
+
+      28 |         await page.route(`**/api/questionnaire/${id}/score`,async route=>{await new Promise(r=>setTimeout(r,150));await route.continue();});
+      29 |         for(const answer of ['N','Y','Y']) {
+    > 30 |           await q.locator(`button[data-a="${answer}"]`).click();
+         |                                                         ^
+      31 |           await expect(page.locator('#panel')).toHaveAttribute('aria-busy','false');
+      32 |           const after=await geometry();
+      33 |           expect(Math.abs(after.buttonOffset-before.buttonOffset)).toBeLessThan(1);
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\mobile-audit-fixes.spec.ts:30:57
+
+    Error Context: test-results\mobile-audit-fixes-NFQA-00-02347-able-question-smil-430-dark-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\mobile-audit-fixes-NFQA-00-02347-able-question-smil-430-dark-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\mobile-audit-fixes-NFQA-00-02347-able-question-smil-430-dark-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [webkit] › tests\browser\mobile-audit-fixes.spec.ts:4:43 › NFQA-004/005 stable question smil 430 dark 
+  122 passed (5.3m)

@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "updatedDate": "2026-12-07",
+  "reviewedCommit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+  "currentReport": "2026-12-07/release-review/REPORT.md",
+  "historicalRegistry": "2026-12-06/nfqa001-followup/defects.json",
+  "issues": [
+    {
+      "id": "NFQA-001",
+      "priority": "P1",
+      "status": "CLOSED",
+      "history": [
+        {
+          "status": "OPEN",
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "4389d8753e9adf48729c725a280e144766744598",
+          "owner": "developer"
+        },
+        {
+          "status": "REOPENED",
+          "commit": "83dac55522483024c8c970337bc5f22f2782acd7",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "e71c8e040ff356a2916231cfb7a6d3928ea22404",
+          "owner": "developer"
+        },
+        {
+          "status": "VERIFIED",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+          "owner": "independent QA",
+          "report": "2026-12-06/independent-retest2/REPORT.md"
+        },
+        {
+          "status": "CLOSED",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+          "owner": "independent QA",
+          "note": "Original reproduction, all 144 boundary cases and focused regressions passed"
+        }
+      ],
+      "verifiedCommit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+    },
+    {
+      "id": "NFQA-002",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    },
+    {
+      "id": "NFQA-003",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    },
+    {
+      "id": "NFQA-004",
+      "title": "После ответа шапка закрывает начало текущего вопроса",
+      "priority": "P1",
+      "severity": "Major",
+      "category": [
+        "UX",
+        "RESPONSIVE",
+        "FUNCTIONAL"
+      ],
+      "status": "CLOSED",
+      "confidence": "HIGH",
+      "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+      "route": "/#smol",
+      "viewport": "375x667",
+      "evidence": "2026-12-06/mobile-ux/question37-before-after.json",
+      "report": "2026-12-06/mobile-ux/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+        },
+        {
+          "owner": "developer",
+          "status": "READY_FOR_RETEST",
+          "commit": "e3dcfdf",
+          "report": "2026-12-06/mobile-fixes/RETEST.md"
+        },
+        {
+          "owner": "independent QA",
+          "status": "CLOSED",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/independent-review/REPORT.md",
+          "note": "Original independent reproduction and targeted three-engine regression passed"
+        }
+      ],
+      "implementationCommit": "e3dcfdf",
+      "verifiedCommit": "14a354f0bf15d9cad5147a944ea169f89dbe804a"
+    },
+    {
+      "id": "NFQA-005",
+      "title": "Кнопки ответа сдвигаются на112px после показа эффекта",
+      "priority": "P2",
+      "severity": "Minor",
+      "category": [
+        "UX",
+        "VISUAL"
+      ],
+      "status": "CLOSED",
+      "confidence": "HIGH",
+      "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+      "route": "/#smol",
+      "viewport": "375x667,390x844,412x915",
+      "evidence": "2026-12-06/mobile-ux/answer-movement.json",
+      "report": "2026-12-06/mobile-ux/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+        },
+        {
+          "owner": "developer",
+          "status": "READY_FOR_RETEST",
+          "commit": "e3dcfdf",
+          "report": "2026-12-06/mobile-fixes/RETEST.md"
+        },
+        {
+          "owner": "independent QA",
+          "status": "CLOSED",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/independent-review/REPORT.md",
+          "note": "Original independent reproduction and targeted three-engine regression passed"
+        }
+      ],
+      "implementationCommit": "e3dcfdf",
+      "verifiedCommit": "14a354f0bf15d9cad5147a944ea169f89dbe804a"
+    },
+    {
+      "id": "NFQA-006",
+      "title": "В полосах обрезается значение изменения справа",
+      "priority": "P2",
+      "severity": "Minor",
+      "category": [
+        "RESPONSIVE",
+        "VISUAL",
+        "FUNCTIONAL"
+      ],
+      "status": "CLOSED",
+      "confidence": "HIGH",
+      "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+      "route": "/#smol",
+      "evidence": "2026-12-06/mobile-ux/bars-details.json",
+      "report": "2026-12-06/mobile-ux/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+        },
+        {
+          "owner": "developer",
+          "status": "READY_FOR_RETEST",
+          "commit": "e3dcfdf",
+          "report": "2026-12-06/mobile-fixes/RETEST.md"
+        },
+        {
+          "owner": "independent QA",
+          "status": "CLOSED",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/independent-review/REPORT.md",
+          "note": "Original independent reproduction and targeted three-engine regression passed"
+        }
+      ],
+      "implementationCommit": "e3dcfdf",
+      "verifiedCommit": "14a354f0bf15d9cad5147a944ea169f89dbe804a"
+    },
+    {
+      "id": "NFQA-007",
+      "title": "Контраст названий невыбранных шкал ниже4.5:1",
+      "priority": "P2",
+      "severity": "Major",
+      "category": [
+        "ACCESSIBILITY",
+        "VISUAL"
+      ],
+      "status": "CLOSED",
+      "confidence": "HIGH",
+      "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+      "route": "/#smol",
+      "evidence": "2026-12-06/mobile-ux/bars-details.json",
+      "report": "2026-12-06/mobile-ux/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+        },
+        {
+          "owner": "developer",
+          "status": "READY_FOR_RETEST",
+          "commit": "e3dcfdf",
+          "report": "2026-12-06/mobile-fixes/RETEST.md"
+        },
+        {
+          "owner": "independent QA",
+          "status": "CLOSED",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/independent-review/REPORT.md",
+          "note": "Original independent reproduction and targeted three-engine regression passed"
+        }
+      ],
+      "implementationCommit": "e3dcfdf",
+      "verifiedCommit": "14a354f0bf15d9cad5147a944ea169f89dbe804a"
+    },
+    {
+      "id": "NFQA-008",
+      "title": "Пояснения статусов СМИЛ недоступны обычным тапом на телефоне",
+      "severity": "Minor",
+      "priority": "P2",
+      "category": [
+        "UX",
+        "ACCESSIBILITY"
+      ],
+      "status": "READY_FOR_RETEST",
+      "confidence": "HIGH",
+      "introduced": true,
+      "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+      "route": "/#smil",
+      "environment": "Windows; Chromium/WebKit; 390×844; isMobile/hasTouch; обе темы; физические телефоны NOT_RUN",
+      "steps": [
+        "Открыть СМИЛ и подтвердить начальный выбор шкал",
+        "Открыть Результаты → Развернуть → Шкалы",
+        "Нажать зелёную галочку около Достоверности (F)",
+        "Повторить во вкладке Таблица"
+      ],
+      "actual": "Пояснение не появляется. Значение хранится только в title/aria-label у span role=img; обработчика тапа и текстовой расшифровки нет. В четырёх mobile-контекстах видимый текст не меняется после тапа.",
+      "expected": "Смысл статуса доступен видящему пользователю телефона через тап либо постоянную краткую подпись, без наведения мышью.",
+      "acceptanceCriteria": [
+        "Статусы успеха/предупреждения/ошибки получают доступную на touch расшифровку в таблице и полосах",
+        "Если используется popup: управление тапом, клавиатурой, закрытие с возвратом фокуса; экран не перекрывает значимые данные",
+        "Сохранить aria-label, темы и существующие расчеты; проверить 375×667 и 390×844"
+      ],
+      "evidence": [
+        "2026-12-07/independent-review/independent-interactions.json",
+        "2026-12-07/independent-review/goal-tap-chromium-light.png",
+        "2026-12-07/independent-review/goal-tap-webkit-dark.png",
+        "2026-12-07/independent-review/goal-table.png"
+      ],
+      "source": "src/kinds/questionnaire/view/trainingGoals.ts; src/styles/training.css",
+      "note": "Не утверждается, что текст недоступен скринридеру: aria-label присутствует. Проблема относится к обычному touch-интерфейсу; долгий тап на физических ОС не проверен.",
+      "lastVerifiedOpen": {
+        "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+        "report": "2026-12-07/release-review/REPORT.md",
+        "evidence": "2026-12-07/release-review/live-browser.json",
+        "scope": "Published candidate, four mobile engine/theme contexts"
+      },
+      "history": [
+        {
+          "status": "OPEN",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "owner": "independent QA"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "READY_FOR_RETEST",
+          "commit": "0ba4bc6",
+          "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+          "followupCommits": [
+            "200b2e4"
+          ],
+          "owner": "developer",
+          "report": "2026-12-07/developer-release-fixes/RETEST.md"
+        }
+      ],
+      "developerFix": {
+        "commit": "0ba4bc6",
+        "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+        "report": "2026-12-07/developer-release-fixes/RETEST.md"
+      }
+    },
+    {
+      "id": "NFQA-009",
+      "title": "Шапка и статусы шкал СМИЛ противоречат друг другу о достоверности одного результата",
+      "status": "READY_FOR_RETEST",
+      "severity": "Major",
+      "priority": "P1",
+      "category": [
+        "FUNCTIONAL",
+        "UX",
+        "CONSISTENCY"
+      ],
+      "confidence": "HIGH",
+      "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+      "route": "/#smil",
+      "environment": "Локальная сборка и опубликованный trycloudflare-кандидат; Chromium/WebKit; 390×844, touch",
+      "steps": [
+        "Использовать сохранение с полным набором ответов F=76 из threshold-cases.json (все 566 ответов; без подмены API)",
+        "Дождаться серверного расчета: profile.validity.valid=true; прочитать Достоверен в шапке",
+        "Открыть Результаты → Развернуть → Шкалы; прочитать статус F через title/aria-label (на desktop доступен hover)",
+        "Повторить набор L=73: сервер и шапка уже Недостоверен, а статус L предупреждает лишь о будущем риске"
+      ],
+      "actual": "F=76: общий результат Достоверен, статус F содержит Тест недействителен. L=73: общий результат Недостоверен, статус L содержит Скоро тест может стать недействительным. Повторено в 8 независимых сочетаниях target/engine/case.",
+      "expected": "Все части интерфейса согласованно сообщают статус одного профиля. Если значок относится к отдельной учебной цели, это явно обозначено и его текст не выдает иную оценку достоверности.",
+      "cause": "trainingGoal использует общие границы 50/75 для L и F; серверная validity использует L>70,F>80,K>70. Тексты значков утверждают достоверность, а не только учебную цель.",
+      "acceptanceCriteria": [
+        "Устранить противоречия F=76 и L=73 на реальных серверных расчетах, в таблице и полосах",
+        "Проверить границы L=70/71 и F=75/76/80/81: статусы/тексты согласованы с выбранным контрактом",
+        "Использовать единый источник правил достоверности либо явно отделить учебную цель от оценки валидности",
+        "Не менять формулы/медицинские правила только ради зеленого UI-теста; при изменении контракта согласовать его отдельно",
+        "Добавить интеграционную проверку согласованности реального ответа API и всех его представлений; существующий тест training-goals подменяет t без пересчета validity и не ловит конфликт"
+      ],
+      "evidence": [
+        "2026-12-07/release-review/threshold-cases.json",
+        "2026-12-07/release-review/threshold-ui.json",
+        "2026-12-07/release-review/threshold-live-chromium-F-header.png",
+        "2026-12-07/release-review/threshold-live-chromium-F-bars.png",
+        "2026-12-07/release-review/threshold-local-chromium-L-header.png"
+      ],
+      "reproScripts": [
+        "2026-12-07/release-review/thresholds.ts",
+        "2026-12-07/release-review/threshold-ui.cjs"
+      ],
+      "source": [
+        "src/kinds/questionnaire/training.ts",
+        "server/tests/smil/definition.ts"
+      ],
+      "note": "Это проверка внутренней согласованности продукта. Клиническая правильность самих порогов не утверждается и в этом цикле не валидировалась.",
+      "report": "2026-12-07/release-review/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/release-review/REPORT.md"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "READY_FOR_RETEST",
+          "commit": "0ba4bc6",
+          "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+          "followupCommits": [
+            "200b2e4"
+          ],
+          "owner": "developer",
+          "report": "2026-12-07/developer-release-fixes/RETEST.md"
+        }
+      ],
+      "importFixtures": [
+        "2026-12-07/release-review/fixtures/smil-F76.progress.json",
+        "2026-12-07/release-review/fixtures/smil-L73.progress.json"
+      ],
+      "developerFix": {
+        "commit": "0ba4bc6",
+        "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+        "report": "2026-12-07/developer-release-fixes/RETEST.md"
+      }
+    },
+    {
+      "id": "NFQA-010",
+      "title": "Обязательные CI-проверки не согласованы с текущим интерфейсом и собственным сетевым сценарием",
+      "status": "READY_FOR_RETEST",
+      "severity": "Major",
+      "priority": "P2",
+      "category": [
+        "TESTING",
+        "RELEASE_PROCESS"
+      ],
+      "confidence": "HIGH",
+      "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+      "steps": [
+        "Запустить E2E_ONLY=320 npm run e2e на собранном сайте",
+        "Запустить полный npx playwright test; посмотреть acceptance-second smol: зависший первоначальный расчёт не мешает восстановлению"
+      ],
+      "actual": "smoke: 176 проверок,150 PASS,26 FAIL,exit1. Скрипт кликает скрытые dropdown-options, не принимает первоначальный выбор шкал и обращается к кнопке Сбросить в закрытом меню. Playwright-сценарий удерживает первый score до finally, но open() требует aria-busy=false за5s до действия пользователя; первый API timeout длиннее. Условие ожидания противоречит организованному тестом сценарию.",
+      "expected": "Обязательные проверки CI проходят на текущем UI, действительно выполняют пользовательские сценарии, а ожидания согласованы с искусственно созданным зависанием.",
+      "acceptanceCriteria": [
+        "Обновить smoke под открытие dropdown, подтверждение начальных шкал и открытие меню перед Сбросить; сохранить проверки последствий действий и сетевого восстановления",
+        "В тесте зависшего initial score не ожидать успешного первичного расчёта до шага, который должен его прервать/восстановить; явно проверить реальный ответ сервера после восстановления",
+        "Запустить полный неизмененный по смыслу браузерный набор и CI smoke на320/390/1440; сохранить результаты до и после",
+        "Не засчитывать текущие harness-падения как26 подтвержденных продуктовых дефектов и не удалять неудобные сценарии ради зеленого статуса"
+      ],
+      "evidence": [
+        "2026-12-07/release-review/smoke-320.log",
+        "2026-12-07/release-review/browser-full.json"
+      ],
+      "source": [
+        "tools/e2e/smoke.mjs",
+        ".github/workflows/check.yml",
+        "tests/browser/acceptance-second.spec.ts:6,228-246"
+      ],
+      "note": "Первый smoke-прогон на320/390/1440 остановлен после повторяемых несовместимостей; лог сохранён в smoke.log. Отдельный320-прогон завершен сexit1. Это дефект валидации/процесса, а не доказательство падения пользовательских сценариев сайта.",
+      "report": "2026-12-07/release-review/REPORT.md",
+      "history": [
+        {
+          "owner": "independent QA",
+          "status": "OPEN",
+          "commit": "14a354f0bf15d9cad5147a944ea169f89dbe804a",
+          "report": "2026-12-07/release-review/REPORT.md"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "READY_FOR_RETEST",
+          "commit": "0ba4bc6",
+          "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+          "followupCommits": [
+            "ec6e9aa",
+            "200b2e4"
+          ],
+          "owner": "developer",
+          "report": "2026-12-07/developer-release-fixes/RETEST.md"
+        }
+      ],
+      "browserResults": {
+        "startTime": "2026-12-07T15:52:20.935Z",
+        "duration": 1189421.58,
+        "expected": 692,
+        "skipped": 1,
+        "unexpected": 3,
+        "flaky": 0
+      },
+      "developerFix": {
+        "commit": "0ba4bc6",
+        "validationRevision": "200b2e46359011df4670da0a23a6ef524370e662",
+        "report": "2026-12-07/developer-release-fixes/RETEST.md"
+      }
+    }
+  ],
+  "additionalChecks": [
+    {
+      "name": "CSP iframe Firefox",
+      "status": "VERIFIED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7"
+    }
+  ],
+  "independentRetest": {
+    "pass": 311,
+    "scope": "NFQA and picker/mobile regressions; not a full production release review",
+    "skip": 1,
+    "fail": 0,
+    "boundaryPass": 144
+  },
+  "push": false,
+  "deploy": false,
+  "previousReport": "2026-12-07/independent-review/REPORT.md",
+  "mobileAudit": {
+    "newOpen": 4,
+    "recordedStates": 150,
+    "verdict": "NOT READY FOR RELEASE",
+    "physicalDevices": "NOT_RUN",
+    "report": "2026-12-06/mobile-ux/REPORT.md"
+  },
+  "developerFollowup": {
+    "commit": "e3dcfdf",
+    "report": "2026-12-06/mobile-fixes/RETEST.md",
+    "status": "READY_FOR_RETEST",
+    "push": false,
+    "deploy": false,
+    "testRevision": "52b40ae",
+    "mobileRun": {
+      "pass": 122,
+      "fail": 1,
+      "repeatPass": 3,
+      "repeatFail": 0,
+      "note": "Intermittent WebKit actionability timeout; root cause not established. Independent retest requested."
+    }
+  },
+  "currentReview": {
+    "mode": "RELEASE_REVIEW",
+    "verdict": "NOT READY FOR RELEASE",
+    "newOpen": 2,
+    "totalOpen": 3,
+    "closedByRetest": 0,
+    "reopened": 0,
+    "regressionsProven": 0,
+    "severity": {
+      "Major": 2,
+      "Minor": 1
+    },
+    "priority": {
+      "P1": 1,
+      "P2": 2
+    },
+    "browserPass": 692,
+    "browserFail": 3,
+    "browserSkip": 1,
+    "browserFlaky": 0,
+    "unitPass": 165,
+    "ciSmoke": {
+      "pass": 150,
+      "fail": 26,
+      "exitCode": 1,
+      "harnessIssue": "NFQA-010"
+    },
+    "liveURL": "https://cardiac-routine-besides-constitutional.trycloudflare.com/",
+    "clientFilesMatched": 20,
+    "liveRouteStates": 20,
+    "liveTouchStatusChecks": 4,
+    "phoneContexts": 10,
+    "physicalDevices": "NOT_RUN",
+    "productionWorkerRuntime": "NOT_RUN",
+    "report": "2026-12-07/release-review/REPORT.md"
+  },
+  "previousReview": {
+    "newOpen": 1,
+    "closedByRetest": 4,
+    "open": 1,
+    "regressions": 0,
+    "browserPass": 222,
+    "browserFail": 0,
+    "browserSkip": 0,
+    "unitPass": 165,
+    "recordedStates": 150,
+    "verdict": "REVIEW INCOMPLETE",
+    "scope": "Review of current diff and mobile UI; full release audit and physical devices NOT_RUN",
+    "note": "NFQA-008 is a defect in a newly added feature; regression of previously working behavior was not demonstrated."
+  },
+  "usabilityReview": {
+    "date": "2026-12-07",
+    "report": "2026-12-07/usability-review/REPORT.md",
+    "audience": "Users already know scales and their purpose, confirmed by owner",
+    "newDefects": 0,
+    "recommendations": [
+      "UX-R01"
+    ],
+    "conclusion": "Visually coherent and suitable for experienced users; targeted polish, no full redesign justified",
+    "approvedRecommendations": [
+      "UX-R01"
+    ],
+    "deferredRecommendations": [
+      "UX-R02",
+      "UX-R03"
+    ],
+    "ownerDecisionDate": "2026-12-07",
+    "implementationScope": "Compact neutral empty-key message; retain substantive hints and initial scale selection"
+  },
+  "multiAnswerUserReport": {
+    "date": "2026-12-07",
+    "status": "NOT_REPRODUCED",
+    "report": "2026-12-07/multi-answer-check/REPORT.md",
+    "button": "UNKNOWN",
+    "mainContexts": 9,
+    "touchContexts": 6,
+    "remountContexts": 2,
+    "possibleExplanation": "Answer-key outlines; actual answer count stays zero. Not confirmed as the cause of this particular report."
+  },
+  "iosSafariUserReport": {
+    "date": "2026-12-07",
+    "status": "USER_REPORTED",
+    "confidence": "MEDIUM",
+    "source": "User screenshot and description",
+    "sourceCommitInspected": "0ba4bc61512e16d6acbce42ea339a47aa13385c0",
+    "report": "2026-12-07/ios-safari/DEVELOPER.md",
+    "nativeReproduction": "NOT_RUN",
+    "iosVersion": "UNKNOWN",
+    "hardwareScope": "iPhone models released 2019 or later, updated OS per model; native browser chrome must be tested",
+    "cause": "UNCONFIRMED: likely Safari browser-inset/background interaction, not established failure of sticky positioning"
+  },
+  "developerReleaseFollowup": {
+    "status": "READY_FOR_RETEST",
+    "date": "2026-12-07",
+    "revision": "200b2e46359011df4670da0a23a6ef524370e662",
+    "report": "2026-12-07/developer-release-fixes/RETEST.md",
+    "issues": [
+      "NFQA-008",
+      "NFQA-009",
+      "NFQA-010"
+    ],
+    "uxRecommendation": "UX-R01",
+    "push": false,
+    "deploy": false,
+    "independentReleaseVerdictUnchanged": true
+  }
+}

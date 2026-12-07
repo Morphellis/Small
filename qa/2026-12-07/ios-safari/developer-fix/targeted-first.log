@@ -1,0 +1,85 @@
+[WebServer] (node:15868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 3 workers
+
+(node:3060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16224) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 light smol (3.7s)
+  ok  4 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 light luscher8 (1.5s)
+  ok  2 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 light mmil (6.6s)
+  ok  5 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 light luscher (1.5s)
+  ok  1 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 light smil (9.0s)
+  ok  6 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 dark smol (3.5s)
+  ok  9 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 dark luscher8 (1.5s)
+  ok 10 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 dark luscher (1.5s)
+  ok 11 [webkit] › tests\browser\ios-surface.spec.ts:68:46 › theme boot without saved preference light (423ms)
+  ok 12 [webkit] › tests\browser\ios-surface.spec.ts:68:46 › theme boot without saved preference dark (445ms)
+  x  13 [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 light (359ms)
+(node:9004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 dark mmil (6.3s)
+  x  14 [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 dark (419ms)
+  ok  7 [webkit] › tests\browser\ios-surface.spec.ts:31:1 › iPhone viewport 375x667 dark smil (8.8s)
+
+
+  1) [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 light ──
+
+    Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element
+
+       5 |
+       6 | async function surface(page:Page){
+    >  7 |   return page.evaluate(()=>{
+         |               ^
+       8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;
+       9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')];
+      10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';
+        at surface (C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:7:15)
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:17:19
+        at expectSurface (C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:16:3)
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:79:3
+
+    Error Context: qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-light-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-light-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-light-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 dark ───
+
+    Error: page.evaluate: TypeError: Argument 1 ('element') to Window.getComputedStyle must be an instance of Element
+
+       5 |
+       6 | async function surface(page:Page){
+    >  7 |   return page.evaluate(()=>{
+         |               ^
+       8 |     const html=document.documentElement,panel=document.querySelector<HTMLElement>('.panel')!;
+       9 |     const metas=[...document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')];
+      10 |     const sample=document.createElement('span');sample.style.backgroundColor=metas[0]?.content??'';
+        at surface (C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:7:15)
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:17:19
+        at expectSurface (C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:16:3)
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\ios-surface.spec.ts:79:3
+
+    Error Context: qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-dark-webkit\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-dark-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-07\ios-safari\developer-fix\targeted-first-artifacts\ios-surface-iPhone-study-and-landscape-375x667-dark-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 light ───
+    [webkit] › tests\browser\ios-surface.spec.ts:74:1 › iPhone study and landscape 375x667 dark ────
+  12 passed (16.7s)

@@ -1,0 +1,176 @@
+[
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "chromium",
+    "colorScheme": "light",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<input type=\"checkbox\" value=\"L\" name=\"scale\">"
+    }
+  },
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "chromium",
+    "colorScheme": "dark",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<input type=\"checkbox\" value=\"L\" name=\"scale\">"
+    }
+  },
+  {
+    "case": "NFQA-002 original",
+    "browser": "chromium",
+    "metrics": {
+      "panel": {
+        "x": 0,
+        "y": -313,
+        "width": 844,
+        "height": 169.296875,
+        "top": -313,
+        "right": 844,
+        "bottom": -143.703125,
+        "left": 0
+      },
+      "side": {
+        "x": 430,
+        "y": 8,
+        "width": 394,
+        "height": 374,
+        "top": 8,
+        "right": 824,
+        "bottom": 382,
+        "left": 430
+      },
+      "q-1": {
+        "x": 20,
+        "y": 12.296875,
+        "width": 394,
+        "height": 135.234375,
+        "top": 12.296875,
+        "right": 414,
+        "bottom": 147.53125,
+        "left": 20
+      }
+    }
+  },
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "firefox",
+    "colorScheme": "light",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<div class=\"scale-options\"><label><input type=\"checkbox\" value=\"L\" name=\"scale\">L: Ложь</label><label><input type=\"checkbox\" value=\"F\" name=\"scale\">F: Достоверность</label><label><input type=\"checkbox\" value=\"K\" name=\"scale\">K: Коррекция</label><label><input type=\"checkbox\" value=\"1\" name=\"scale\">1: Сверхконтроль</label><label><input type=\"checkbox\" value=\"2\" name=\"scale\">2: Пессимистичность</label><label><input type=\"checkbox\" value=\"3\" name=\"scale\">3: Эмоц. лабильность</label><label><input type=\"checkbox\" value=\"4\" name=\"scale\">4: Импульсивность</label><label><input type=\"checkbox\" value=\"5\" name=\"scale\">5: Муж.-жен.</label><label><input type=\"checkbox\" value=\"6\" name=\"scale\">6: Ригидность</label><label><input type=\"checkbox\" value=\"7\" name=\"scale\">7: Тревожность</label><label><input type=\"checkbox\" value=\"8\" name=\"scale\">8: Индивидуалистичность</label><label><input type=\"checkbox\" value=\"9\" name=\"scale\">9: Оптимистичность</label><label><input type=\"checkbox\" value=\"0\" name=\"scale\">0: Интроверсия</label></div>"
+    }
+  },
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "firefox",
+    "colorScheme": "dark",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<div class=\"scale-options\"><label><input type=\"checkbox\" value=\"L\" name=\"scale\">L: Ложь</label><label><input type=\"checkbox\" value=\"F\" name=\"scale\">F: Достоверность</label><label><input type=\"checkbox\" value=\"K\" name=\"scale\">K: Коррекция</label><label><input type=\"checkbox\" value=\"1\" name=\"scale\">1: Сверхконтроль</label><label><input type=\"checkbox\" value=\"2\" name=\"scale\">2: Пессимистичность</label><label><input type=\"checkbox\" value=\"3\" name=\"scale\">3: Эмоц. лабильность</label><label><input type=\"checkbox\" value=\"4\" name=\"scale\">4: Импульсивность</label><label><input type=\"checkbox\" value=\"5\" name=\"scale\">5: Муж.-жен.</label><label><input type=\"checkbox\" value=\"6\" name=\"scale\">6: Ригидность</label><label><input type=\"checkbox\" value=\"7\" name=\"scale\">7: Тревожность</label><label><input type=\"checkbox\" value=\"8\" name=\"scale\">8: Индивидуалистичность</label><label><input type=\"checkbox\" value=\"9\" name=\"scale\">9: Оптимистичность</label><label><input type=\"checkbox\" value=\"0\" name=\"scale\">0: Интроверсия</label></div>"
+    }
+  },
+  {
+    "case": "NFQA-002 original",
+    "browser": "firefox",
+    "metrics": {
+      "panel": {
+        "x": 0,
+        "y": -313,
+        "width": 844,
+        "height": 169.3000030517578,
+        "top": -313,
+        "right": 844,
+        "bottom": -143.6999969482422,
+        "left": 0
+      },
+      "side": {
+        "x": 430,
+        "y": 8,
+        "width": 394,
+        "height": 374,
+        "top": 8,
+        "right": 824,
+        "bottom": 382,
+        "left": 430
+      },
+      "q-1": {
+        "x": 20,
+        "y": 12.300003051757812,
+        "width": 394,
+        "height": 135.25,
+        "top": 12.300003051757812,
+        "right": 414,
+        "bottom": 147.5500030517578,
+        "left": 20
+      }
+    }
+  },
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "webkit",
+    "colorScheme": "light",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<input type=\"checkbox\" value=\"L\" name=\"scale\">"
+    }
+  },
+  {
+    "case": "NFQA-001 enlarged regression",
+    "browser": "webkit",
+    "colorScheme": "dark",
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formOverflow": "visible",
+      "active": "<input type=\"checkbox\" value=\"L\" name=\"scale\">"
+    }
+  },
+  {
+    "case": "NFQA-002 original",
+    "browser": "webkit",
+    "metrics": {
+      "panel": {
+        "x": 0,
+        "y": -313,
+        "width": 844,
+        "height": 169.296875,
+        "top": -313,
+        "right": 844,
+        "bottom": -143.703125,
+        "left": 0
+      },
+      "side": {
+        "x": 430,
+        "y": 8,
+        "width": 394,
+        "height": 374,
+        "top": 8,
+        "right": 824,
+        "bottom": 382,
+        "left": 430
+      },
+      "q-1": {
+        "x": 20,
+        "y": 12.296875,
+        "width": 394,
+        "height": 135.234375,
+        "top": 12.296875,
+        "right": 414,
+        "bottom": 147.53125,
+        "left": 20
+      }
+    }
+  }
+]

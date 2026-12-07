@@ -1,0 +1,86 @@
+[
+  {
+    "id": "smol",
+    "width": 375,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Депрессии, ответьте «Нет»."
+  },
+  {
+    "id": "smil",
+    "width": 375,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Пессимистичности, ответьте «Нет»."
+  },
+  {
+    "id": "mmil",
+    "width": 375,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Коррекции, ответьте «Нет»."
+  },
+  {
+    "id": "smol",
+    "width": 390,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Депрессии, ответьте «Нет»."
+  },
+  {
+    "id": "smil",
+    "width": 390,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Пессимистичности, ответьте «Нет»."
+  },
+  {
+    "id": "mmil",
+    "width": 390,
+    "theme": "light",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Коррекции, ответьте «Нет»."
+  },
+  {
+    "id": "smol",
+    "width": 375,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Депрессии, ответьте «Нет»."
+  },
+  {
+    "id": "smil",
+    "width": 375,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Пессимистичности, ответьте «Нет»."
+  },
+  {
+    "id": "mmil",
+    "width": 375,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Коррекции, ответьте «Нет»."
+  },
+  {
+    "id": "smol",
+    "width": 390,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Депрессии, ответьте «Нет»."
+  },
+  {
+    "id": "smil",
+    "width": 390,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Пессимистичности, ответьте «Нет»."
+  },
+  {
+    "id": "mmil",
+    "width": 390,
+    "theme": "dark",
+    "emptyBackground": "rgba(0, 0, 0, 0)",
+    "hint": "Ключ:\nЧтобы повысить шкалу Коррекции, ответьте «Нет»."
+  }
+]

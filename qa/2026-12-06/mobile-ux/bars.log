@@ -1,0 +1,58 @@
+[
+  {
+    engine: 'chromium',
+    width: 375,
+    theme: 'light',
+    contrast: 2.7930422405379542,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'chromium',
+    width: 375,
+    theme: 'dark',
+    contrast: 4.001063016129854,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'chromium',
+    width: 390,
+    theme: 'light',
+    contrast: 2.7930422405379542,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'chromium',
+    width: 390,
+    theme: 'dark',
+    contrast: 4.001063016129854,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'chromium',
+    width: 412,
+    theme: 'light',
+    contrast: 2.7930422405379542,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'chromium',
+    width: 412,
+    theme: 'dark',
+    contrast: 4.001063016129854,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'webkit',
+    width: 390,
+    theme: 'light',
+    contrast: 2.7930422405379542,
+    clipped: [ [Object] ]
+  },
+  {
+    engine: 'webkit',
+    width: 390,
+    theme: 'dark',
+    contrast: 4.001063016129854,
+    clipped: [ [Object] ]
+  }
+]

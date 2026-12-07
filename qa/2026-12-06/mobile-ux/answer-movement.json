@@ -1,0 +1,284 @@
+[
+  {
+    "width": 375,
+    "height": 667,
+    "before": {
+      "scrollY": 2044,
+      "panelBottom": 206.390625,
+      "q": {
+        "x": 16,
+        "y": 221.390625,
+        "width": 343,
+        "height": 154.03125,
+        "top": 221.390625,
+        "right": 359,
+        "bottom": 375.421875,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 269.234375,
+        "width": 305,
+        "height": 27.1875,
+        "top": 269.234375,
+        "right": 340,
+        "bottom": 296.421875,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 310.421875,
+        "width": 305,
+        "height": 46,
+        "top": 310.421875,
+        "right": 340,
+        "bottom": 356.421875,
+        "left": 35
+      },
+      "buttonInCard": 89.03125,
+      "impact": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    "after": {
+      "scrollY": 2091,
+      "panelBottom": 253.890625,
+      "q": {
+        "x": 16,
+        "y": 221.890625,
+        "width": 343,
+        "height": 266.03125,
+        "top": 221.890625,
+        "right": 359,
+        "bottom": 487.921875,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 269.734375,
+        "width": 305,
+        "height": 27.1875,
+        "top": 269.734375,
+        "right": 340,
+        "bottom": 296.921875,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 422.921875,
+        "width": 305,
+        "height": 46,
+        "top": 422.921875,
+        "right": 340,
+        "bottom": 468.921875,
+        "left": 35
+      },
+      "buttonInCard": 201.03125,
+      "impact": {
+        "x": 35,
+        "y": 308.921875,
+        "width": 305,
+        "height": 100,
+        "top": 308.921875,
+        "right": 340,
+        "bottom": 408.921875,
+        "left": 35
+      }
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "before": {
+      "scrollY": 1928,
+      "panelBottom": 206.390625,
+      "q": {
+        "x": 16,
+        "y": 310.203125,
+        "width": 358,
+        "height": 154.03125,
+        "top": 310.203125,
+        "right": 374,
+        "bottom": 464.234375,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 358.046875,
+        "width": 320,
+        "height": 27.1875,
+        "top": 358.046875,
+        "right": 355,
+        "bottom": 385.234375,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 399.234375,
+        "width": 320,
+        "height": 46,
+        "top": 399.234375,
+        "right": 355,
+        "bottom": 445.234375,
+        "left": 35
+      },
+      "buttonInCard": 89.03125,
+      "impact": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    "after": {
+      "scrollY": 1975,
+      "panelBottom": 253.890625,
+      "q": {
+        "x": 16,
+        "y": 310.703125,
+        "width": 358,
+        "height": 266.03125,
+        "top": 310.703125,
+        "right": 374,
+        "bottom": 576.734375,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 358.546875,
+        "width": 320,
+        "height": 27.1875,
+        "top": 358.546875,
+        "right": 355,
+        "bottom": 385.734375,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 511.734375,
+        "width": 320,
+        "height": 46,
+        "top": 511.734375,
+        "right": 355,
+        "bottom": 557.734375,
+        "left": 35
+      },
+      "buttonInCard": 201.03125,
+      "impact": {
+        "x": 35,
+        "y": 397.734375,
+        "width": 320,
+        "height": 100,
+        "top": 397.734375,
+        "right": 355,
+        "bottom": 497.734375,
+        "left": 35
+      }
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "before": {
+      "scrollY": 1893,
+      "panelBottom": 206.390625,
+      "q": {
+        "x": 16,
+        "y": 345.203125,
+        "width": 380,
+        "height": 154.03125,
+        "top": 345.203125,
+        "right": 396,
+        "bottom": 499.234375,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 393.046875,
+        "width": 342,
+        "height": 27.1875,
+        "top": 393.046875,
+        "right": 377,
+        "bottom": 420.234375,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 434.234375,
+        "width": 342,
+        "height": 46,
+        "top": 434.234375,
+        "right": 377,
+        "bottom": 480.234375,
+        "left": 35
+      },
+      "buttonInCard": 89.03125,
+      "impact": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    "after": {
+      "scrollY": 1940,
+      "panelBottom": 253.890625,
+      "q": {
+        "x": 16,
+        "y": 345.703125,
+        "width": 380,
+        "height": 266.03125,
+        "top": 345.703125,
+        "right": 396,
+        "bottom": 611.734375,
+        "left": 16
+      },
+      "text": {
+        "x": 35,
+        "y": 393.546875,
+        "width": 342,
+        "height": 27.1875,
+        "top": 393.546875,
+        "right": 377,
+        "bottom": 420.734375,
+        "left": 35
+      },
+      "buttons": {
+        "x": 35,
+        "y": 546.734375,
+        "width": 342,
+        "height": 46,
+        "top": 546.734375,
+        "right": 377,
+        "bottom": 592.734375,
+        "left": 35
+      },
+      "buttonInCard": 201.03125,
+      "impact": {
+        "x": 35,
+        "y": 432.734375,
+        "width": 342,
+        "height": 100,
+        "top": 432.734375,
+        "right": 377,
+        "bottom": 532.734375,
+        "left": 35
+      }
+    }
+  }
+]

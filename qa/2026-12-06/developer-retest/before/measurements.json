@@ -1,0 +1,366 @@
+{
+  "phase": "before",
+  "commit": "56cee7c2ea04cf52f256398ed0cb23831d7d2643",
+  "cases": [
+    {
+      "id": "NFQA-001",
+      "browser": "chromium",
+      "colorScheme": "light",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.578125,
+          "width": 270,
+          "height": 67.421875,
+          "top": 171.578125,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">",
+        "rect": {
+          "x": 37,
+          "y": 185.578125,
+          "width": 20,
+          "height": 20,
+          "top": 185.578125,
+          "right": 57,
+          "bottom": 205.578125,
+          "left": 37
+        }
+      }
+    },
+    {
+      "id": "NFQA-001",
+      "browser": "chromium",
+      "colorScheme": "dark",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.578125,
+          "width": 270,
+          "height": 67.421875,
+          "top": 171.578125,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">",
+        "rect": {
+          "x": 37,
+          "y": 185.578125,
+          "width": 20,
+          "height": 20,
+          "top": 185.578125,
+          "right": 57,
+          "bottom": 205.578125,
+          "left": 37
+        }
+      }
+    },
+    {
+      "id": "NFQA-002",
+      "browser": "chromium",
+      "metrics": {
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 169.296875,
+          "top": 0,
+          "right": 844,
+          "bottom": 169.296875,
+          "left": 0
+        },
+        "side": {
+          "x": 0,
+          "y": 187.203125,
+          "width": 844,
+          "height": 202.796875,
+          "top": 187.203125,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "q-1": {
+          "x": 20,
+          "y": 325.296875,
+          "width": 804,
+          "height": 86,
+          "top": 325.296875,
+          "right": 824,
+          "bottom": 411.296875,
+          "left": 20
+        }
+      }
+    },
+    {
+      "id": "NFQA-001",
+      "browser": "firefox",
+      "colorScheme": "light",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.60000610351562,
+          "width": 270,
+          "height": 67.39999389648438,
+          "top": 171.60000610351562,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<div class=\"scale-options\"><label><input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">L: Ложь</label><label><input type=\"checkbox\" value=\"F\" name=\"scale\" style=\"\">F: Достоверность</label><label><input type=\"checkbox\" value=\"K\" name=\"scale\" style=\"\">K: Коррекция</label><label><input type=\"checkbox\" value=\"1\" name=\"scale\" style=\"\">1: Сверхконтроль</label><label><input type=\"checkbox\" value=\"2\" name=\"scale\" style=\"\">2: Пессимистичность</label><label><input type=\"checkbox\" value=\"3\" name=\"scale\" style=\"\">3: Эмоц. лабильность</label><label><input type=\"checkbox\" value=\"4\" name=\"scale\" style=\"\">4: Импульсивность</label><label><input type=\"checkbox\" value=\"5\" name=\"scale\" style=\"\">5: Муж.-жен.</label><label><input type=\"checkbox\" value=\"6\" name=\"scale\" style=\"\">6: Ригидность</label><label><input type=\"checkbox\" value=\"7\" name=\"scale\" style=\"\">7: Тревожность</label><label><input type=\"checkbox\" value=\"8\" name=\"scale\" style=\"\">8: Индивидуалистичность</label><label><input type=\"checkbox\" value=\"9\" name=\"scale\" style=\"\">9: Оптимистичность</label><label><input type=\"checkbox\" value=\"0\" name=\"scale\" style=\"\">0: Интроверсия</label></div>",
+        "rect": {
+          "x": 25,
+          "y": 171.60000610351562,
+          "width": 270,
+          "height": 67.39999389648438,
+          "top": 171.60000610351562,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        }
+      }
+    },
+    {
+      "id": "NFQA-001",
+      "browser": "firefox",
+      "colorScheme": "dark",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.60000610351562,
+          "width": 270,
+          "height": 67.39999389648438,
+          "top": 171.60000610351562,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<div class=\"scale-options\"><label><input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">L: Ложь</label><label><input type=\"checkbox\" value=\"F\" name=\"scale\" style=\"\">F: Достоверность</label><label><input type=\"checkbox\" value=\"K\" name=\"scale\" style=\"\">K: Коррекция</label><label><input type=\"checkbox\" value=\"1\" name=\"scale\" style=\"\">1: Сверхконтроль</label><label><input type=\"checkbox\" value=\"2\" name=\"scale\" style=\"\">2: Пессимистичность</label><label><input type=\"checkbox\" value=\"3\" name=\"scale\" style=\"\">3: Эмоц. лабильность</label><label><input type=\"checkbox\" value=\"4\" name=\"scale\" style=\"\">4: Импульсивность</label><label><input type=\"checkbox\" value=\"5\" name=\"scale\" style=\"\">5: Муж.-жен.</label><label><input type=\"checkbox\" value=\"6\" name=\"scale\" style=\"\">6: Ригидность</label><label><input type=\"checkbox\" value=\"7\" name=\"scale\" style=\"\">7: Тревожность</label><label><input type=\"checkbox\" value=\"8\" name=\"scale\" style=\"\">8: Индивидуалистичность</label><label><input type=\"checkbox\" value=\"9\" name=\"scale\" style=\"\">9: Оптимистичность</label><label><input type=\"checkbox\" value=\"0\" name=\"scale\" style=\"\">0: Интроверсия</label></div>",
+        "rect": {
+          "x": 25,
+          "y": 171.60000610351562,
+          "width": 270,
+          "height": 67.39999389648438,
+          "top": 171.60000610351562,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        }
+      }
+    },
+    {
+      "id": "NFQA-002",
+      "browser": "firefox",
+      "metrics": {
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 169.3000030517578,
+          "top": 0,
+          "right": 844,
+          "bottom": 169.3000030517578,
+          "left": 0
+        },
+        "side": {
+          "x": 0,
+          "y": 187.1999969482422,
+          "width": 844,
+          "height": 202.8000030517578,
+          "top": 187.1999969482422,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "q-1": {
+          "x": 20,
+          "y": 325.29998779296875,
+          "width": 804,
+          "height": 86,
+          "top": 325.29998779296875,
+          "right": 824,
+          "bottom": 411.29998779296875,
+          "left": 20
+        }
+      }
+    },
+    {
+      "id": "NFQA-001",
+      "browser": "webkit",
+      "colorScheme": "light",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.578125,
+          "width": 270,
+          "height": 67.421875,
+          "top": 171.578125,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">",
+        "rect": {
+          "x": 35,
+          "y": 185.578125,
+          "width": 20,
+          "height": 20,
+          "top": 185.578125,
+          "right": 55,
+          "bottom": 205.578125,
+          "left": 35
+        }
+      }
+    },
+    {
+      "id": "NFQA-001",
+      "browser": "webkit",
+      "colorScheme": "dark",
+      "metrics": {
+        "dialog": {
+          "x": 12,
+          "y": 12,
+          "width": 296,
+          "height": 296,
+          "top": 12,
+          "right": 308,
+          "bottom": 308,
+          "left": 12
+        },
+        "list": {
+          "x": 25,
+          "y": 171.578125,
+          "width": 270,
+          "height": 67.421875,
+          "top": 171.578125,
+          "right": 295,
+          "bottom": 239,
+          "left": 25
+        },
+        "clientHeight": 67,
+        "scrollHeight": 672
+      },
+      "focus": {
+        "html": "<input type=\"checkbox\" value=\"L\" name=\"scale\" style=\"\">",
+        "rect": {
+          "x": 35,
+          "y": 185.578125,
+          "width": 20,
+          "height": 20,
+          "top": 185.578125,
+          "right": 55,
+          "bottom": 205.578125,
+          "left": 35
+        }
+      }
+    },
+    {
+      "id": "NFQA-002",
+      "browser": "webkit",
+      "metrics": {
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 169.296875,
+          "top": 0,
+          "right": 844,
+          "bottom": 169.296875,
+          "left": 0
+        },
+        "side": {
+          "x": 0,
+          "y": 187.203125,
+          "width": 844,
+          "height": 202.796875,
+          "top": 187.203125,
+          "right": 844,
+          "bottom": 390,
+          "left": 0
+        },
+        "q-1": {
+          "x": 20,
+          "y": 325.296875,
+          "width": 804,
+          "height": 86,
+          "top": 325.296875,
+          "right": 824,
+          "bottom": 411.296875,
+          "left": 20
+        }
+      }
+    }
+  ]
+}

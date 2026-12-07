@@ -1,0 +1,55 @@
+[WebServer] (node:21908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 30 tests using 3 workers
+
+(node:4668) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15384) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17752) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 light (8.4s)
+  ok  3 [chromium] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (11.6s)
+  ok  1 [chromium] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (11.8s)
+  ok  4 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 dark (9.2s)
+  ok  5 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 light (10.0s)
+  ok  6 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 dark (9.9s)
+  ok  7 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 light (9.4s)
+  ok  8 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 dark (9.8s)
+  ok  9 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 light (9.8s)
+(node:14892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:872) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [chromium] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 dark (9.4s)
+(node:9804) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 [firefox] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (16.0s)
+  ok 12 [firefox] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (17.0s)
+  ok 13 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 light (22.3s)
+  ok 14 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 dark (18.0s)
+  ok 15 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 light (17.0s)
+  ok 16 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 dark (16.7s)
+  ok 17 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 light (16.7s)
+  ok 18 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 dark (16.5s)
+(node:9876) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 19 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 light (16.5s)
+(node:5104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 21 [webkit] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (12.0s)
+  ok 20 [firefox] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 dark (15.7s)
+(node:19488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 22 [webkit] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (11.6s)
+  ok 23 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 light (16.6s)
+  ok 24 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 375 dark (16.1s)
+  ok 25 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 light (17.1s)
+  ok 26 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL F profile, touch explanations 390 dark (16.2s)
+  ok 27 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 light (16.2s)
+  ok 28 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 375 dark (16.2s)
+  ok 29 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 light (15.7s)
+  ok 30 [webkit] › tests\browser\release-review.spec.ts:6:1 › real SMIL L profile, touch explanations 390 dark (15.7s)
+
+  30 passed (2.5m)

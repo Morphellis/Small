@@ -1,0 +1,5 @@
+{ height: 0, scrollHeight: 904 }
+FAIL NFQA-001: list collapsed to zero height
+Exit code: 1
+Commit: 83dac55522483024c8c970337bc5f22f2782acd7
+Command: node qa/2026-12-06/independent-retest/repro-nfqa001.cjs

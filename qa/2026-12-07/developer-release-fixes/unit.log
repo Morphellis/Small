@@ -1,0 +1,13 @@
+
+> mmpi-trainer@2.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov
+
+
+ Test Files  17 passed (17)
+      Tests  172 passed (172)
+   Start at  19:52:20
+   Duration  966ms (tests 40%, transform 35%, import 21%, worker 4%)
+

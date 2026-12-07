@@ -1,0 +1,142 @@
+[WebServer] (node:20416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 13 tests using 3 workers
+
+(node:18420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17460) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 dark text=100% (15.5s)
+  ok  2 [chromium] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 light text=100% (15.5s)
+  ok  3 [chromium] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 light text=200% (15.7s)
+  x   5 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol table: ответ и результат доступны в landscape (6.6s)
+  x   6 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol bars: ответ и результат доступны в landscape (6.8s)
+(node:12600) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 [chromium] › tests\browser\nfqa.spec.ts:3:90 › NFQA-001 320×320 dark text=200% (13.0s)
+  ok  8 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smil table: ответ и результат доступны в landscape (6.0s)
+  x   7 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol chart: ответ и результат доступны в landscape (6.7s)
+(node:19696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smil bars: ответ и результат доступны в landscape (6.5s)
+  ok 11 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 mmil table: ответ и результат доступны в landscape (4.7s)
+  ok 10 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smil chart: ответ и результат доступны в landscape (6.8s)
+  ok 12 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 mmil bars: ответ и результат доступны в landscape (4.5s)
+  ok 13 [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 mmil chart: ответ и результат доступны в landscape (4.4s)
+
+
+  1) [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol table: ответ и результат доступны в landscape 
+
+    Error: expect(locator).toBeInViewport() failed
+
+    Locator:  locator('#q-11').locator('.q-btns')
+    Expected: in viewport
+    Received: viewport ratio 0.9953835010528564
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeInViewport" locator('#q-11').locator('.q-btns') with timeout 5000ms
+      - waiting for locator('#q-11').locator('.q-btns')
+        13 × locator resolved to <div role="group" class="q-btns" aria-label="Ответ на вопрос 11">…</div>
+           - unexpected value "viewport ratio 0.9953835010528564"
+
+
+      68 |   await q.locator('button[data-a="Y"]').focus();
+      69 |   await q.locator('.q-btns').scrollIntoViewIfNeeded();
+    > 70 |   await expect(q.locator('.q-btns')).toBeInViewport({ratio:1});
+         |                                      ^
+      71 |   await expect(page.locator('#side')).toBeVisible();
+      72 |   await page.locator('#sideClose').click();
+      73 |   await expect(page.locator('#toggleProfile')).toBeFocused();
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\nfqa.spec.ts:70:38
+
+    Error Context: qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-table-о-8cd13-ультат-доступны-в-landscape-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol bars: ответ и результат доступны в landscape 
+
+    Error: expect(locator).toBeInViewport() failed
+
+    Locator:  locator('#q-11').locator('.q-btns')
+    Expected: in viewport
+    Received: viewport ratio 0.9953835010528564
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeInViewport" locator('#q-11').locator('.q-btns') with timeout 5000ms
+      - waiting for locator('#q-11').locator('.q-btns')
+        13 × locator resolved to <div role="group" class="q-btns" aria-label="Ответ на вопрос 11">…</div>
+           - unexpected value "viewport ratio 0.9953835010528564"
+
+
+      68 |   await q.locator('button[data-a="Y"]').focus();
+      69 |   await q.locator('.q-btns').scrollIntoViewIfNeeded();
+    > 70 |   await expect(q.locator('.q-btns')).toBeInViewport({ratio:1});
+         |                                      ^
+      71 |   await expect(page.locator('#side')).toBeVisible();
+      72 |   await page.locator('#sideClose').click();
+      73 |   await expect(page.locator('#toggleProfile')).toBeFocused();
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\nfqa.spec.ts:70:38
+
+    Error Context: qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-bars-от-164d4-ультат-доступны-в-landscape-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol chart: ответ и результат доступны в landscape 
+
+    Error: expect(locator).toBeInViewport() failed
+
+    Locator:  locator('#q-11').locator('.q-btns')
+    Expected: in viewport
+    Received: viewport ratio 0.9953835010528564
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeInViewport" locator('#q-11').locator('.q-btns') with timeout 5000ms
+      - waiting for locator('#q-11').locator('.q-btns')
+        14 × locator resolved to <div role="group" class="q-btns" aria-label="Ответ на вопрос 11">…</div>
+           - unexpected value "viewport ratio 0.9953835010528564"
+
+
+      68 |   await q.locator('button[data-a="Y"]').focus();
+      69 |   await q.locator('.q-btns').scrollIntoViewIfNeeded();
+    > 70 |   await expect(q.locator('.q-btns')).toBeInViewport({ratio:1});
+         |                                      ^
+      71 |   await expect(page.locator('#side')).toBeVisible();
+      72 |   await page.locator('#sideClose').click();
+      73 |   await expect(page.locator('#toggleProfile')).toBeFocused();
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\nfqa.spec.ts:70:38
+
+    Error Context: qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\focused-ui-revised\nfqa-NFQA-002-smol-chart-о-ee172-ультат-доступны-в-landscape-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol table: ответ и результат доступны в landscape 
+    [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol bars: ответ и результат доступны в landscape 
+    [chromium] › tests\browser\nfqa.spec.ts:49:85 › NFQA-002 smol chart: ответ и результат доступны в landscape 
+  10 passed (41.8s)

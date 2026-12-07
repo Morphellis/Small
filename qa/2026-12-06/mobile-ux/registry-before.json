@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "updatedDate": "2026-12-06",
+  "reviewedCommit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+  "currentReport": "2026-12-06/independent-retest2/REPORT.md",
+  "historicalRegistry": "2026-12-06/nfqa001-followup/defects.json",
+  "issues": [
+    {
+      "id": "NFQA-001",
+      "priority": "P1",
+      "status": "CLOSED",
+      "history": [
+        {
+          "status": "OPEN",
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "4389d8753e9adf48729c725a280e144766744598",
+          "owner": "developer"
+        },
+        {
+          "status": "REOPENED",
+          "commit": "83dac55522483024c8c970337bc5f22f2782acd7",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "e71c8e040ff356a2916231cfb7a6d3928ea22404",
+          "owner": "developer"
+        },
+        {
+          "status": "VERIFIED",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+          "owner": "independent QA",
+          "report": "2026-12-06/independent-retest2/REPORT.md"
+        },
+        {
+          "status": "CLOSED",
+          "commit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee",
+          "owner": "independent QA",
+          "note": "Original reproduction, all 144 boundary cases and focused regressions passed"
+        }
+      ],
+      "verifiedCommit": "c1d7d05925c0810f29e2ad97134f287cfa0147ee"
+    },
+    {
+      "id": "NFQA-002",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    },
+    {
+      "id": "NFQA-003",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    }
+  ],
+  "additionalChecks": [
+    {
+      "name": "CSP iframe Firefox",
+      "status": "VERIFIED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7"
+    }
+  ],
+  "independentRetest": {
+    "pass": 311,
+    "scope": "NFQA and picker/mobile regressions; not a full production release review",
+    "skip": 1,
+    "fail": 0,
+    "boundaryPass": 144
+  },
+  "push": false,
+  "deploy": false
+}

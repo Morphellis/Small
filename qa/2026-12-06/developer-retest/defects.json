@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-06",
+  "branch": "NewFeature-05-12",
+  "sourceAuditSha256": "484c24196eadc7e4826b61d63044e9ce96b1ff088accd8b45856622b2bf1ebb5",
+  "issues": [
+    {
+      "id": "NFQA-001",
+      "priority": "P1",
+      "status": "READY_FOR_RETEST",
+      "fixCommit": "4389d8753e9adf48729c725a280e144766744598",
+      "testedCommit": "6de7ce452b90a930799a77411746891a5007b564",
+      "evidence": "RETEST.md",
+      "history": [
+        {
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "status": "OPEN",
+          "source": "independent QA REPORT.md"
+        },
+        {
+          "commit": "56cee7c2ea04cf52f256398ed0cb23831d7d2643",
+          "status": "OPEN",
+          "note": "Нулевая высота уже частично устранена checkpoint; дополнены отмена, видимый фокус, малая высота и увеличенный текст."
+        },
+        {
+          "commit": "4389d8753e9adf48729c725a280e144766744598",
+          "status": "READY_FOR_RETEST",
+          "note": "Developer checks complete; independent QA retains VERIFIED/CLOSED."
+        }
+      ]
+    },
+    {
+      "id": "NFQA-002",
+      "priority": "P1",
+      "status": "READY_FOR_RETEST",
+      "fixCommit": "4389d8753e9adf48729c725a280e144766744598",
+      "testedCommit": "6de7ce452b90a930799a77411746891a5007b564",
+      "evidence": "RETEST.md",
+      "history": [
+        {
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "status": "OPEN",
+          "source": "independent QA REPORT.md"
+        },
+        {
+          "commit": "56cee7c2ea04cf52f256398ed0cb23831d7d2643",
+          "status": "OPEN",
+          "note": "Перекрытие воспроизведено в checkpoint; исправлены компоновка, сохранение контекста и возврат фокуса."
+        },
+        {
+          "commit": "4389d8753e9adf48729c725a280e144766744598",
+          "status": "READY_FOR_RETEST",
+          "note": "Developer checks complete; independent QA retains VERIFIED/CLOSED."
+        }
+      ]
+    },
+    {
+      "id": "NFQA-003",
+      "priority": "P2",
+      "status": "READY_FOR_RETEST",
+      "fixCommit": "3a2097d2eb4998f487aa0acbd08a0131b7b8a093",
+      "testedCommit": "6de7ce452b90a930799a77411746891a5007b564",
+      "evidence": "RETEST.md",
+      "history": [
+        {
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "status": "OPEN",
+          "source": "independent QA REPORT.md"
+        },
+        {
+          "commit": "56cee7c2ea04cf52f256398ed0cb23831d7d2643",
+          "status": "OPEN",
+          "note": "Уязвимая версия инструмента разработки подтверждена; штатная цепочка обновлена. Production exploitation не устанавливалась."
+        },
+        {
+          "commit": "3a2097d2eb4998f487aa0acbd08a0131b7b8a093",
+          "status": "READY_FOR_RETEST",
+          "note": "Developer checks complete; independent QA retains VERIFIED/CLOSED."
+        }
+      ]
+    }
+  ],
+  "additionalChecks": [
+    {
+      "name": "CSP iframe / Firefox",
+      "status": "READY_FOR_RETEST",
+      "fixCommit": "ea6d5428c6e964356514f61ba14afd8855d37fc6",
+      "evidenceCommit": "6de7ce452b90a930799a77411746891a5007b564",
+      "note": "Harness timeout resolved; actual frame-ancestors enforcement checked. Production CSP unchanged."
+    }
+  ],
+  "counts": {
+    "pass": 320,
+    "fail": 0,
+    "skip": 1
+  },
+  "push": false,
+  "deploy": false
+}

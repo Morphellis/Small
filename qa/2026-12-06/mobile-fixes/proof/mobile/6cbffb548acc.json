@@ -1,0 +1,218 @@
+[
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 188.09375,
+      "textTop": 302.046875,
+      "textBottom": 329.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": false,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 215.28125,
+      "textTop": 274.734375,
+      "textBottom": 329.109375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 11,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 89.03125,
+      "textTop": 401.046875,
+      "textBottom": 428.234375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "N",
+    "before": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    }
+  },
+  {
+    "id": "smol",
+    "all": true,
+    "n": 37,
+    "answer": "Y",
+    "before": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    },
+    "after": {
+      "buttonOffset": 116.21875,
+      "textTop": 373.734375,
+      "textBottom": 428.109375,
+      "panelBottom": 150.390625
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "name": "mmpi-trainer",
+  "dependencies": {
+    "wrangler": {
+      "version": "4.171.0",
+      "resolved": "https://registry.npmjs.org/wrangler/-/wrangler-4.171.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "miniflare": {
+          "version": "5.20261201.0-beta",
+          "resolved": "https://registry.npmjs.org/miniflare/-/miniflare-5.20261201.0-beta.tgz",
+          "overridden": false,
+          "dependencies": {
+            "ws": {
+              "version": "8.23.1",
+              "resolved": "https://registry.npmjs.org/ws/-/ws-8.23.1.tgz",
+              "overridden": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

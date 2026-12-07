@@ -1,0 +1,78 @@
+[
+  {
+    "event": "same-origin-pass"
+  },
+  {
+    "event": "Audits.issueAdded",
+    "data": {
+      "issue": {
+        "code": "CorsIssue",
+        "details": {
+          "corsIssueDetails": {
+            "corsErrorStatus": {
+              "corsError": "LocalNetworkAccessPermissionDenied",
+              "failedParameter": ""
+            },
+            "isWarning": false,
+            "request": {
+              "requestId": "3CEE372E55F874933DD9C469ACE18AA6",
+              "url": "http://127.0.0.1:9194/#smol"
+            },
+            "initiatorOrigin": "http://localhost:9194/",
+            "clientSecurityState": {
+              "initiatorIsSecureContext": true,
+              "initiatorIPAddressSpace": "Unknown",
+              "localNetworkAccessRequestPolicy": "PermissionBlock"
+            }
+          }
+        },
+        "issueId": "20951262AACCB06F710C92C416E2C0D2"
+      }
+    }
+  },
+  {
+    "event": "requestfailed",
+    "url": "http://127.0.0.1:9194/",
+    "failure": {
+      "errorText": "net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS"
+    }
+  },
+  {
+    "event": "Network.loadingFailed",
+    "data": {
+      "requestId": "3CEE372E55F874933DD9C469ACE18AA6",
+      "timestamp": 14217.534596,
+      "type": "Document",
+      "errorText": "net::ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS",
+      "canceled": false,
+      "corsErrorStatus": {
+        "corsError": "LocalNetworkAccessPermissionDenied",
+        "failedParameter": ""
+      }
+    }
+  },
+  {
+    "event": "Audits.issueAdded",
+    "data": {
+      "issue": {
+        "code": "QuirksModeIssue",
+        "details": {
+          "quirksModeIssueDetails": {
+            "isLimitedQuirksMode": false,
+            "documentNodeId": 3,
+            "url": "chrome-error://chromewebdata/",
+            "frameId": "C07D6F0AFE67717E3EA89D7BDC619C95",
+            "loaderId": "3CEE372E55F874933DD9C469ACE18AA6"
+          }
+        }
+      }
+    }
+  },
+  {
+    "event": "frames",
+    "urls": [
+      "http://localhost:9194/acceptance-frame",
+      "chrome-error://chromewebdata/"
+    ]
+  }
+]

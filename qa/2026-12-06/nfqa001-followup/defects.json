@@ -1,0 +1,65 @@
+{
+  "sourceReport": "../independent-retest/REPORT.md",
+  "sourceReportCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+  "sourceReportSha256": "a4990d2765c50ca2a9bc91884e232ba58177c3efc216ffddd3e3b6095e4195e5",
+  "fixCommit": "e71c8e040ff356a2916231cfb7a6d3928ea22404",
+  "issues": [
+    {
+      "id": "NFQA-001",
+      "priority": "P1",
+      "status": "READY_FOR_RETEST",
+      "history": [
+        {
+          "status": "OPEN",
+          "commit": "d1181de6f795a09d7bd9b7196037fc6feef7614e",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "4389d8753e9adf48729c725a280e144766744598",
+          "owner": "developer"
+        },
+        {
+          "status": "REOPENED",
+          "commit": "83dac55522483024c8c970337bc5f22f2782acd7",
+          "owner": "independent QA"
+        },
+        {
+          "status": "READY_FOR_RETEST",
+          "commit": "e71c8e040ff356a2916231cfb7a6d3928ea22404",
+          "owner": "developer"
+        }
+      ]
+    },
+    {
+      "id": "NFQA-002",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    },
+    {
+      "id": "NFQA-003",
+      "status": "CLOSED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7",
+      "note": "Unchanged independent decision; developer does not assign a new CLOSED status."
+    }
+  ],
+  "additionalChecks": [
+    {
+      "name": "CSP iframe Firefox",
+      "status": "VERIFIED",
+      "owner": "independent QA",
+      "verifiedCommit": "83dac55522483024c8c970337bc5f22f2782acd7"
+    }
+  ],
+  "tests": {
+    "pass": 473,
+    "fail": 0,
+    "skip": 1
+  },
+  "boundaryCases": 144,
+  "push": false,
+  "deploy": false
+}

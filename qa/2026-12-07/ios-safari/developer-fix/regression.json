@@ -1,0 +1,733 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/browser/nfqa.spec.ts",
+      "tests/browser/mobile-audit-fixes.spec.ts",
+      "tests/browser/acceptance.spec.ts",
+      "tests/browser/acceptance-second.spec.ts",
+      "--project=webkit",
+      "--grep",
+      "NFQA-001 320|NFQA-002 regression .*390×844|NFQA-004/005 stable question .*375|CSP|поворот телефона",
+      "--reporter=list,json",
+      "--output=qa/2026-12-07/ios-safari/developer-fix/regression-artifacts"
+    ],
+    "configFile": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\playwright.config.ts",
+    "rootDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/regression-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/regression-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/regression-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\regression-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "webkit",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 3,
+    "webServer": {
+      "command": "node dist-server/main.mjs",
+      "url": "http://127.0.0.1:9188/api/health",
+      "env": {
+        "PORT": "9188",
+        "RATE_BURST": "100000",
+        "RATE_PER_SEC": "100000"
+      },
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "acceptance-second.spec.ts",
+      "file": "acceptance-second.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3169,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:21.777Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "188d3074b4d42ce10ee1-aca48eba41144d7f1c98",
+          "file": "acceptance-second.spec.ts",
+          "line": 145,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "acceptance.spec.ts",
+      "file": "acceptance.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:21.772Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "csp-negative-control",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\regression-artifacts\\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-webkit\\attachments\\csp-negative-control-2f8ba9a54d83552bd8d43acc64e09994ef0a809b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6bf654160f377cf56a60-24203498e01c1674210f",
+          "file": "acceptance.spec.ts",
+          "line": 113,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "mobile-audit-fixes.spec.ts",
+      "file": "mobile-audit-fixes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "NFQA-004/005 stable question smol 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 8363,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:21.794Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI2Ny42MDkzNzUsCiAgICAgICJ0ZXh0VG9wIjogOTAuNTkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTE3Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNjcuNjA5Mzc1LAogICAgICAidGV4dFRvcCI6IDE3MS41OTM3NSwKICAgICAgInRleHRCb3R0b20iOiAxOTguNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtb2wiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjY3LjYwOTM3NSwKICAgICAgInRleHRUb3AiOiA5MC41OTM3NSwKICAgICAgInRleHRCb3R0b20iOiAxMTcuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI2Ny42MDkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjU5Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDE5OC43ODEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21vbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNjcuNjA5Mzc1LAogICAgICAidGV4dFRvcCI6IDkwLjU5Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDExNy43ODEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjY3LjYwOTM3NSwKICAgICAgInRleHRUb3AiOiAxNzEuNTkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk4Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY4Ljg0Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY4Ljg0Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21vbCIsCiAgICAiYWxsIjogdHJ1ZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OC44NDM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuMDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OC44NDM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuMDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtb2wiLAogICAgImFsbCI6IHRydWUsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjguODQzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjguODQzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-39ed3c846350aab7a5cf",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        },
+        {
+          "title": "NFQA-004/005 stable question smil 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 14325,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:23.046Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE5Ni43MzQzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTYxLjgxMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE5Ni43MzQzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjgxMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjgwLjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtaWwiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTk2LjczNDM3NSwKICAgICAgInRleHRUb3AiOiAxNjEuODEyNSwKICAgICAgInRleHRCb3R0b20iOiAyNzAuNTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTk2LjczNDM3NSwKICAgICAgInRleHRUb3AiOiAxNzEuODEyNSwKICAgICAgInRleHRCb3R0b20iOiAyODAuNTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21pbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDM3LAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAxOTYuNzM0Mzc1LAogICAgICAidGV4dFRvcCI6IDE2MS44MTI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAxOTYuNzM0Mzc1LAogICAgICAidGV4dFRvcCI6IDE3MS44MTI1LAogICAgICAidGV4dEJvdHRvbSI6IDI4MC41NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY5LjQ2ODc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni42NTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY5LjQ2ODc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni42NTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21pbCIsCiAgICAiYWxsIjogdHJ1ZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OS40Njg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OS40Njg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtaWwiLAogICAgImFsbCI6IHRydWUsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjkuNDY4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjkuNDY4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-0a5d99aaa122457fd7a4",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        },
+        {
+          "title": "NFQA-004/005 stable question mmil 375 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11466,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:25.039Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI0Mi40Njg3NSwKICAgICAgInRleHRUb3AiOiAxMTYuMTQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDE5Ny43MDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI0Mi40Njg3NSwKICAgICAgInRleHRUb3AiOiAxNzEuMTQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI1Mi43MDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogIm1taWwiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjQyLjQ2ODc1LAogICAgICAidGV4dFRvcCI6IDExNi4xNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjcwMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjQyLjQ2ODc1LAogICAgICAidGV4dFRvcCI6IDE3MS4xNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjUyLjcwMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAibW1pbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDM3LAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNDIuNDY4NzUsCiAgICAgICJ0ZXh0VG9wIjogMTE2LjE0MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAxOTcuNzAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNDIuNDY4NzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjE0MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyNTIuNzAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-bd26cd99704d781f54bf",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        },
+        {
+          "title": "NFQA-004/005 stable question smol 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 8051,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:30.238Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI2Ny42MDkzNzUsCiAgICAgICJ0ZXh0VG9wIjogOTAuNTkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTE3Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNjcuNjA5Mzc1LAogICAgICAidGV4dFRvcCI6IDE3MS41OTM3NSwKICAgICAgInRleHRCb3R0b20iOiAxOTguNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtb2wiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjY3LjYwOTM3NSwKICAgICAgInRleHRUb3AiOiA5MC41OTM3NSwKICAgICAgInRleHRCb3R0b20iOiAxMTcuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI2Ny42MDkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjU5Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDE5OC43ODEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21vbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNjcuNjA5Mzc1LAogICAgICAidGV4dFRvcCI6IDkwLjU5Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDExNy43ODEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjY3LjYwOTM3NSwKICAgICAgInRleHRUb3AiOiAxNzEuNTkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk4Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDIxNS4yODEyNSwKICAgICAgInRleHRUb3AiOiAxNDMuMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjE1LjI4MTI1LAogICAgICAidGV4dFRvcCI6IDE3MS4yNSwKICAgICAgInRleHRCb3R0b20iOiAyMjUuNjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY4Ljg0Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY4Ljg0Mzc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21vbCIsCiAgICAiYWxsIjogdHJ1ZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OC44NDM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuMDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OC44NDM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuMDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtb2wiLAogICAgImFsbCI6IHRydWUsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjguODQzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjguODQzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbW9sIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi4yMTg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNTkzNzUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuMjE4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-2b920e09f36541930432",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        },
+        {
+          "title": "NFQA-004/005 stable question smil 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14274,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:36.520Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNS4xNzE4NzUsCiAgICAgICJ0ZXh0VG9wIjogMjQzLjQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41OTM3NSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE1LjE3MTg3NSwKICAgICAgInRleHRUb3AiOiAyNDMuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU5Mzc1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE5Ni43MzQzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTYxLjgxMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE5Ni43MzQzNzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjgxMjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjgwLjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtaWwiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTk2LjczNDM3NSwKICAgICAgInRleHRUb3AiOiAxNjEuODEyNSwKICAgICAgInRleHRCb3R0b20iOiAyNzAuNTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTk2LjczNDM3NSwKICAgICAgInRleHRUb3AiOiAxNzEuODEyNSwKICAgICAgInRleHRCb3R0b20iOiAyODAuNTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21pbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDM3LAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAxOTYuNzM0Mzc1LAogICAgICAidGV4dFRvcCI6IDE2MS44MTI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC41NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAxOTYuNzM0Mzc1LAogICAgICAidGV4dFRvcCI6IDE3MS44MTI1LAogICAgICAidGV4dEJvdHRvbSI6IDI4MC41NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY5LjQ2ODc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni42NTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogODkuMDMxMjUsCiAgICAgICJ0ZXh0VG9wIjogMjY5LjQ2ODc1LAogICAgICAidGV4dEJvdHRvbSI6IDI5Ni42NTYyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAic21pbCIsCiAgICAiYWxsIjogdHJ1ZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OS40Njg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDg5LjAzMTI1LAogICAgICAidGV4dFRvcCI6IDI2OS40Njg3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogInNtaWwiLAogICAgImFsbCI6IHRydWUsCiAgICAibiI6IDExLAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjkuNDY4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiA4OS4wMzEyNSwKICAgICAgInRleHRUb3AiOiAyNjkuNDY4NzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJzbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTcwLjU5Mzc1LAogICAgICAidGV4dFRvcCI6IDE4Ny45MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE3MC41OTM3NSwKICAgICAgInRleHRUb3AiOiAxODcuOTA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-dacef13a0da00a8dc795",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        },
+        {
+          "title": "NFQA-004/005 stable question mmil 375 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 11406,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:37.387Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "geometry",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMTEsCiAgICAiYW5zd2VyIjogIlkiLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0Mi4zNTkzNzUsCiAgICAgICJ0ZXh0VG9wIjogMjE1LjY1NjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI3MC4wMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQyLjM1OTM3NSwKICAgICAgInRleHRUb3AiOiAyMTUuNjU2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjcwLjAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiBmYWxzZSwKICAgICJuIjogMzcsCiAgICAiYW5zd2VyIjogIk4iLAogICAgImJlZm9yZSI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI0Mi40Njg3NSwKICAgICAgInRleHRUb3AiOiAxMTYuMTQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDE5Ny43MDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDI0Mi40Njg3NSwKICAgICAgInRleHRUb3AiOiAxNzEuMTQwNjI1LAogICAgICAidGV4dEJvdHRvbSI6IDI1Mi43MDMxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfQogIH0sCiAgewogICAgImlkIjogIm1taWwiLAogICAgImFsbCI6IGZhbHNlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjQyLjQ2ODc1LAogICAgICAidGV4dFRvcCI6IDExNi4xNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMTk3LjcwMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9LAogICAgImFmdGVyIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMjQyLjQ2ODc1LAogICAgICAidGV4dFRvcCI6IDE3MS4xNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjUyLjcwMzEyNSwKICAgICAgInBhbmVsQm90dG9tIjogMTYzCiAgICB9CiAgfSwKICB7CiAgICAiaWQiOiAibW1pbCIsCiAgICAiYWxsIjogZmFsc2UsCiAgICAibiI6IDM3LAogICAgImFuc3dlciI6ICJZIiwKICAgICJiZWZvcmUiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNDIuNDY4NzUsCiAgICAgICJ0ZXh0VG9wIjogMTE2LjE0MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAxOTcuNzAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0sCiAgICAiYWZ0ZXIiOiB7CiAgICAgICJidXR0b25PZmZzZXQiOiAyNDIuNDY4NzUsCiAgICAgICJ0ZXh0VG9wIjogMTcxLjE0MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyNTIuNzAzMTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAxMSwKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTE2LjIxODc1LAogICAgICAidGV4dFRvcCI6IDI0Mi40MDYyNSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNzgxMjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDExNi4yMTg3NSwKICAgICAgInRleHRUb3AiOiAyNDIuNDA2MjUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2Ljc4MTI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiTiIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9LAogIHsKICAgICJpZCI6ICJtbWlsIiwKICAgICJhbGwiOiB0cnVlLAogICAgIm4iOiAzNywKICAgICJhbnN3ZXIiOiAiWSIsCiAgICAiYmVmb3JlIjogewogICAgICAiYnV0dG9uT2Zmc2V0IjogMTQzLjQwNjI1LAogICAgICAidGV4dFRvcCI6IDIxNS4wOTM3NSwKICAgICAgInRleHRCb3R0b20iOiAyOTYuNjU2MjUsCiAgICAgICJwYW5lbEJvdHRvbSI6IDE2MwogICAgfSwKICAgICJhZnRlciI6IHsKICAgICAgImJ1dHRvbk9mZnNldCI6IDE0My40MDYyNSwKICAgICAgInRleHRUb3AiOiAyMTUuMDkzNzUsCiAgICAgICJ0ZXh0Qm90dG9tIjogMjk2LjY1NjI1LAogICAgICAicGFuZWxCb3R0b20iOiAxNjMKICAgIH0KICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55d63ff318d6db9dd1a9-e2930eb81daa88d82c23",
+          "file": "mobile-audit-fixes.spec.ts",
+          "line": 4,
+          "column": 43
+        }
+      ]
+    },
+    {
+      "title": "nfqa.spec.ts",
+      "file": "nfqa.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "NFQA-001 320×320 light text=100%",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 11164,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:38.322Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-657449fb8c55337ebbe3",
+          "file": "nfqa.spec.ts",
+          "line": 3,
+          "column": 90
+        },
+        {
+          "title": "NFQA-001 320×320 light text=200%",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 11334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:48.818Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-04f384046f9d2a0b92e3",
+          "file": "nfqa.spec.ts",
+          "line": 3,
+          "column": 90
+        },
+        {
+          "title": "NFQA-001 320×320 dark text=100%",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 10850,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:49.500Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-503b21f6a1e1f624d921",
+          "file": "nfqa.spec.ts",
+          "line": 3,
+          "column": 90
+        },
+        {
+          "title": "NFQA-001 320×320 dark text=200%",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10507,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:41:50.815Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-f798ec1501ea044a2733",
+          "file": "nfqa.spec.ts",
+          "line": 3,
+          "column": 90
+        },
+        {
+          "title": "NFQA-002 regression smol 390×844",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2152,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:42:00.167Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-8bdbe02afe153100e573",
+          "file": "nfqa.spec.ts",
+          "line": 75,
+          "column": 114
+        },
+        {
+          "title": "NFQA-002 regression smil 390×844",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4694,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:42:00.363Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-c754da57c25d41d158ea",
+          "file": "nfqa.spec.ts",
+          "line": 75,
+          "column": 114
+        },
+        {
+          "title": "NFQA-002 regression mmil 390×844",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3538,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:42:01.335Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "38b85afe2e4d4c0385a2-2db5180ab07d8d085a50",
+          "file": "nfqa.spec.ts",
+          "line": 75,
+          "column": 114
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T17:41:21.121Z",
+    "duration": 44210.727999999996,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

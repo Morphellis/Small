@@ -1,0 +1,1114 @@
+[
+  {
+    "name": "chromium",
+    "width": 375,
+    "height": 667,
+    "theme": "light",
+    "bg": "rgb(255, 255, 255)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 345.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 359,
+          "bottom": 325.375,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 345.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 359,
+          "bottom": 411.625,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 346.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 359,
+          "bottom": 500.4375,
+          "left": 346.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 345.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 359,
+          "bottom": 543.5625,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 375,
+    "height": 667,
+    "theme": "dark",
+    "bg": "rgb(27, 36, 51)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 345.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 359,
+          "bottom": 325.375,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 345.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 359,
+          "bottom": 411.625,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 346.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 359,
+          "bottom": 500.4375,
+          "left": 346.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 345.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 359,
+          "bottom": 543.5625,
+          "left": 345.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 343,
+          "height": 496,
+          "top": 153,
+          "right": 359,
+          "bottom": 649,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "bg": "rgb(255, 255, 255)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 360.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 374,
+          "bottom": 325.375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 360.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 374,
+          "bottom": 411.625,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 361.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 374,
+          "bottom": 500.4375,
+          "left": 361.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 360.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 374,
+          "bottom": 543.5625,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "bg": "rgb(27, 36, 51)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 360.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 374,
+          "bottom": 325.375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 360.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 374,
+          "bottom": 411.625,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 361.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 374,
+          "bottom": 500.4375,
+          "left": 361.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 360.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 374,
+          "bottom": 543.5625,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 412,
+    "height": 915,
+    "theme": "light",
+    "bg": "rgb(255, 255, 255)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 382.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 396,
+          "bottom": 325.375,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 382.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 396,
+          "bottom": 411.625,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 383.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 396,
+          "bottom": 500.4375,
+          "left": 383.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 382.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 396,
+          "bottom": 543.5625,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "chromium",
+    "width": 412,
+    "height": 915,
+    "theme": "dark",
+    "bg": "rgb(27, 36, 51)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 382.875,
+          "y": 311.375,
+          "width": 13.125,
+          "height": 14,
+          "top": 311.375,
+          "right": 396,
+          "bottom": 325.375,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 382.875,
+          "y": 397.625,
+          "width": 13.125,
+          "height": 14,
+          "top": 397.625,
+          "right": 396,
+          "bottom": 411.625,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 383.078125,
+          "y": 486.4375,
+          "width": 12.921875,
+          "height": 14,
+          "top": 486.4375,
+          "right": 396,
+          "bottom": 500.4375,
+          "left": 383.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 382.875,
+          "y": 529.5625,
+          "width": 13.125,
+          "height": 14,
+          "top": 529.5625,
+          "right": 396,
+          "bottom": 543.5625,
+          "left": 382.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 380,
+          "height": 744,
+          "top": 153,
+          "right": 396,
+          "bottom": 897,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "bg": "rgb(255, 255, 255)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(92, 107, 126)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          92,
+          107,
+          126
+        ],
+        "contrast": 5.4412435300893796
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 360.875,
+          "y": 312.984375,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 312.984375,
+          "right": 373.994873046875,
+          "bottom": 326.984375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 360.875,
+          "y": 399.234375,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 399.234375,
+          "right": 373.994873046875,
+          "bottom": 413.234375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 361.078125,
+          "y": 488.046875,
+          "width": 12.919921875,
+          "height": 14,
+          "top": 488.046875,
+          "right": 373.998046875,
+          "bottom": 502.046875,
+          "left": 361.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 360.875,
+          "y": 531.171875,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 531.171875,
+          "right": 373.994873046875,
+          "bottom": 545.171875,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      }
+    ]
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "bg": "rgb(27, 36, 51)",
+    "other": [
+      {
+        "text": "1. Ипохондрия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "3. Истерия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      },
+      {
+        "text": "4. Психопатия",
+        "color": "rgb(171, 185, 207)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "effective": [
+          171,
+          185,
+          207
+        ],
+        "contrast": 7.85009904534727
+      }
+    ],
+    "deltas": [
+      {
+        "text": "+4",
+        "rect": {
+          "x": 360.875,
+          "y": 312.984375,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 312.984375,
+          "right": 373.994873046875,
+          "bottom": 326.984375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+5",
+        "rect": {
+          "x": 360.875,
+          "y": 399.234375,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 399.234375,
+          "right": 373.994873046875,
+          "bottom": 413.234375,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+7",
+        "rect": {
+          "x": 361.078125,
+          "y": 488.046875,
+          "width": 12.919921875,
+          "height": 14,
+          "top": 488.046875,
+          "right": 373.998046875,
+          "bottom": 502.046875,
+          "left": 361.078125
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      },
+      {
+        "text": "+3",
+        "rect": {
+          "x": 360.875,
+          "y": 531.171875,
+          "width": 13.119873046875,
+          "height": 14,
+          "top": 531.171875,
+          "right": 373.994873046875,
+          "bottom": 545.171875,
+          "left": 360.875
+        },
+        "clip": {
+          "x": 16,
+          "y": 153,
+          "width": 358,
+          "height": 673,
+          "top": 153,
+          "right": 374,
+          "bottom": 826,
+          "left": 16
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,492 @@
+[
+  {
+    "height": 320,
+    "large": false,
+    "metrics": {
+      "height": 672,
+      "scrollHeight": 672,
+      "formHeight": 270,
+      "formOverflow": "auto",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 296,
+        "top": 12,
+        "right": 308,
+        "bottom": 308,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 40,
+        "y": 196.578125,
+        "width": 20,
+        "height": 20,
+        "top": 196.578125,
+        "right": 60,
+        "bottom": 216.578125,
+        "left": 40
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 320,
+    "large": true,
+    "metrics": {
+      "height": 904,
+      "scrollHeight": 904,
+      "formHeight": 270,
+      "formOverflow": "auto",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 296,
+        "top": 12,
+        "right": 308,
+        "bottom": 308,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 40,
+        "y": 229.390625,
+        "width": 20,
+        "height": 20,
+        "top": 229.390625,
+        "right": 60,
+        "bottom": 249.390625,
+        "left": 40
+      },
+      "visible": true,
+      "formScroll": 353
+    }
+  },
+  {
+    "height": 400,
+    "large": false,
+    "metrics": {
+      "height": 672,
+      "scrollHeight": 672,
+      "formHeight": 350,
+      "formOverflow": "auto",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 376,
+        "top": 12,
+        "right": 308,
+        "bottom": 388,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 40,
+        "y": 196.578125,
+        "width": 20,
+        "height": 20,
+        "top": 196.578125,
+        "right": 60,
+        "bottom": 216.578125,
+        "left": 40
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 400,
+    "large": true,
+    "metrics": {
+      "height": 904,
+      "scrollHeight": 904,
+      "formHeight": 350,
+      "formOverflow": "auto",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 376,
+        "top": 12,
+        "right": 308,
+        "bottom": 388,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 40,
+        "y": 269.390625,
+        "width": 20,
+        "height": 20,
+        "top": 269.390625,
+        "right": 60,
+        "bottom": 289.390625,
+        "left": 40
+      },
+      "visible": true,
+      "formScroll": 313
+    }
+  },
+  {
+    "height": 401,
+    "large": false,
+    "metrics": {
+      "height": 140,
+      "scrollHeight": 672,
+      "formHeight": 351,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 377,
+        "top": 12,
+        "right": 308,
+        "bottom": 389,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 193.578125,
+        "width": 20,
+        "height": 20,
+        "top": 193.578125,
+        "right": 57,
+        "bottom": 213.578125,
+        "left": 37
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 401,
+    "large": true,
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formHeight": 351,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 377,
+        "top": 12,
+        "right": 308,
+        "bottom": 389,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 324.390625,
+        "width": 20,
+        "height": 20,
+        "top": 324.390625,
+        "right": 57,
+        "bottom": 344.390625,
+        "left": 37
+      },
+      "visible": false,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 480,
+    "large": false,
+    "metrics": {
+      "height": 219,
+      "scrollHeight": 672,
+      "formHeight": 430,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 456,
+        "top": 12,
+        "right": 308,
+        "bottom": 468,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 193.578125,
+        "width": 20,
+        "height": 20,
+        "top": 193.578125,
+        "right": 57,
+        "bottom": 213.578125,
+        "left": 37
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 480,
+    "large": true,
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formHeight": 430,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 456,
+        "top": 12,
+        "right": 308,
+        "bottom": 468,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 403.390625,
+        "width": 20,
+        "height": 20,
+        "top": 403.390625,
+        "right": 57,
+        "bottom": 423.390625,
+        "left": 37
+      },
+      "visible": false,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 500,
+    "large": false,
+    "metrics": {
+      "height": 239,
+      "scrollHeight": 672,
+      "formHeight": 450,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 476,
+        "top": 12,
+        "right": 308,
+        "bottom": 488,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 193.578125,
+        "width": 20,
+        "height": 20,
+        "top": 193.578125,
+        "right": 57,
+        "bottom": 213.578125,
+        "left": 37
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 500,
+    "large": true,
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formHeight": 450,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 476,
+        "top": 12,
+        "right": 308,
+        "bottom": 488,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 423.390625,
+        "width": 20,
+        "height": 20,
+        "top": 423.390625,
+        "right": 57,
+        "bottom": 443.390625,
+        "left": 37
+      },
+      "visible": false,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 501,
+    "large": false,
+    "metrics": {
+      "height": 240,
+      "scrollHeight": 672,
+      "formHeight": 451,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 477,
+        "top": 12,
+        "right": 308,
+        "bottom": 489,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 193.578125,
+        "width": 20,
+        "height": 20,
+        "top": 193.578125,
+        "right": 57,
+        "bottom": 213.578125,
+        "left": 37
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 501,
+    "large": true,
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formHeight": 451,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 477,
+        "top": 12,
+        "right": 308,
+        "bottom": 489,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 424.390625,
+        "width": 20,
+        "height": 20,
+        "top": 424.390625,
+        "right": 57,
+        "bottom": 444.390625,
+        "left": 37
+      },
+      "visible": false,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 568,
+    "large": false,
+    "metrics": {
+      "height": 307,
+      "scrollHeight": 672,
+      "formHeight": 518,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 544,
+        "top": 12,
+        "right": 308,
+        "bottom": 556,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 193.578125,
+        "width": 20,
+        "height": 20,
+        "top": 193.578125,
+        "right": 57,
+        "bottom": 213.578125,
+        "left": 37
+      },
+      "visible": true,
+      "formScroll": 0
+    }
+  },
+  {
+    "height": 568,
+    "large": true,
+    "metrics": {
+      "height": 0,
+      "scrollHeight": 904,
+      "formHeight": 518,
+      "formOverflow": "visible",
+      "dialog": {
+        "x": 12,
+        "y": 12,
+        "width": 296,
+        "height": 544,
+        "top": 12,
+        "right": 308,
+        "bottom": 556,
+        "left": 12
+      }
+    },
+    "focus": {
+      "active": true,
+      "rect": {
+        "x": 37,
+        "y": 491.390625,
+        "width": 20,
+        "height": 20,
+        "top": 491.390625,
+        "right": 57,
+        "bottom": 511.390625,
+        "left": 37
+      },
+      "visible": false,
+      "formScroll": 0
+    }
+  }
+]

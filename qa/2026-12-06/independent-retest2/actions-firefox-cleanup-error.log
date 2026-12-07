@@ -1,0 +1,11 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.close: Protocol error (Browser.removeBrowserContext): can't access property "_maybeDontRestoreTabs", this[#windows][aWindow.__SSi] is undefined
+    at async C:\Users\latal\.codex\worktrees\qa-retest2-0612\Small-trainer\qa\2026-12-06\independent-retest2\actions.cjs:2:2345 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v24.19.0

@@ -1,0 +1,48 @@
+[WebServer] (node:17828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 3 workers
+
+(node:17556) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15624) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [webkit] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (2.3s)
+  ok 2 [firefox] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (5.5s)
+  x  3 [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты (7.2s)
+
+
+  1) [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      130 |     ? cspIssues.some(issue=>/frame-ancestors/i.test(JSON.stringify(issue)) && /ContentSecurityPolicyIssue/.test(JSON.stringify(issue)))
+      131 |     : consoleErrors.some(message=>/frame-ancestors/i.test(message) && /block|refus|violat/i.test(message))
+    > 132 |   ).toBe(true);
+          |     ^
+      133 |   await expect(page.locator('iframe')).toHaveCount(1);
+      134 |   // Firefox keeps an inaccessible blocked browsing context. Traversing its FrameLocator
+      135 |   // waits for an executable document forever; assert the actual CSP refusal instead.
+        at C:\Users\latal\Documents\Codex\Small-trainer-botsfeature9nov\tests\browser\acceptance.spec.ts:132:5
+
+    Error Context: qa\2026-12-06\developer-retest\csp-final\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    qa\2026-12-06\developer-retest\csp-final\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace qa\2026-12-06\developer-retest\csp-final\acceptance-CSP-разрешает-с-e6d3d-апрещает-произвольные-сайты-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\browser\acceptance.spec.ts:107:1 › CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты 
+  2 passed (10.1s)

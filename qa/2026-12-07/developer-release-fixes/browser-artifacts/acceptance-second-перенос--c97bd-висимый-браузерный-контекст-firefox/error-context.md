@@ -1,0 +1,2990 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: acceptance-second.spec.ts >> перенос двух опросников в новый независимый браузерный контекст
+- Location: tests\browser\acceptance-second.spec.ts:54:1
+
+# Error details
+
+```
+Error: expect(locator).toHaveAttribute(expected) failed
+
+Locator: locator('#q-71 button[data-a="?"]')
+Expected: "true"
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toHaveAttribute" locator('#q-71 button[data-a="?"]') with timeout 5000ms
+  - waiting for locator('#q-71 button[data-a="?"]')
+    - waiting for "http://127.0.0.1:9188/" navigation to finish...
+    - navigated to "http://127.0.0.1:9188/#smol"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner "Баллы" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - 'button "Выбрать тест: ММИЛ" [ref=e7] [cursor=pointer]':
+            - generic [ref=e8]: ММИЛ
+          - group [ref=e11]:
+            - generic "Тест не завершён 1 из 377" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: Тест не завершён
+              - generic [ref=e14]: 1 из 377
+          - generic [ref=e15]:
+            - button "Решебник" [ref=e16] [cursor=pointer]
+            - button "Результаты" [expanded] [pressed] [ref=e17] [cursor=pointer]
+            - group [ref=e18]:
+              - generic "Настройки" [ref=e19] [cursor=pointer]: ···
+        - group [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: "Изменились:"
+            - 'generic "2: Депрессии" [ref=e24]':
+              - generic [ref=e25]: "2"
+              - generic [ref=e26]: Депрессия
+              - generic [ref=e27]: "Т-балл: 1 → 3"
+    - generic [ref=e28]:
+      - 'main "Выбрать тест: ММИЛ" [ref=e29]':
+        - group [ref=e30]:
+          - generic "Инструкция" [ref=e31] [cursor=pointer]
+        - generic "Прогресс опросника" [ref=e35]:
+          - status [ref=e36]: Ответили 1 из 377
+          - button "К вопросу без ответа" [ref=e37] [cursor=pointer]
+          - progressbar "Количество ответов" [ref=e38]
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]: "1"
+            - paragraph [ref=e43]: Мне понравилась бы работа медбрата.
+            - group "Ответ на вопрос 1" [ref=e44]:
+              - button "Да" [ref=e45] [cursor=pointer]
+              - button "Нет" [ref=e46] [cursor=pointer]
+          - listitem [ref=e47]:
+            - generic [ref=e48]: "2"
+            - paragraph [ref=e50]: Я никогда не выходил из себя настолько, чтобы это меня беспокоило.
+            - group "Ответ на вопрос 2" [ref=e51]:
+              - button "Да" [ref=e52] [cursor=pointer]
+              - button "Нет" [ref=e53] [cursor=pointer]
+          - listitem [ref=e54]:
+            - generic [ref=e55]: "3"
+            - paragraph [ref=e57]: В детстве я играл в «классы».
+            - group "Ответ на вопрос 3" [ref=e58]:
+              - button "Да" [ref=e59] [cursor=pointer]
+              - button "Нет" [ref=e60] [cursor=pointer]
+          - listitem [ref=e61]:
+            - generic [ref=e62]: "4"
+            - paragraph [ref=e64]: Меня не беспокоит желание стать красивее.
+            - group "Ответ на вопрос 4" [ref=e65]:
+              - button "Да" [ref=e66] [cursor=pointer]
+              - button "Нет" [ref=e67] [cursor=pointer]
+          - listitem [ref=e68]:
+            - generic [ref=e69]: "5"
+            - paragraph [ref=e71]: Я всё чувствую острее, чем большинство других людей.
+            - group "Ответ на вопрос 5" [ref=e72]:
+              - button "Да" [ref=e73] [cursor=pointer]
+              - button "Нет" [ref=e74] [cursor=pointer]
+          - listitem [ref=e75]:
+            - generic [ref=e76]: "6"
+            - paragraph [ref=e78]: На вечерах я чаще сижу в одиночку или разговариваю с одним из гостей, а не присоединяюсь к группе.
+            - group "Ответ на вопрос 6" [ref=e79]:
+              - button "Да" [ref=e80] [cursor=pointer]
+              - button "Нет" [ref=e81] [cursor=pointer]
+          - listitem [ref=e82]:
+            - generic [ref=e83]: "7"
+            - paragraph [ref=e85]: Я стараюсь избегать конфликтов и затруднительных положений.
+            - group "Ответ на вопрос 7" [ref=e86]:
+              - button "Да" [ref=e87] [cursor=pointer]
+              - button "Нет" [ref=e88] [cursor=pointer]
+          - listitem [ref=e89]:
+            - generic [ref=e90]: "8"
+            - paragraph [ref=e92]: Когда я нахожусь в обществе, мне трудно найти подходящую тему для разговора.
+            - group "Ответ на вопрос 8" [ref=e93]:
+              - button "Да" [ref=e94] [cursor=pointer]
+              - button "Нет" [ref=e95] [cursor=pointer]
+          - listitem [ref=e96]:
+            - generic [ref=e97]: "9"
+            - paragraph [ref=e99]: Меня часто одолевают мрачные мысли.
+            - group "Ответ на вопрос 9" [ref=e100]:
+              - button "Да" [ref=e101] [cursor=pointer]
+              - button "Нет" [ref=e102] [cursor=pointer]
+          - listitem [ref=e103]:
+            - generic [ref=e104]: "10"
+            - paragraph [ref=e106]: Почти все мои родственники хорошо ко мне относятся.
+            - group "Ответ на вопрос 10" [ref=e107]:
+              - button "Да" [ref=e108] [cursor=pointer]
+              - button "Нет" [ref=e109] [cursor=pointer]
+          - listitem [ref=e110]:
+            - generic [ref=e111]: "11"
+            - paragraph [ref=e113]: Я веду себя так, как принято в кругу людей, среди которых я нахожусь.
+            - group "Ответ на вопрос 11" [ref=e114]:
+              - button "Да" [ref=e115] [cursor=pointer]
+              - button "Нет" [ref=e116] [cursor=pointer]
+          - listitem [ref=e117]:
+            - generic [ref=e118]: "12"
+            - paragraph [ref=e120]: Я достиг бы в жизни гораздо большего, если бы люди не были настроены против меня.
+            - group "Ответ на вопрос 12" [ref=e121]:
+              - button "Да" [ref=e122] [cursor=pointer]
+              - button "Нет" [ref=e123] [cursor=pointer]
+          - listitem [ref=e124]:
+            - generic [ref=e125]: "13"
+            - paragraph [ref=e127]: Временами моя голова работает как бы медленнее, чем обычно.
+            - group "Ответ на вопрос 13" [ref=e128]:
+              - button "Да" [ref=e129] [cursor=pointer]
+              - button "Нет" [ref=e130] [cursor=pointer]
+          - listitem [ref=e131]:
+            - generic [ref=e132]: "14"
+            - paragraph [ref=e134]: Мне случалось падать в обморок.
+            - group "Ответ на вопрос 14" [ref=e135]:
+              - button "Да" [ref=e136] [cursor=pointer]
+              - button "Нет" [ref=e137] [cursor=pointer]
+          - listitem [ref=e138]:
+            - generic [ref=e139]: "15"
+            - paragraph [ref=e141]: У меня бывает сильное сердцебиение, и я часто задыхаюсь.
+            - group "Ответ на вопрос 15" [ref=e142]:
+              - button "Да" [ref=e143] [cursor=pointer]
+              - button "Нет" [ref=e144] [cursor=pointer]
+          - listitem [ref=e145]:
+            - generic [ref=e146]: "16"
+            - paragraph [ref=e148]: У меня редко бывают какие-нибудь боли (или вообще ничего не болит).
+            - group "Ответ на вопрос 16" [ref=e149]:
+              - button "Да" [ref=e150] [cursor=pointer]
+              - button "Нет" [ref=e151] [cursor=pointer]
+          - listitem [ref=e152]:
+            - generic [ref=e153]: "17"
+            - paragraph [ref=e155]: Раз в неделю (или чаще) меня беспокоит неприятное ощущение в верхней части живота (под ложечкой).
+            - group "Ответ на вопрос 17" [ref=e156]:
+              - button "Да" [ref=e157] [cursor=pointer]
+              - button "Нет" [ref=e158] [cursor=pointer]
+          - listitem [ref=e159]:
+            - generic [ref=e160]: "18"
+            - paragraph [ref=e162]: Мой рассудок работает сейчас не хуже, чем всегда.
+            - group "Ответ на вопрос 18" [ref=e163]:
+              - button "Да" [ref=e164] [cursor=pointer]
+              - button "Нет" [ref=e165] [cursor=pointer]
+          - listitem [ref=e166]:
+            - generic [ref=e167]: "19"
+            - paragraph [ref=e169]: Обычно перед сном мне в голову лезут мысли, которые мешают мне спать.
+            - group "Ответ на вопрос 19" [ref=e170]:
+              - button "Да" [ref=e171] [cursor=pointer]
+              - button "Нет" [ref=e172] [cursor=pointer]
+          - listitem [ref=e173]:
+            - generic [ref=e174]: "20"
+            - paragraph [ref=e176]: Я не осуждаю человека, который не прочь воспользоваться в своих интересах ошибками другого.
+            - group "Ответ на вопрос 20" [ref=e177]:
+              - button "Да" [ref=e178] [cursor=pointer]
+              - button "Нет" [ref=e179] [cursor=pointer]
+          - listitem [ref=e180]:
+            - generic [ref=e181]: "21"
+            - paragraph [ref=e183]: Примерно раз в неделю (или чаще) я бываю очень взволнован.
+            - group "Ответ на вопрос 21" [ref=e184]:
+              - button "Да" [ref=e185] [cursor=pointer]
+              - button "Нет" [ref=e186] [cursor=pointer]
+          - listitem [ref=e187]:
+            - generic [ref=e188]: "22"
+            - paragraph [ref=e190]: Некоторые из моих близких совершали поступки, которые меня пугали.
+            - group "Ответ на вопрос 22" [ref=e191]:
+              - button "Да" [ref=e192] [cursor=pointer]
+              - button "Нет" [ref=e193] [cursor=pointer]
+          - listitem [ref=e194]:
+            - generic [ref=e195]: "23"
+            - paragraph [ref=e197]: Часто я чувствую, как будто вокруг всё нереально.
+            - group "Ответ на вопрос 23" [ref=e198]:
+              - button "Да" [ref=e199] [cursor=pointer]
+              - button "Нет" [ref=e200] [cursor=pointer]
+          - listitem [ref=e201]:
+            - generic [ref=e202]: "24"
+            - paragraph [ref=e204]: Я люблю детей.
+            - group "Ответ на вопрос 24" [ref=e205]:
+              - button "Да" [ref=e206] [cursor=pointer]
+              - button "Нет" [ref=e207] [cursor=pointer]
+          - listitem [ref=e208]:
+            - generic [ref=e209]: "25"
+            - paragraph [ref=e211]: Если я вижу мучения животных, то это меня не особенно трогает.
+            - group "Ответ на вопрос 25" [ref=e212]:
+              - button "Да" [ref=e213] [cursor=pointer]
+              - button "Нет" [ref=e214] [cursor=pointer]
+          - listitem [ref=e215]:
+            - generic [ref=e216]: "26"
+            - paragraph [ref=e218]: Лучше всего я чувствую себя в одиночестве.
+            - group "Ответ на вопрос 26" [ref=e219]:
+              - button "Да" [ref=e220] [cursor=pointer]
+              - button "Нет" [ref=e221] [cursor=pointer]
+          - listitem [ref=e222]:
+            - generic [ref=e223]: "27"
+            - paragraph [ref=e225]: Мне говорят, что я хожу во сне.
+            - group "Ответ на вопрос 27" [ref=e226]:
+              - button "Да" [ref=e227] [cursor=pointer]
+              - button "Нет" [ref=e228] [cursor=pointer]
+          - listitem [ref=e229]:
+            - generic [ref=e230]: "28"
+            - paragraph [ref=e232]: Временами я чувствую, что мной управляет какая-то злая сила.
+            - group "Ответ на вопрос 28" [ref=e233]:
+              - button "Да" [ref=e234] [cursor=pointer]
+              - button "Нет" [ref=e235] [cursor=pointer]
+          - listitem [ref=e236]:
+            - generic [ref=e237]: "29"
+            - paragraph [ref=e239]: Я не осуждаю того, кто стремится взять от жизни всё что может.
+            - group "Ответ на вопрос 29" [ref=e240]:
+              - button "Да" [ref=e241] [cursor=pointer]
+              - button "Нет" [ref=e242] [cursor=pointer]
+          - listitem [ref=e243]:
+            - generic [ref=e244]: "30"
+            - paragraph [ref=e246]: Я боюсь высоты.
+            - group "Ответ на вопрос 30" [ref=e247]:
+              - button "Да" [ref=e248] [cursor=pointer]
+              - button "Нет" [ref=e249] [cursor=pointer]
+          - listitem [ref=e250]:
+            - generic [ref=e251]: "31"
+            - paragraph [ref=e253]: Я люблю популярную литературу по технике.
+            - group "Ответ на вопрос 31" [ref=e254]:
+              - button "Да" [ref=e255] [cursor=pointer]
+              - button "Нет" [ref=e256] [cursor=pointer]
+          - listitem [ref=e257]:
+            - generic [ref=e258]: "32"
+            - paragraph [ref=e260]: Я вел дневник.
+            - group "Ответ на вопрос 32" [ref=e261]:
+              - button "Да" [ref=e262] [cursor=pointer]
+              - button "Нет" [ref=e263] [cursor=pointer]
+          - listitem [ref=e264]:
+            - generic [ref=e265]: "33"
+            - paragraph [ref=e267]: Большинство людей заводит знакомство потому, что друзья могут оказаться полезными.
+            - group "Ответ на вопрос 33" [ref=e268]:
+              - button "Да" [ref=e269] [cursor=pointer]
+              - button "Нет" [ref=e270] [cursor=pointer]
+          - listitem [ref=e271]:
+            - generic [ref=e272]: "34"
+            - paragraph [ref=e274]: Большинство людей честны главным образом потому, что могут попасться.
+            - group "Ответ на вопрос 34" [ref=e275]:
+              - button "Да" [ref=e276] [cursor=pointer]
+              - button "Нет" [ref=e277] [cursor=pointer]
+          - listitem [ref=e278]:
+            - generic [ref=e279]: "35"
+            - paragraph [ref=e281]: У некоторых членов моей семьи есть привычки, которые меня раздражают.
+            - group "Ответ на вопрос 35" [ref=e282]:
+              - button "Да" [ref=e283] [cursor=pointer]
+              - button "Нет" [ref=e284] [cursor=pointer]
+          - listitem [ref=e285]:
+            - generic [ref=e286]: "36"
+            - paragraph [ref=e288]: Я люблю ходить на танцы.
+            - group "Ответ на вопрос 36" [ref=e289]:
+              - button "Да" [ref=e290] [cursor=pointer]
+              - button "Нет" [ref=e291] [cursor=pointer]
+          - listitem [ref=e292]:
+            - generic [ref=e293]: "37"
+            - paragraph [ref=e295]: Обычно люди требуют больше уважения к своим правам, чем сами уважают чужие права.
+            - group "Ответ на вопрос 37" [ref=e296]:
+              - button "Да" [ref=e297] [cursor=pointer]
+              - button "Нет" [ref=e298] [cursor=pointer]
+          - listitem [ref=e299]:
+            - generic [ref=e300]: "38"
+            - paragraph [ref=e302]: Мне трудно поддерживать разговор с человеком, с которым я только что познакомился.
+            - group "Ответ на вопрос 38" [ref=e303]:
+              - button "Да" [ref=e304] [cursor=pointer]
+              - button "Нет" [ref=e305] [cursor=pointer]
+          - listitem [ref=e306]:
+            - generic [ref=e307]: "39"
+            - paragraph [ref=e309]: В школе мне было очень трудно говорить перед всем классом.
+            - group "Ответ на вопрос 39" [ref=e310]:
+              - button "Да" [ref=e311] [cursor=pointer]
+              - button "Нет" [ref=e312] [cursor=pointer]
+          - listitem [ref=e313]:
+            - generic [ref=e314]: "40"
+            - paragraph [ref=e316]: Теперь я уже не надеюсь добиться желаемого положения в жизни.
+            - group "Ответ на вопрос 40" [ref=e317]:
+              - button "Да" [ref=e318] [cursor=pointer]
+              - button "Нет" [ref=e319] [cursor=pointer]
+          - listitem [ref=e320]:
+            - generic [ref=e321]: "41"
+            - paragraph [ref=e323]: В моей повседневной жизни масса интересного.
+            - group "Ответ на вопрос 41" [ref=e324]:
+              - button "Да" [ref=e325] [cursor=pointer]
+              - button "Нет" [ref=e326] [cursor=pointer]
+          - listitem [ref=e327]:
+            - generic [ref=e328]: "42"
+            - paragraph [ref=e330]: Мне определенно не везет в жизни.
+            - group "Ответ на вопрос 42" [ref=e331]:
+              - button "Да" [ref=e332] [cursor=pointer]
+              - button "Нет" [ref=e333] [cursor=pointer]
+          - listitem [ref=e334]:
+            - generic [ref=e335]: "43"
+            - paragraph [ref=e337]: Я никогда не чувствовал себя лучше, чем теперь.
+            - group "Ответ на вопрос 43" [ref=e338]:
+              - button "Да" [ref=e339] [cursor=pointer]
+              - button "Нет" [ref=e340] [cursor=pointer]
+          - listitem [ref=e341]:
+            - generic [ref=e342]: "44"
+            - paragraph [ref=e344]: Мне бывает очень досадно, если приходится признать, что кто-нибудь меня провел.
+            - group "Ответ на вопрос 44" [ref=e345]:
+              - button "Да" [ref=e346] [cursor=pointer]
+              - button "Нет" [ref=e347] [cursor=pointer]
+          - listitem [ref=e348]:
+            - generic [ref=e349]: "45"
+            - paragraph [ref=e351]: Часто у меня бывает чувство, как будто голова сжата повязкой или обручем.
+            - group "Ответ на вопрос 45" [ref=e352]:
+              - button "Да" [ref=e353] [cursor=pointer]
+              - button "Нет" [ref=e354] [cursor=pointer]
+          - listitem [ref=e355]:
+            - generic [ref=e356]: "46"
+            - paragraph [ref=e358]: Часто у меня холодеют руки и ноги.
+            - group "Ответ на вопрос 46" [ref=e359]:
+              - button "Да" [ref=e360] [cursor=pointer]
+              - button "Нет" [ref=e361] [cursor=pointer]
+          - listitem [ref=e362]:
+            - generic [ref=e363]: "47"
+            - paragraph [ref=e365]: Мне легко регулировать свой стул.
+            - group "Ответ на вопрос 47" [ref=e366]:
+              - button "Да" [ref=e367] [cursor=pointer]
+              - button "Нет" [ref=e368] [cursor=pointer]
+          - listitem [ref=e369]:
+            - generic [ref=e370]: "48"
+            - paragraph [ref=e372]: Я легко просыпаюсь от любого шума.
+            - group "Ответ на вопрос 48" [ref=e373]:
+              - button "Да" [ref=e374] [cursor=pointer]
+              - button "Нет" [ref=e375] [cursor=pointer]
+          - listitem [ref=e376]:
+            - generic [ref=e377]: "49"
+            - paragraph [ref=e379]: Мне определенно не хватает уверенности в себе.
+            - group "Ответ на вопрос 49" [ref=e380]:
+              - button "Да" [ref=e381] [cursor=pointer]
+              - button "Нет" [ref=e382] [cursor=pointer]
+          - listitem [ref=e383]:
+            - generic [ref=e384]: "50"
+            - paragraph [ref=e386]: Иногда я с удовольствием слушаю неприличные анекдоты.
+            - group "Ответ на вопрос 50" [ref=e387]:
+              - button "Да" [ref=e388] [cursor=pointer]
+              - button "Нет" [ref=e389] [cursor=pointer]
+          - listitem [ref=e390]:
+            - generic [ref=e391]: "51"
+            - paragraph [ref=e393]: Временами у меня бывают приступы неудержимого смеха или плача.
+            - group "Ответ на вопрос 51" [ref=e394]:
+              - button "Да" [ref=e395] [cursor=pointer]
+              - button "Нет" [ref=e396] [cursor=pointer]
+          - listitem [ref=e397]:
+            - generic [ref=e398]: "52"
+            - paragraph [ref=e400]: Большую часть времени мне хочется умереть.
+            - group "Ответ на вопрос 52" [ref=e401]:
+              - button "Да" [ref=e402] [cursor=pointer]
+              - button "Нет" [ref=e403] [cursor=pointer]
+          - listitem [ref=e404]:
+            - generic [ref=e405]: "53"
+            - paragraph [ref=e407]: Я боюсь пользоваться ножом или другими острыми предметами.
+            - group "Ответ на вопрос 53" [ref=e408]:
+              - button "Да" [ref=e409] [cursor=pointer]
+              - button "Нет" [ref=e410] [cursor=pointer]
+          - listitem [ref=e411]:
+            - generic [ref=e412]: "54"
+            - paragraph [ref=e414]: Я чувствую, что у меня что-то не в порядке с головой.
+            - group "Ответ на вопрос 54" [ref=e415]:
+              - button "Да" [ref=e416] [cursor=pointer]
+              - button "Нет" [ref=e417] [cursor=pointer]
+          - listitem [ref=e418]:
+            - generic [ref=e419]: "55"
+            - paragraph [ref=e421]: Большую часть времени меня беспокоит кашель.
+            - group "Ответ на вопрос 55" [ref=e422]:
+              - button "Да" [ref=e423] [cursor=pointer]
+              - button "Нет" [ref=e424] [cursor=pointer]
+          - listitem [ref=e425]:
+            - generic [ref=e426]: "56"
+            - paragraph [ref=e428]: Я обычно слышу голоса и не знаю, откуда они идут.
+            - group "Ответ на вопрос 56" [ref=e429]:
+              - button "Да" [ref=e430] [cursor=pointer]
+              - button "Нет" [ref=e431] [cursor=pointer]
+          - listitem [ref=e432]:
+            - generic [ref=e433]: "57"
+            - paragraph [ref=e435]: Большинство знающих меня людей не считают меня неприятным человеком.
+            - group "Ответ на вопрос 57" [ref=e436]:
+              - button "Да" [ref=e437] [cursor=pointer]
+              - button "Нет" [ref=e438] [cursor=pointer]
+          - listitem [ref=e439]:
+            - generic [ref=e440]: "58"
+            - paragraph [ref=e442]: Иногда я сержусь.
+            - group "Ответ на вопрос 58" [ref=e443]:
+              - button "Да" [ref=e444] [cursor=pointer]
+              - button "Нет" [ref=e445] [cursor=pointer]
+          - listitem [ref=e446]:
+            - generic [ref=e447]: "59"
+            - paragraph [ref=e449]: Временами мне так нравилась ловкость какого-нибудь преступника, что я надеялся, что его не поймают.
+            - group "Ответ на вопрос 59" [ref=e450]:
+              - button "Да" [ref=e451] [cursor=pointer]
+              - button "Нет" [ref=e452] [cursor=pointer]
+          - listitem [ref=e453]:
+            - generic [ref=e454]: "60"
+            - paragraph [ref=e456]: Моя внешность никогда не вызывает у меня беспокойства.
+            - group "Ответ на вопрос 60" [ref=e457]:
+              - button "Да" [ref=e458] [cursor=pointer]
+              - button "Нет" [ref=e459] [cursor=pointer]
+          - listitem [ref=e460]:
+            - generic [ref=e461]: "61"
+            - paragraph [ref=e463]: Мне понравилась бы работа инженера-строителя.
+            - group "Ответ на вопрос 61" [ref=e464]:
+              - button "Да" [ref=e465] [cursor=pointer]
+              - button "Нет" [ref=e466] [cursor=pointer]
+          - listitem [ref=e467]:
+            - generic [ref=e468]: "62"
+            - paragraph [ref=e470]: В детстве я очень любил Диккенса.
+            - group "Ответ на вопрос 62" [ref=e471]:
+              - button "Да" [ref=e472] [cursor=pointer]
+              - button "Нет" [ref=e473] [cursor=pointer]
+          - listitem [ref=e474]:
+            - generic [ref=e475]: "63"
+            - paragraph [ref=e477]: Мне понравилась бы работа лесничего.
+            - group "Ответ на вопрос 63" [ref=e478]:
+              - button "Да" [ref=e479] [cursor=pointer]
+              - button "Нет" [ref=e480] [cursor=pointer]
+          - listitem [ref=e481]:
+            - generic [ref=e482]: "64"
+            - paragraph [ref=e484]: Я разочаровался в любви.
+            - group "Ответ на вопрос 64" [ref=e485]:
+              - button "Да" [ref=e486] [cursor=pointer]
+              - button "Нет" [ref=e487] [cursor=pointer]
+          - listitem [ref=e488]:
+            - generic [ref=e489]: "65"
+            - paragraph [ref=e491]: Если мне не грозит штраф, то я перехожу улицу там, где удобно, а не там, где положено.
+            - group "Ответ на вопрос 65" [ref=e492]:
+              - button "Да" [ref=e493] [cursor=pointer]
+              - button "Нет" [ref=e494] [cursor=pointer]
+          - listitem [ref=e495]:
+            - generic [ref=e496]: "66"
+            - paragraph [ref=e498]: Я мог бы успешно руководить людьми.
+            - group "Ответ на вопрос 66" [ref=e499]:
+              - button "Да" [ref=e500] [cursor=pointer]
+              - button "Нет" [ref=e501] [cursor=pointer]
+          - listitem [ref=e502]:
+            - generic [ref=e503]: "67"
+            - paragraph [ref=e505]: Я стараюсь запоминать смешные истории, чтобы потом их рассказывать.
+            - group "Ответ на вопрос 67" [ref=e506]:
+              - button "Да" [ref=e507] [cursor=pointer]
+              - button "Нет" [ref=e508] [cursor=pointer]
+          - listitem [ref=e509]:
+            - generic [ref=e510]: "68"
+            - paragraph [ref=e512]: Я не обижаюсь, когда надо мной подшучивают.
+            - group "Ответ на вопрос 68" [ref=e513]:
+              - button "Да" [ref=e514] [cursor=pointer]
+              - button "Нет" [ref=e515] [cursor=pointer]
+          - listitem [ref=e516]:
+            - generic [ref=e517]: "69"
+            - paragraph [ref=e519]: Я легко смущаюсь.
+            - group "Ответ на вопрос 69" [ref=e520]:
+              - button "Да" [ref=e521] [cursor=pointer]
+              - button "Нет" [ref=e522] [cursor=pointer]
+          - listitem [ref=e523]:
+            - generic [ref=e524]: "70"
+            - paragraph [ref=e526]: В школе меня иногда вызывали к директору за плохое поведение.
+            - group "Ответ на вопрос 70" [ref=e527]:
+              - button "Да" [ref=e528] [cursor=pointer]
+              - button "Нет" [ref=e529] [cursor=pointer]
+          - listitem [ref=e530]:
+            - generic [ref=e531]: "71"
+            - paragraph [ref=e533]: Я всегда бываю возмущен, когда человеку ловко удается избежать заслуженного наказания.
+            - group "Ответ на вопрос 71" [ref=e534]:
+              - button "Да" [ref=e535] [cursor=pointer]
+              - button "Нет" [ref=e536] [cursor=pointer]
+          - listitem [ref=e537]:
+            - generic [ref=e538]: "72"
+            - paragraph [ref=e540]: Я злоупотреблял спиртными напитками.
+            - group "Ответ на вопрос 72" [ref=e541]:
+              - button "Да" [ref=e542] [cursor=pointer]
+              - button "Нет" [ref=e543] [cursor=pointer]
+          - listitem [ref=e544]:
+            - generic [ref=e545]: "73"
+            - paragraph [ref=e547]: Я человек вспыльчивый, но отходчивый.
+            - group "Ответ на вопрос 73" [ref=e548]:
+              - button "Да" [ref=e549] [cursor=pointer]
+              - button "Нет" [ref=e550] [cursor=pointer]
+          - listitem [ref=e551]:
+            - generic [ref=e552]: "74"
+            - paragraph [ref=e554]: Я люблю читать в газетах заметки о преступлениях.
+            - group "Ответ на вопрос 74" [ref=e555]:
+              - button "Да" [ref=e556] [cursor=pointer]
+              - button "Нет" [ref=e557] [cursor=pointer]
+          - listitem [ref=e558]:
+            - generic [ref=e559]: "75"
+            - paragraph [ref=e561]: У меня хороший аппетит.
+            - group "Ответ на вопрос 75" [ref=e562]:
+              - button "Да" [ref=e563] [cursor=pointer]
+              - button "Нет" [ref=e564] [cursor=pointer]
+          - listitem [ref=e565]:
+            - generic [ref=e566]: "76"
+            - paragraph [ref=e568]: Большую часть времени я чувствую как бы комок в горле.
+            - group "Ответ на вопрос 76" [ref=e569]:
+              - button "Да" [ref=e570] [cursor=pointer]
+              - button "Нет" [ref=e571] [cursor=pointer]
+          - listitem [ref=e572]:
+            - generic [ref=e573]: "77"
+            - paragraph [ref=e575]: Я часто чувствую в разных местах тела жжение, покалывание, «ползанье мурашек».
+            - group "Ответ на вопрос 77" [ref=e576]:
+              - button "Да" [ref=e577] [cursor=pointer]
+              - button "Нет" [ref=e578] [cursor=pointer]
+          - listitem [ref=e579]:
+            - generic [ref=e580]: "78"
+            - paragraph [ref=e582]: Иногда мне хочется затеять драку.
+            - group "Ответ на вопрос 78" [ref=e583]:
+              - button "Да" [ref=e584] [cursor=pointer]
+              - button "Нет" [ref=e585] [cursor=pointer]
+          - listitem [ref=e586]:
+            - generic [ref=e587]: "79"
+            - paragraph [ref=e589]: Бывало, что по несколько дней, недель или целых месяцев я ничем не мог заняться, потому что трудно было заставить себя включиться в работу.
+            - group "Ответ на вопрос 79" [ref=e590]:
+              - button "Да" [ref=e591] [cursor=pointer]
+              - button "Нет" [ref=e592] [cursor=pointer]
+          - listitem [ref=e593]:
+            - generic [ref=e594]: "80"
+            - paragraph [ref=e596]: Я почти всегда о чем-нибудь тревожусь.
+            - group "Ответ на вопрос 80" [ref=e597]:
+              - button "Да" [ref=e598] [cursor=pointer]
+              - button "Нет" [ref=e599] [cursor=pointer]
+          - listitem [ref=e600]:
+            - generic [ref=e601]: "81"
+            - paragraph [ref=e603]: Мне труднее сосредоточиться, чем большинству других людей.
+            - group "Ответ на вопрос 81" [ref=e604]:
+              - button "Да" [ref=e605] [cursor=pointer]
+              - button "Нет" [ref=e606] [cursor=pointer]
+          - listitem [ref=e607]:
+            - generic [ref=e608]: "82"
+            - paragraph [ref=e610]: Я никогда ни в кого не был влюблен.
+            - group "Ответ на вопрос 82" [ref=e611]:
+              - button "Да" [ref=e612] [cursor=pointer]
+              - button "Нет" [ref=e613] [cursor=pointer]
+          - listitem [ref=e614]:
+            - generic [ref=e615]: "83"
+            - paragraph [ref=e617]: Я предпочел бы почти всё время мечтать, вместо того, чтобы заниматься делом.
+            - group "Ответ на вопрос 83" [ref=e618]:
+              - button "Да" [ref=e619] [cursor=pointer]
+              - button "Нет" [ref=e620] [cursor=pointer]
+          - listitem [ref=e621]:
+            - generic [ref=e622]: "84"
+            - paragraph [ref=e624]: Я люблю бывать в новых для меня местах.
+            - group "Ответ на вопрос 84" [ref=e625]:
+              - button "Да" [ref=e626] [cursor=pointer]
+              - button "Нет" [ref=e627] [cursor=pointer]
+          - listitem [ref=e628]:
+            - generic [ref=e629]: "85"
+            - paragraph [ref=e631]: Иногда меня так привлекают чужие вещи, что хочется их украсть, хотя они мне не нужны.
+            - group "Ответ на вопрос 85" [ref=e632]:
+              - button "Да" [ref=e633] [cursor=pointer]
+              - button "Нет" [ref=e634] [cursor=pointer]
+          - listitem [ref=e635]:
+            - generic [ref=e636]: "86"
+            - paragraph [ref=e638]: Когда я нахожусь среди людей, мне слышатся странные вещи.
+            - group "Ответ на вопрос 86" [ref=e639]:
+              - button "Да" [ref=e640] [cursor=pointer]
+              - button "Нет" [ref=e641] [cursor=pointer]
+          - listitem [ref=e642]:
+            - generic [ref=e643]: "87"
+            - paragraph [ref=e645]: Я считаю, что соблюдение законов обязательно для всех.
+            - group "Ответ на вопрос 87" [ref=e646]:
+              - button "Да" [ref=e647] [cursor=pointer]
+              - button "Нет" [ref=e648] [cursor=pointer]
+          - listitem [ref=e649]:
+            - generic [ref=e650]: "88"
+            - paragraph [ref=e652]: У меня более чем достаточно причин для беспокойства.
+            - group "Ответ на вопрос 88" [ref=e653]:
+              - button "Да" [ref=e654] [cursor=pointer]
+              - button "Нет" [ref=e655] [cursor=pointer]
+          - listitem [ref=e656]:
+            - generic [ref=e657]: "89"
+            - paragraph [ref=e659]: Мне неудобно просить о чем-нибудь, если я не могу оказать ответную услугу.
+            - group "Ответ на вопрос 89" [ref=e660]:
+              - button "Да" [ref=e661] [cursor=pointer]
+              - button "Нет" [ref=e662] [cursor=pointer]
+          - listitem [ref=e663]:
+            - generic [ref=e664]: "90"
+            - paragraph [ref=e666]: Временами, когда я себя плохо чувствую, я бываю раздражительным.
+            - group "Ответ на вопрос 90" [ref=e667]:
+              - button "Да" [ref=e668] [cursor=pointer]
+              - button "Нет" [ref=e669] [cursor=pointer]
+          - listitem [ref=e670]:
+            - generic [ref=e671]: "91"
+            - paragraph [ref=e673]: Если со мной поступают несправедливо, то я чувствую, что должен из принципа отплатить за это.
+            - group "Ответ на вопрос 91" [ref=e674]:
+              - button "Да" [ref=e675] [cursor=pointer]
+              - button "Нет" [ref=e676] [cursor=pointer]
+          - listitem [ref=e677]:
+            - generic [ref=e678]: "92"
+            - paragraph [ref=e680]: Если бы я был журналистом, то предпочел бы писать о спорте.
+            - group "Ответ на вопрос 92" [ref=e681]:
+              - button "Да" [ref=e682] [cursor=pointer]
+              - button "Нет" [ref=e683] [cursor=pointer]
+          - listitem [ref=e684]:
+            - generic [ref=e685]: "93"
+            - paragraph [ref=e687]: Меня очень привлекают люди одного со мной пола.
+            - group "Ответ на вопрос 93" [ref=e688]:
+              - button "Да" [ref=e689] [cursor=pointer]
+              - button "Нет" [ref=e690] [cursor=pointer]
+          - listitem [ref=e691]:
+            - generic [ref=e692]: "94"
+            - paragraph [ref=e694]: Временами мои мысли текли так быстро, что я не успевал их высказывать.
+            - group "Ответ на вопрос 94" [ref=e695]:
+              - button "Да" [ref=e696] [cursor=pointer]
+              - button "Нет" [ref=e697] [cursor=pointer]
+          - listitem [ref=e698]:
+            - generic [ref=e699]: "95"
+            - paragraph [ref=e701]: Выступать или высказываться в присутствии большого числа людей мне трудно.
+            - group "Ответ на вопрос 95" [ref=e702]:
+              - button "Да" [ref=e703] [cursor=pointer]
+              - button "Нет" [ref=e704] [cursor=pointer]
+          - listitem [ref=e705]:
+            - generic [ref=e706]: "96"
+            - paragraph [ref=e708]: Мне нравятся разные коллективные развлечения, потому что я люблю бывать в обществе.
+            - group "Ответ на вопрос 96" [ref=e709]:
+              - button "Да" [ref=e710] [cursor=pointer]
+              - button "Нет" [ref=e711] [cursor=pointer]
+          - listitem [ref=e712]:
+            - generic [ref=e713]: "97"
+            - paragraph [ref=e715]: Когда это возможно, я стараюсь избегать толпы.
+            - group "Ответ на вопрос 97" [ref=e716]:
+              - button "Да" [ref=e717] [cursor=pointer]
+              - button "Нет" [ref=e718] [cursor=pointer]
+          - listitem [ref=e719]:
+            - generic [ref=e720]: "98"
+            - paragraph [ref=e722]: Критика и замечания очень обижают меня.
+            - group "Ответ на вопрос 98" [ref=e723]:
+              - button "Да" [ref=e724] [cursor=pointer]
+              - button "Нет" [ref=e725] [cursor=pointer]
+          - listitem [ref=e726]:
+            - generic [ref=e727]: "99"
+            - paragraph [ref=e729]: Не раз я бросал какое-нибудь дело, потому что считал, что не справлюсь с ним.
+            - group "Ответ на вопрос 99" [ref=e730]:
+              - button "Да" [ref=e731] [cursor=pointer]
+              - button "Нет" [ref=e732] [cursor=pointer]
+          - listitem [ref=e733]:
+            - generic [ref=e734]: "100"
+            - paragraph [ref=e736]: Обычно люди неправильно понимают мои поступки.
+            - group "Ответ на вопрос 100" [ref=e737]:
+              - button "Да" [ref=e738] [cursor=pointer]
+              - button "Нет" [ref=e739] [cursor=pointer]
+          - listitem [ref=e740]:
+            - generic [ref=e741]: "101"
+            - paragraph [ref=e743]: Я считаю, что моя семейная жизнь не хуже, чем у большинства моих знакомых.
+            - group "Ответ на вопрос 101" [ref=e744]:
+              - button "Да" [ref=e745] [cursor=pointer]
+              - button "Нет" [ref=e746] [cursor=pointer]
+          - listitem [ref=e747]:
+            - generic [ref=e748]: "102"
+            - paragraph [ref=e750]: Моей семье не нравится специальность, которую я себе избрал (или намерен избрать).
+            - group "Ответ на вопрос 102" [ref=e751]:
+              - button "Да" [ref=e752] [cursor=pointer]
+              - button "Нет" [ref=e753] [cursor=pointer]
+          - listitem [ref=e754]:
+            - generic [ref=e755]: "103"
+            - paragraph [ref=e757]: Часто я не могу понять, почему накануне я был в плохом настроении и раздражен.
+            - group "Ответ на вопрос 103" [ref=e758]:
+              - button "Да" [ref=e759] [cursor=pointer]
+              - button "Нет" [ref=e760] [cursor=pointer]
+          - listitem [ref=e761]:
+            - generic [ref=e762]: "104"
+            - paragraph [ref=e764]: Мне нравятся книги о тайнах или преступлениях.
+            - group "Ответ на вопрос 104" [ref=e765]:
+              - button "Да" [ref=e766] [cursor=pointer]
+              - button "Нет" [ref=e767] [cursor=pointer]
+          - listitem [ref=e768]:
+            - generic [ref=e769]: "105"
+            - paragraph [ref=e771]: Временами меня беспокоит тошнота и позывы на рвоту.
+            - group "Ответ на вопрос 105" [ref=e772]:
+              - button "Да" [ref=e773] [cursor=pointer]
+              - button "Нет" [ref=e774] [cursor=pointer]
+          - listitem [ref=e775]:
+            - generic [ref=e776]: "106"
+            - paragraph [ref=e778]: У меня бывают периоды такого беспокойства, что трудно усидеть на месте.
+            - group "Ответ на вопрос 106" [ref=e779]:
+              - button "Да" [ref=e780] [cursor=pointer]
+              - button "Нет" [ref=e781] [cursor=pointer]
+          - listitem [ref=e782]:
+            - generic [ref=e783]: "107"
+            - paragraph [ref=e785]: Часто у меня бывают боли в шее.
+            - group "Ответ на вопрос 107" [ref=e786]:
+              - button "Да" [ref=e787] [cursor=pointer]
+              - button "Нет" [ref=e788] [cursor=pointer]
+          - listitem [ref=e789]:
+            - generic [ref=e790]: "108"
+            - paragraph [ref=e792]: Я работаю с большим напряжением.
+            - group "Ответ на вопрос 108" [ref=e793]:
+              - button "Да" [ref=e794] [cursor=pointer]
+              - button "Нет" [ref=e795] [cursor=pointer]
+          - listitem [ref=e796]:
+            - generic [ref=e797]: "109"
+            - paragraph [ref=e799]: Я боюсь сойти с ума.
+            - group "Ответ на вопрос 109" [ref=e800]:
+              - button "Да" [ref=e801] [cursor=pointer]
+              - button "Нет" [ref=e802] [cursor=pointer]
+          - listitem [ref=e803]:
+            - generic [ref=e804]: "110"
+            - paragraph [ref=e806]: Иногда я так возбужден, что бывает трудно заснуть.
+            - group "Ответ на вопрос 110" [ref=e807]:
+              - button "Да" [ref=e808] [cursor=pointer]
+              - button "Нет" [ref=e809] [cursor=pointer]
+          - listitem [ref=e810]:
+            - generic [ref=e811]: "111"
+            - paragraph [ref=e813]: Почти каждый день меня что-нибудь пугает.
+            - group "Ответ на вопрос 111" [ref=e814]:
+              - button "Да" [ref=e815] [cursor=pointer]
+              - button "Нет" [ref=e816] [cursor=pointer]
+          - listitem [ref=e817]:
+            - generic [ref=e818]: "112"
+            - paragraph [ref=e820]: Некоторые вещи так сильно волнуют меня, что я не могу о них разговаривать.
+            - group "Ответ на вопрос 112" [ref=e821]:
+              - button "Да" [ref=e822] [cursor=pointer]
+              - button "Нет" [ref=e823] [cursor=pointer]
+          - listitem [ref=e824]:
+            - generic [ref=e825]: "113"
+            - paragraph [ref=e827]: В моей жизни были случаи (может быть, только один), когда я чувствовал, что на меня кто-то действует гипнозом.
+            - group "Ответ на вопрос 113" [ref=e828]:
+              - button "Да" [ref=e829] [cursor=pointer]
+              - button "Нет" [ref=e830] [cursor=pointer]
+          - listitem [ref=e831]:
+            - generic [ref=e832]: "114"
+            - paragraph [ref=e834]: Обо мне рассказывают оскорбительные, пошлые вещи.
+            - group "Ответ на вопрос 114" [ref=e835]:
+              - button "Да" [ref=e836] [cursor=pointer]
+              - button "Нет" [ref=e837] [cursor=pointer]
+          - listitem [ref=e838]:
+            - generic [ref=e839]: "115"
+            - paragraph [ref=e841]: Я религиозен.
+            - group "Ответ на вопрос 115" [ref=e842]:
+              - button "Да" [ref=e843] [cursor=pointer]
+              - button "Нет" [ref=e844] [cursor=pointer]
+          - listitem [ref=e845]:
+            - generic [ref=e846]: "116"
+            - paragraph [ref=e848]: Иногда я чувствую, что умираю.
+            - group "Ответ на вопрос 116" [ref=e849]:
+              - button "Да" [ref=e850] [cursor=pointer]
+              - button "Нет" [ref=e851] [cursor=pointer]
+          - listitem [ref=e852]:
+            - generic [ref=e853]: "117"
+            - paragraph [ref=e855]: Я полагаю, что было бы лучше отменить почти все законы.
+            - group "Ответ на вопрос 117" [ref=e856]:
+              - button "Да" [ref=e857] [cursor=pointer]
+              - button "Нет" [ref=e858] [cursor=pointer]
+          - listitem [ref=e859]:
+            - generic [ref=e860]: "118"
+            - paragraph [ref=e862]: Обычно я осторожен с людьми, которые относятся ко мне дружелюбнее, чем я ожидал.
+            - group "Ответ на вопрос 118" [ref=e863]:
+              - button "Да" [ref=e864] [cursor=pointer]
+              - button "Нет" [ref=e865] [cursor=pointer]
+          - listitem [ref=e866]:
+            - generic [ref=e867]: "119"
+            - paragraph [ref=e869]: Если у кого-нибудь из моей семьи были бы неприятности из-за нарушения закона, то меня бы это не особенно волновало.
+            - group "Ответ на вопрос 119" [ref=e870]:
+              - button "Да" [ref=e871] [cursor=pointer]
+              - button "Нет" [ref=e872] [cursor=pointer]
+          - listitem [ref=e873]:
+            - generic [ref=e874]: "120"
+            - paragraph [ref=e876]: В гостях я держусь лучше, чем дома.
+            - group "Ответ на вопрос 120" [ref=e877]:
+              - button "Да" [ref=e878] [cursor=pointer]
+              - button "Нет" [ref=e879] [cursor=pointer]
+          - listitem [ref=e880]:
+            - generic [ref=e881]: "121"
+            - paragraph [ref=e883]: Мне понравилась бы военная служба.
+            - group "Ответ на вопрос 121" [ref=e884]:
+              - button "Да" [ref=e885] [cursor=pointer]
+              - button "Нет" [ref=e886] [cursor=pointer]
+          - listitem [ref=e887]:
+            - generic [ref=e888]: "122"
+            - paragraph [ref=e890]: Было время, когда мне нравилось играть в куклы.
+            - group "Ответ на вопрос 122" [ref=e891]:
+              - button "Да" [ref=e892] [cursor=pointer]
+              - button "Нет" [ref=e893] [cursor=pointer]
+          - listitem [ref=e894]:
+            - generic [ref=e895]: "123"
+            - paragraph [ref=e897]: Мне нравится наука.
+            - group "Ответ на вопрос 123" [ref=e898]:
+              - button "Да" [ref=e899] [cursor=pointer]
+              - button "Нет" [ref=e900] [cursor=pointer]
+          - listitem [ref=e901]:
+            - generic [ref=e902]: "124"
+            - paragraph [ref=e904]: Большинство людей приходится долго убеждать, чтобы доказать им какую-нибудь истину.
+            - group "Ответ на вопрос 124" [ref=e905]:
+              - button "Да" [ref=e906] [cursor=pointer]
+              - button "Нет" [ref=e907] [cursor=pointer]
+          - listitem [ref=e908]:
+            - generic [ref=e909]: "125"
+            - paragraph [ref=e911]: Я не особенно застенчив.
+            - group "Ответ на вопрос 125" [ref=e912]:
+              - button "Да" [ref=e913] [cursor=pointer]
+              - button "Нет" [ref=e914] [cursor=pointer]
+          - listitem [ref=e915]:
+            - generic [ref=e916]: "126"
+            - paragraph [ref=e918]: Когда я узнаю об успехах близкого знакомого, у меня появляется чувство, что я неудачник.
+            - group "Ответ на вопрос 126" [ref=e919]:
+              - button "Да" [ref=e920] [cursor=pointer]
+              - button "Нет" [ref=e921] [cursor=pointer]
+          - listitem [ref=e922]:
+            - generic [ref=e923]: "127"
+            - paragraph [ref=e925]: Я смущаюсь, если при мне рассказывают неприличные анекдоты.
+            - group "Ответ на вопрос 127" [ref=e926]:
+              - button "Да" [ref=e927] [cursor=pointer]
+              - button "Нет" [ref=e928] [cursor=pointer]
+          - listitem [ref=e929]:
+            - generic [ref=e930]: "128"
+            - paragraph [ref=e932]: Мне часто хочется снова стать ребенком.
+            - group "Ответ на вопрос 128" [ref=e933]:
+              - button "Да" [ref=e934] [cursor=pointer]
+              - button "Нет" [ref=e935] [cursor=pointer]
+          - listitem [ref=e936]:
+            - generic [ref=e937]: "129"
+            - paragraph [ref=e939]: Я легко раздражаюсь при общении с людьми.
+            - group "Ответ на вопрос 129" [ref=e940]:
+              - button "Да" [ref=e941] [cursor=pointer]
+              - button "Нет" [ref=e942] [cursor=pointer]
+          - listitem [ref=e943]:
+            - generic [ref=e944]: "130"
+            - paragraph [ref=e946]: У меня меньше причин чего-нибудь опасаться, чем у моих знакомых.
+            - group "Ответ на вопрос 130" [ref=e947]:
+              - button "Да" [ref=e948] [cursor=pointer]
+              - button "Нет" [ref=e949] [cursor=pointer]
+          - listitem [ref=e950]:
+            - generic [ref=e951]: "131"
+            - paragraph [ref=e953]: Сейчас я не полнею и не худею.
+            - group "Ответ на вопрос 131" [ref=e954]:
+              - button "Да" [ref=e955] [cursor=pointer]
+              - button "Нет" [ref=e956] [cursor=pointer]
+          - listitem [ref=e957]:
+            - generic [ref=e958]: "132"
+            - paragraph [ref=e960]: Мои родители и другие члены семьи часто придираются ко мне.
+            - group "Ответ на вопрос 132" [ref=e961]:
+              - button "Да" [ref=e962] [cursor=pointer]
+              - button "Нет" [ref=e963] [cursor=pointer]
+          - listitem [ref=e964]:
+            - generic [ref=e965]: "133"
+            - paragraph [ref=e967]: Очень многие преувеличивают свои несчастья, чтобы добиться сочувствия и помощи.
+            - group "Ответ на вопрос 133" [ref=e968]:
+              - button "Да" [ref=e969] [cursor=pointer]
+              - button "Нет" [ref=e970] [cursor=pointer]
+          - listitem [ref=e971]:
+            - generic [ref=e972]: "134"
+            - paragraph [ref=e974]: Когда я что-нибудь делаю, то часто замечаю, что у меня дрожат руки.
+            - group "Ответ на вопрос 134" [ref=e975]:
+              - button "Да" [ref=e976] [cursor=pointer]
+              - button "Нет" [ref=e977] [cursor=pointer]
+          - listitem [ref=e978]:
+            - generic [ref=e979]: "135"
+            - paragraph [ref=e981]: Нередко у меня бывают головокружения.
+            - group "Ответ на вопрос 135" [ref=e982]:
+              - button "Да" [ref=e983] [cursor=pointer]
+              - button "Нет" [ref=e984] [cursor=pointer]
+          - listitem [ref=e985]:
+            - generic [ref=e986]: "136"
+            - paragraph [ref=e988]: Плохое настроение бывает у меня чаще, чем хорошее.
+            - group "Ответ на вопрос 136" [ref=e989]:
+              - button "Да" [ref=e990] [cursor=pointer]
+              - button "Нет" [ref=e991] [cursor=pointer]
+          - listitem [ref=e992]:
+            - generic [ref=e993]: "137"
+            - paragraph [ref=e995]: У меня бывало кровохарканье или рвота кровью.
+            - group "Ответ на вопрос 137" [ref=e996]:
+              - button "Да" [ref=e997] [cursor=pointer]
+              - button "Нет" [ref=e998] [cursor=pointer]
+          - listitem [ref=e999]:
+            - generic [ref=e1000]: "138"
+            - paragraph [ref=e1002]: Обычно я считаю, что живу не напрасно.
+            - group "Ответ на вопрос 138" [ref=e1003]:
+              - button "Да" [ref=e1004] [cursor=pointer]
+              - button "Нет" [ref=e1005] [cursor=pointer]
+          - listitem [ref=e1006]:
+            - generic [ref=e1007]: "139"
+            - paragraph [ref=e1009]: Мне довольно безразлична моя дальнейшая судьба.
+            - group "Ответ на вопрос 139" [ref=e1010]:
+              - button "Да" [ref=e1011] [cursor=pointer]
+              - button "Нет" [ref=e1012] [cursor=pointer]
+          - listitem [ref=e1013]:
+            - generic [ref=e1014]: "140"
+            - paragraph [ref=e1016]: У меня бывает плохое, тревожное настроение, когда мне приходится уехать хотя бы на несколько дней.
+            - group "Ответ на вопрос 140" [ref=e1017]:
+              - button "Да" [ref=e1018] [cursor=pointer]
+              - button "Нет" [ref=e1019] [cursor=pointer]
+          - listitem [ref=e1020]:
+            - generic [ref=e1021]: "141"
+            - paragraph [ref=e1023]: Иногда я боюсь некоторых предметов или людей, хотя и знаю, что они мне никак не угрожают.
+            - group "Ответ на вопрос 141" [ref=e1024]:
+              - button "Да" [ref=e1025] [cursor=pointer]
+              - button "Нет" [ref=e1026] [cursor=pointer]
+          - listitem [ref=e1027]:
+            - generic [ref=e1028]: "142"
+            - paragraph [ref=e1030]: Когда вокруг никого нет, я слышу странные вещи.
+            - group "Ответ на вопрос 142" [ref=e1031]:
+              - button "Да" [ref=e1032] [cursor=pointer]
+              - button "Нет" [ref=e1033] [cursor=pointer]
+          - listitem [ref=e1034]:
+            - generic [ref=e1035]: "143"
+            - paragraph [ref=e1037]: Я считаю себя обреченным человеком.
+            - group "Ответ на вопрос 143" [ref=e1038]:
+              - button "Да" [ref=e1039] [cursor=pointer]
+              - button "Нет" [ref=e1040] [cursor=pointer]
+          - listitem [ref=e1041]:
+            - generic [ref=e1042]: "144"
+            - paragraph [ref=e1044]: Временами я так хорошо слышу, что это мне мешает.
+            - group "Ответ на вопрос 144" [ref=e1045]:
+              - button "Да" [ref=e1046] [cursor=pointer]
+              - button "Нет" [ref=e1047] [cursor=pointer]
+          - listitem [ref=e1048]:
+            - generic [ref=e1049]: "145"
+            - paragraph [ref=e1051]: Моя судьба никого особенно не интересует.
+            - group "Ответ на вопрос 145" [ref=e1052]:
+              - button "Да" [ref=e1053] [cursor=pointer]
+              - button "Нет" [ref=e1054] [cursor=pointer]
+          - listitem [ref=e1055]:
+            - generic [ref=e1056]: "146"
+            - paragraph [ref=e1058]: Я вижу предметы, животных или людей, которых не видят другие.
+            - group "Ответ на вопрос 146" [ref=e1059]:
+              - button "Да" [ref=e1060] [cursor=pointer]
+              - button "Нет" [ref=e1061] [cursor=pointer]
+          - listitem [ref=e1062]:
+            - generic [ref=e1063]: "147"
+            - paragraph [ref=e1065]: Иногда я не мог удержаться от того, чтобы не украсть что-нибудь.
+            - group "Ответ на вопрос 147" [ref=e1066]:
+              - button "Да" [ref=e1067] [cursor=pointer]
+              - button "Нет" [ref=e1068] [cursor=pointer]
+          - listitem [ref=e1069]:
+            - generic [ref=e1070]: "148"
+            - paragraph [ref=e1072]: Мало кто искренне старается помочь другим, если это связано с неудобствами.
+            - group "Ответ на вопрос 148" [ref=e1073]:
+              - button "Да" [ref=e1074] [cursor=pointer]
+              - button "Нет" [ref=e1075] [cursor=pointer]
+          - listitem [ref=e1076]:
+            - generic [ref=e1077]: "149"
+            - paragraph [ref=e1079]: Бывает, что я не могу выбрать одно из нескольких решений.
+            - group "Ответ на вопрос 149" [ref=e1080]:
+              - button "Да" [ref=e1081] [cursor=pointer]
+              - button "Нет" [ref=e1082] [cursor=pointer]
+          - listitem [ref=e1083]:
+            - generic [ref=e1084]: "150"
+            - paragraph [ref=e1086]: Иногда я говорю неправду.
+            - group "Ответ на вопрос 150" [ref=e1087]:
+              - button "Да" [ref=e1088] [cursor=pointer]
+              - button "Нет" [ref=e1089] [cursor=pointer]
+          - listitem [ref=e1090]:
+            - generic [ref=e1091]: "151"
+            - paragraph [ref=e1093]: Я люблю готовить (пищу).
+            - group "Ответ на вопрос 151" [ref=e1094]:
+              - button "Да" [ref=e1095] [cursor=pointer]
+              - button "Нет" [ref=e1096] [cursor=pointer]
+          - listitem [ref=e1097]:
+            - generic [ref=e1098]: "152"
+            - paragraph [ref=e1100]: Мне понравилась бы работа библиотекаря.
+            - group "Ответ на вопрос 152" [ref=e1101]:
+              - button "Да" [ref=e1102] [cursor=pointer]
+              - button "Нет" [ref=e1103] [cursor=pointer]
+          - listitem [ref=e1104]:
+            - generic [ref=e1105]: "153"
+            - paragraph [ref=e1107]: Я люблю охоту.
+            - group "Ответ на вопрос 153" [ref=e1108]:
+              - button "Да" [ref=e1109] [cursor=pointer]
+              - button "Нет" [ref=e1110] [cursor=pointer]
+          - listitem [ref=e1111]:
+            - generic [ref=e1112]: "154"
+            - paragraph [ref=e1114]: Я часто беспокоюсь о чем-нибудь.
+            - group "Ответ на вопрос 154" [ref=e1115]:
+              - button "Да" [ref=e1116] [cursor=pointer]
+              - button "Нет" [ref=e1117] [cursor=pointer]
+          - listitem [ref=e1118]:
+            - generic [ref=e1119]: "155"
+            - paragraph [ref=e1121]: Мне часто приходится бороться с собой, чтобы не показать, что я застенчивый.
+            - group "Ответ на вопрос 155" [ref=e1122]:
+              - button "Да" [ref=e1123] [cursor=pointer]
+              - button "Нет" [ref=e1124] [cursor=pointer]
+          - listitem [ref=e1125]:
+            - generic [ref=e1126]: "156"
+            - paragraph [ref=e1128]: Я хорошо себя чувствую в толпе веселящихся людей.
+            - group "Ответ на вопрос 156" [ref=e1129]:
+              - button "Да" [ref=e1130] [cursor=pointer]
+              - button "Нет" [ref=e1131] [cursor=pointer]
+          - listitem [ref=e1132]:
+            - generic [ref=e1133]: "157"
+            - paragraph [ref=e1135]: Когда я еду на поезде, в автобусе и т. п., я часто разговариваю с незнакомыми.
+            - group "Ответ на вопрос 157" [ref=e1136]:
+              - button "Да" [ref=e1137] [cursor=pointer]
+              - button "Нет" [ref=e1138] [cursor=pointer]
+          - listitem [ref=e1139]:
+            - generic [ref=e1140]: "158"
+            - paragraph [ref=e1142]: Я часто разочаровываюсь в людях.
+            - group "Ответ на вопрос 158" [ref=e1143]:
+              - button "Да" [ref=e1144] [cursor=pointer]
+              - button "Нет" [ref=e1145] [cursor=pointer]
+          - listitem [ref=e1146]:
+            - generic [ref=e1147]: "159"
+            - paragraph [ref=e1149]: Когда мне что-нибудь говорят, я часто тут же это забываю.
+            - group "Ответ на вопрос 159" [ref=e1150]:
+              - button "Да" [ref=e1151] [cursor=pointer]
+              - button "Нет" [ref=e1152] [cursor=pointer]
+          - listitem [ref=e1153]:
+            - generic [ref=e1154]: "160"
+            - paragraph [ref=e1156]: Я любил школу.
+            - group "Ответ на вопрос 160" [ref=e1157]:
+              - button "Да" [ref=e1158] [cursor=pointer]
+              - button "Нет" [ref=e1159] [cursor=pointer]
+          - listitem [ref=e1160]:
+            - generic [ref=e1161]: "161"
+            - paragraph [ref=e1163]: Иногда без причины (или даже при неприятностях) у меня бывает приподнятое настроение, чувство радости.
+            - group "Ответ на вопрос 161" [ref=e1164]:
+              - button "Да" [ref=e1165] [cursor=pointer]
+              - button "Нет" [ref=e1166] [cursor=pointer]
+          - listitem [ref=e1167]:
+            - generic [ref=e1168]: "162"
+            - paragraph [ref=e1170]: Я уверен, что обо мне говорят за моей спиной.
+            - group "Ответ на вопрос 162" [ref=e1171]:
+              - button "Да" [ref=e1172] [cursor=pointer]
+              - button "Нет" [ref=e1173] [cursor=pointer]
+          - listitem [ref=e1174]:
+            - generic [ref=e1175]: "163"
+            - paragraph [ref=e1177]: Иногда мне хочется выругаться.
+            - group "Ответ на вопрос 163" [ref=e1178]:
+              - button "Да" [ref=e1179] [cursor=pointer]
+              - button "Нет" [ref=e1180] [cursor=pointer]
+          - listitem [ref=e1181]:
+            - generic [ref=e1182]: "164"
+            - paragraph [ref=e1184]: Безопаснее никому не доверять.
+            - group "Ответ на вопрос 164" [ref=e1185]:
+              - button "Да" [ref=e1186] [cursor=pointer]
+              - button "Нет" [ref=e1187] [cursor=pointer]
+          - listitem [ref=e1188]:
+            - generic [ref=e1189]: "165"
+            - paragraph [ref=e1191]: Работать мне стало труднее, чем раньше.
+            - group "Ответ на вопрос 165" [ref=e1192]:
+              - button "Да" [ref=e1193] [cursor=pointer]
+              - button "Нет" [ref=e1194] [cursor=pointer]
+          - listitem [ref=e1195]:
+            - generic [ref=e1196]: "166"
+            - paragraph [ref=e1198]: Раз в неделю (или чаще) без причины меня вдруг «обдает жаром».
+            - group "Ответ на вопрос 166" [ref=e1199]:
+              - button "Да" [ref=e1200] [cursor=pointer]
+              - button "Нет" [ref=e1201] [cursor=pointer]
+          - listitem [ref=e1202]:
+            - generic [ref=e1203]: "167"
+            - paragraph [ref=e1205]: У меня очень редко бывает запор.
+            - group "Ответ на вопрос 167" [ref=e1206]:
+              - button "Да" [ref=e1207] [cursor=pointer]
+              - button "Нет" [ref=e1208] [cursor=pointer]
+          - listitem [ref=e1209]:
+            - generic [ref=e1210]: "168"
+            - paragraph [ref=e1212]: Когда я ухожу из дома, то меня мучает мысль о том, заперта ли дверь, выключен ли газ, электричество и т. д.
+            - group "Ответ на вопрос 168" [ref=e1213]:
+              - button "Да" [ref=e1214] [cursor=pointer]
+              - button "Нет" [ref=e1215] [cursor=pointer]
+          - listitem [ref=e1216]:
+            - generic [ref=e1217]: "169"
+            - paragraph [ref=e1219]: Я предпочитаю «не замечать» старых знакомых, которых я давно не видел, и проходить мимо них, если они не заговорят со мной первыми.
+            - group "Ответ на вопрос 169" [ref=e1220]:
+              - button "Да" [ref=e1221] [cursor=pointer]
+              - button "Нет" [ref=e1222] [cursor=pointer]
+          - listitem [ref=e1223]:
+            - generic [ref=e1224]: "170"
+            - paragraph [ref=e1226]: Я склонен принимать всё слишком близко к сердцу.
+            - group "Ответ на вопрос 170" [ref=e1227]:
+              - button "Да" [ref=e1228] [cursor=pointer]
+              - button "Нет" [ref=e1229] [cursor=pointer]
+          - listitem [ref=e1230]:
+            - generic [ref=e1231]: "171"
+            - paragraph [ref=e1233]: Даже находясь в обществе, я обычно чувствую себя одиноко.
+            - group "Ответ на вопрос 171" [ref=e1234]:
+              - button "Да" [ref=e1235] [cursor=pointer]
+              - button "Нет" [ref=e1236] [cursor=pointer]
+          - listitem [ref=e1237]:
+            - generic [ref=e1238]: "172"
+            - paragraph [ref=e1240]: Я не люблю находиться среди людей.
+            - group "Ответ на вопрос 172" [ref=e1241]:
+              - button "Да" [ref=e1242] [cursor=pointer]
+              - button "Нет" [ref=e1243] [cursor=pointer]
+          - listitem [ref=e1244]:
+            - generic [ref=e1245]: "173"
+            - paragraph [ref=e1247]: Я чувствую, что разная пища имеет один и тот же вкус.
+            - group "Ответ на вопрос 173" [ref=e1248]:
+              - button "Да" [ref=e1249] [cursor=pointer]
+              - button "Нет" [ref=e1250] [cursor=pointer]
+          - listitem [ref=e1251]:
+            - generic [ref=e1252]: "174"
+            - paragraph [ref=e1254]: У меня были приступы, во время которых я не управлял своими движениями или речью, однако понимал, что происходит вокруг.
+            - group "Ответ на вопрос 174" [ref=e1255]:
+              - button "Да" [ref=e1256] [cursor=pointer]
+              - button "Нет" [ref=e1257] [cursor=pointer]
+          - listitem [ref=e1258]:
+            - generic [ref=e1259]: "175"
+            - paragraph [ref=e1261]: У меня есть причины завидовать кому-нибудь из членов моей семьи.
+            - group "Ответ на вопрос 175" [ref=e1262]:
+              - button "Да" [ref=e1263] [cursor=pointer]
+              - button "Нет" [ref=e1264] [cursor=pointer]
+          - listitem [ref=e1265]:
+            - generic [ref=e1266]: "176"
+            - paragraph [ref=e1268]: Как правило, я считаю, что добьюсь поставленной перед собой цели.
+            - group "Ответ на вопрос 176" [ref=e1269]:
+              - button "Да" [ref=e1270] [cursor=pointer]
+              - button "Нет" [ref=e1271] [cursor=pointer]
+          - listitem [ref=e1272]:
+            - generic [ref=e1273]: "177"
+            - paragraph [ref=e1275]: Единственное, что я люблю в журналах – это страницу юмора.
+            - group "Ответ на вопрос 177" [ref=e1276]:
+              - button "Да" [ref=e1277] [cursor=pointer]
+              - button "Нет" [ref=e1278] [cursor=pointer]
+          - listitem [ref=e1279]:
+            - generic [ref=e1280]: "178"
+            - paragraph [ref=e1282]: Находясь в закрытом помещении, я чувствую некоторое беспокойство.
+            - group "Ответ на вопрос 178" [ref=e1283]:
+              - button "Да" [ref=e1284] [cursor=pointer]
+              - button "Нет" [ref=e1285] [cursor=pointer]
+          - listitem [ref=e1286]:
+            - generic [ref=e1287]: "179"
+            - paragraph [ref=e1289]: Я человек значительный.
+            - group "Ответ на вопрос 179" [ref=e1290]:
+              - button "Да" [ref=e1291] [cursor=pointer]
+              - button "Нет" [ref=e1292] [cursor=pointer]
+          - listitem [ref=e1293]:
+            - generic [ref=e1294]: "180"
+            - paragraph [ref=e1296]: Мне приятно иметь значительных людей среди моих знакомых, потому что это увеличивает мой престиж.
+            - group "Ответ на вопрос 180" [ref=e1297]:
+              - button "Да" [ref=e1298] [cursor=pointer]
+              - button "Нет" [ref=e1299] [cursor=pointer]
+          - listitem [ref=e1300]:
+            - generic [ref=e1301]: "181"
+            - paragraph [ref=e1303]: Я люблю собирать цветы или выращивать их дома.
+            - group "Ответ на вопрос 181" [ref=e1304]:
+              - button "Да" [ref=e1305] [cursor=pointer]
+              - button "Нет" [ref=e1306] [cursor=pointer]
+          - listitem [ref=e1307]:
+            - generic [ref=e1308]: "182"
+            - paragraph [ref=e1310]: В школе я медленно усваивал материал.
+            - group "Ответ на вопрос 182" [ref=e1311]:
+              - button "Да" [ref=e1312] [cursor=pointer]
+              - button "Нет" [ref=e1313] [cursor=pointer]
+          - listitem [ref=e1314]:
+            - generic [ref=e1315]: "183"
+            - paragraph [ref=e1317]: Меня трудно обидеть.
+            - group "Ответ на вопрос 183" [ref=e1318]:
+              - button "Да" [ref=e1319] [cursor=pointer]
+              - button "Нет" [ref=e1320] [cursor=pointer]
+          - listitem [ref=e1321]:
+            - generic [ref=e1322]: "184"
+            - paragraph [ref=e1324]: Если попадаешь в неприятное положение, всегда лучше молчать.
+            - group "Ответ на вопрос 184" [ref=e1325]:
+              - button "Да" [ref=e1326] [cursor=pointer]
+              - button "Нет" [ref=e1327] [cursor=pointer]
+          - listitem [ref=e1328]:
+            - generic [ref=e1329]: "185"
+            - paragraph [ref=e1331]: Я охотно знакомлюсь с людьми.
+            - group "Ответ на вопрос 185" [ref=e1332]:
+              - button "Да" [ref=e1333] [cursor=pointer]
+              - button "Нет" [ref=e1334] [cursor=pointer]
+          - listitem [ref=e1335]:
+            - generic [ref=e1336]: "186"
+            - paragraph [ref=e1338]: Я часто встречал людей, завидовавших моим удачным идеям, потому что сами они не могли до этого додуматься.
+            - group "Ответ на вопрос 186" [ref=e1339]:
+              - button "Да" [ref=e1340] [cursor=pointer]
+              - button "Нет" [ref=e1341] [cursor=pointer]
+          - listitem [ref=e1342]:
+            - generic [ref=e1343]: "187"
+            - paragraph [ref=e1345]: Я считаю, что я слишком застенчив.
+            - group "Ответ на вопрос 187" [ref=e1346]:
+              - button "Да" [ref=e1347] [cursor=pointer]
+              - button "Нет" [ref=e1348] [cursor=pointer]
+          - listitem [ref=e1349]:
+            - generic [ref=e1350]: "188"
+            - paragraph [ref=e1352]: Я считаю, что почти каждый может солгать, чтобы избежать неприятностей.
+            - group "Ответ на вопрос 188" [ref=e1353]:
+              - button "Да" [ref=e1354] [cursor=pointer]
+              - button "Нет" [ref=e1355] [cursor=pointer]
+          - listitem [ref=e1356]:
+            - generic [ref=e1357]: "189"
+            - paragraph [ref=e1359]: Иногда по несколько дней я не могу отделаться от какой-нибудь пустяковой мысли.
+            - group "Ответ на вопрос 189" [ref=e1360]:
+              - button "Да" [ref=e1361] [cursor=pointer]
+              - button "Нет" [ref=e1362] [cursor=pointer]
+          - listitem [ref=e1363]:
+            - generic [ref=e1364]: "190"
+            - paragraph [ref=e1366]: В моей семье отношения менее теплые и дружеские, чем в других.
+            - group "Ответ на вопрос 190" [ref=e1367]:
+              - button "Да" [ref=e1368] [cursor=pointer]
+              - button "Нет" [ref=e1369] [cursor=pointer]
+          - listitem [ref=e1370]:
+            - generic [ref=e1371]: "191"
+            - paragraph [ref=e1373]: Самое трудное для меня – это справиться с самим собой.
+            - group "Ответ на вопрос 191" [ref=e1374]:
+              - button "Да" [ref=e1375] [cursor=pointer]
+              - button "Нет" [ref=e1376] [cursor=pointer]
+          - listitem [ref=e1377]:
+            - generic [ref=e1378]: "192"
+            - paragraph [ref=e1380]: У меня бывали неприятности из-за нарушения закона.
+            - group "Ответ на вопрос 192" [ref=e1381]:
+              - button "Да" [ref=e1382] [cursor=pointer]
+              - button "Нет" [ref=e1383] [cursor=pointer]
+          - listitem [ref=e1384]:
+            - generic [ref=e1385]: "193"
+            - paragraph [ref=e1387]: Иногда я полон энергии.
+            - group "Ответ на вопрос 193" [ref=e1388]:
+              - button "Да" [ref=e1389] [cursor=pointer]
+              - button "Нет" [ref=e1390] [cursor=pointer]
+          - listitem [ref=e1391]:
+            - generic [ref=e1392]: "194"
+            - paragraph [ref=e1394]: Я могу дружить с людьми, поступки которых я не одобряю.
+            - group "Ответ на вопрос 194" [ref=e1395]:
+              - button "Да" [ref=e1396] [cursor=pointer]
+              - button "Нет" [ref=e1397] [cursor=pointer]
+          - listitem [ref=e1398]:
+            - generic [ref=e1399]: "195"
+            - paragraph [ref=e1401]: По утрам я обычно чувствую, что выспался и отдохнул.
+            - group "Ответ на вопрос 195" [ref=e1402]:
+              - button "Да" [ref=e1403] [cursor=pointer]
+              - button "Нет" [ref=e1404] [cursor=pointer]
+          - listitem [ref=e1405]:
+            - generic [ref=e1406]: "196"
+            - paragraph [ref=e1408]: Некоторые так любят командовать, что мне хочется все делать наперекор, хотя я и знаю, что они правы.
+            - group "Ответ на вопрос 196" [ref=e1409]:
+              - button "Да" [ref=e1410] [cursor=pointer]
+              - button "Нет" [ref=e1411] [cursor=pointer]
+          - listitem [ref=e1412]:
+            - generic [ref=e1413]: "197"
+            - paragraph [ref=e1415]: В некоторых местах моего тела кожа немеет.
+            - group "Ответ на вопрос 197" [ref=e1416]:
+              - button "Да" [ref=e1417] [cursor=pointer]
+              - button "Нет" [ref=e1418] [cursor=pointer]
+          - listitem [ref=e1419]:
+            - generic [ref=e1420]: "198"
+            - paragraph [ref=e1422]: Я люблю разные игры и развлечения.
+            - group "Ответ на вопрос 198" [ref=e1423]:
+              - button "Да" [ref=e1424] [cursor=pointer]
+              - button "Нет" [ref=e1425] [cursor=pointer]
+          - listitem [ref=e1426]:
+            - generic [ref=e1427]: "199"
+            - paragraph [ref=e1429]: Я часто вижу сны, о которых лучше не рассказывать.
+            - group "Ответ на вопрос 199" [ref=e1430]:
+              - button "Да" [ref=e1431] [cursor=pointer]
+              - button "Нет" [ref=e1432] [cursor=pointer]
+          - listitem [ref=e1433]:
+            - generic [ref=e1434]: "200"
+            - paragraph [ref=e1436]: Мне почти никогда не снятся сны.
+            - group "Ответ на вопрос 200" [ref=e1437]:
+              - button "Да" [ref=e1438] [cursor=pointer]
+              - button "Нет" [ref=e1439] [cursor=pointer]
+          - listitem [ref=e1440]:
+            - generic [ref=e1441]: "201"
+            - paragraph [ref=e1443]: Почти всё время я чувствую, что жизнь меня утомляет.
+            - group "Ответ на вопрос 201" [ref=e1444]:
+              - button "Да" [ref=e1445] [cursor=pointer]
+              - button "Нет" [ref=e1446] [cursor=pointer]
+          - listitem [ref=e1447]:
+            - generic [ref=e1448]: "202"
+            - paragraph [ref=e1450]: Мне трудно на чем-нибудь сосредоточиться.
+            - group "Ответ на вопрос 202" [ref=e1451]:
+              - button "Да" [ref=e1452] [cursor=pointer]
+              - button "Нет" [ref=e1453] [cursor=pointer]
+          - listitem [ref=e1454]:
+            - generic [ref=e1455]: "203"
+            - paragraph [ref=e1457]: Я считаю, что против меня что-то замышляют.
+            - group "Ответ на вопрос 203" [ref=e1458]:
+              - button "Да" [ref=e1459] [cursor=pointer]
+              - button "Нет" [ref=e1460] [cursor=pointer]
+          - listitem [ref=e1461]:
+            - generic [ref=e1462]: "204"
+            - paragraph [ref=e1464]: У меня бывали случаи, когда я вдруг был вынужден прервать работу или другое занятие и не понимал, что происходит вокруг.
+            - group "Ответ на вопрос 204" [ref=e1465]:
+              - button "Да" [ref=e1466] [cursor=pointer]
+              - button "Нет" [ref=e1467] [cursor=pointer]
+          - listitem [ref=e1468]:
+            - generic [ref=e1469]: "205"
+            - paragraph [ref=e1471]: Любой, кто может и хочет много работать, обычно добивается своей цели.
+            - group "Ответ на вопрос 205" [ref=e1472]:
+              - button "Да" [ref=e1473] [cursor=pointer]
+              - button "Нет" [ref=e1474] [cursor=pointer]
+          - listitem [ref=e1475]:
+            - generic [ref=e1476]: "206"
+            - paragraph [ref=e1478]: В детстве меня исключали из школы за плохое поведение (или хотели исключить).
+            - group "Ответ на вопрос 206" [ref=e1479]:
+              - button "Да" [ref=e1480] [cursor=pointer]
+              - button "Нет" [ref=e1481] [cursor=pointer]
+          - listitem [ref=e1482]:
+            - generic [ref=e1483]: "207"
+            - paragraph [ref=e1485]: Иногда у меня появляется непреодолимое желание нанести повреждение себе или кому-нибудь другому.
+            - group "Ответ на вопрос 207" [ref=e1486]:
+              - button "Да" [ref=e1487] [cursor=pointer]
+              - button "Нет" [ref=e1488] [cursor=pointer]
+          - listitem [ref=e1489]:
+            - generic [ref=e1490]: "208"
+            - paragraph [ref=e1492]: У меня есть недоброжелатели, которые стараются причинять мне неприятности.
+            - group "Ответ на вопрос 208" [ref=e1493]:
+              - button "Да" [ref=e1494] [cursor=pointer]
+              - button "Нет" [ref=e1495] [cursor=pointer]
+          - listitem [ref=e1496]:
+            - generic [ref=e1497]: "209"
+            - paragraph [ref=e1499]: Мне часто приходилось подчиняться кому-нибудь, кто знал меньше меня.
+            - group "Ответ на вопрос 209" [ref=e1500]:
+              - button "Да" [ref=e1501] [cursor=pointer]
+              - button "Нет" [ref=e1502] [cursor=pointer]
+          - listitem [ref=e1503]:
+            - generic [ref=e1504]: "210"
+            - paragraph [ref=e1506]: Не все мои знакомые или коллеги мне нравятся.
+            - group "Ответ на вопрос 210" [ref=e1507]:
+              - button "Да" [ref=e1508] [cursor=pointer]
+              - button "Нет" [ref=e1509] [cursor=pointer]
+          - listitem [ref=e1510]:
+            - generic [ref=e1511]: "211"
+            - paragraph [ref=e1513]: Я очень редко мечтаю.
+            - group "Ответ на вопрос 211" [ref=e1514]:
+              - button "Да" [ref=e1515] [cursor=pointer]
+              - button "Нет" [ref=e1516] [cursor=pointer]
+          - listitem [ref=e1517]:
+            - generic [ref=e1518]: "212"
+            - paragraph [ref=e1520]: Если я спорю, то предпочитаю спорить на что-нибудь.
+            - group "Ответ на вопрос 212" [ref=e1521]:
+              - button "Да" [ref=e1522] [cursor=pointer]
+              - button "Нет" [ref=e1523] [cursor=pointer]
+          - listitem [ref=e1524]:
+            - generic [ref=e1525]: "213"
+            - paragraph [ref=e1527]: Мне хотелось бы работать цветоводом.
+            - group "Ответ на вопрос 213" [ref=e1528]:
+              - button "Да" [ref=e1529] [cursor=pointer]
+              - button "Нет" [ref=e1530] [cursor=pointer]
+          - listitem [ref=e1531]:
+            - generic [ref=e1532]: "214"
+            - paragraph [ref=e1534]: Когда я иду по тротуару, то стараюсь перешагивать через трещины или другие линии на нем.
+            - group "Ответ на вопрос 214" [ref=e1535]:
+              - button "Да" [ref=e1536] [cursor=pointer]
+              - button "Нет" [ref=e1537] [cursor=pointer]
+          - listitem [ref=e1538]:
+            - generic [ref=e1539]: "215"
+            - paragraph [ref=e1541]: Если бы позволили условия, я мог бы принести большую пользу людям.
+            - group "Ответ на вопрос 215" [ref=e1542]:
+              - button "Да" [ref=e1543] [cursor=pointer]
+              - button "Нет" [ref=e1544] [cursor=pointer]
+          - listitem [ref=e1545]:
+            - generic [ref=e1546]: "216"
+            - paragraph [ref=e1548]: Когда я попадаю в компанию веселых друзей, мои заботы исчезают.
+            - group "Ответ на вопрос 216" [ref=e1549]:
+              - button "Да" [ref=e1550] [cursor=pointer]
+              - button "Нет" [ref=e1551] [cursor=pointer]
+          - listitem [ref=e1552]:
+            - generic [ref=e1553]: "217"
+            - paragraph [ref=e1555]: В веселой компании мне бывает неудобно дурачиться вместе с другими.
+            - group "Ответ на вопрос 217" [ref=e1556]:
+              - button "Да" [ref=e1557] [cursor=pointer]
+              - button "Нет" [ref=e1558] [cursor=pointer]
+          - listitem [ref=e1559]:
+            - generic [ref=e1560]: "218"
+            - paragraph [ref=e1562]: Большинство людей способно добиваться выгоды не совсем честным способом.
+            - group "Ответ на вопрос 218" [ref=e1563]:
+              - button "Да" [ref=e1564] [cursor=pointer]
+              - button "Нет" [ref=e1565] [cursor=pointer]
+          - listitem [ref=e1566]:
+            - generic [ref=e1567]: "219"
+            - paragraph [ref=e1569]: Мне неловко входить в комнату, где уже собрались и разговаривают люди.
+            - group "Ответ на вопрос 219" [ref=e1570]:
+              - button "Да" [ref=e1571] [cursor=pointer]
+              - button "Нет" [ref=e1572] [cursor=pointer]
+          - listitem [ref=e1573]:
+            - generic [ref=e1574]: "220"
+            - paragraph [ref=e1576]: В семье я совершенно независим и мне не приходится придерживаться установленных в ней порядков.
+            - group "Ответ на вопрос 220" [ref=e1577]:
+              - button "Да" [ref=e1578] [cursor=pointer]
+              - button "Нет" [ref=e1579] [cursor=pointer]
+          - listitem [ref=e1580]:
+            - generic [ref=e1581]: "221"
+            - paragraph [ref=e1583]: Я совершаю много поступков, о которых потом жалею (больше и чаще, чем другие).
+            - group "Ответ на вопрос 221" [ref=e1584]:
+              - button "Да" [ref=e1585] [cursor=pointer]
+              - button "Нет" [ref=e1586] [cursor=pointer]
+          - listitem [ref=e1587]:
+            - generic [ref=e1588]: "222"
+            - paragraph [ref=e1590]: Я знаю, кто виноват в большинстве моих неприятностей.
+            - group "Ответ на вопрос 222" [ref=e1591]:
+              - button "Да" [ref=e1592] [cursor=pointer]
+              - button "Нет" [ref=e1593] [cursor=pointer]
+          - listitem [ref=e1594]:
+            - generic [ref=e1595]: "223"
+            - paragraph [ref=e1597]: Иногда мне хочется что-нибудь разбить.
+            - group "Ответ на вопрос 223" [ref=e1598]:
+              - button "Да" [ref=e1599] [cursor=pointer]
+              - button "Нет" [ref=e1600] [cursor=pointer]
+          - listitem [ref=e1601]:
+            - generic [ref=e1602]: "224"
+            - paragraph [ref=e1604]: Я не боюсь крови и мне не становится плохо при виде ее.
+            - group "Ответ на вопрос 224" [ref=e1605]:
+              - button "Да" [ref=e1606] [cursor=pointer]
+              - button "Нет" [ref=e1607] [cursor=pointer]
+          - listitem [ref=e1608]:
+            - generic [ref=e1609]: "225"
+            - paragraph [ref=e1611]: У меня прерывистый и беспокойный сон.
+            - group "Ответ на вопрос 225" [ref=e1612]:
+              - button "Да" [ref=e1613] [cursor=pointer]
+              - button "Нет" [ref=e1614] [cursor=pointer]
+          - listitem [ref=e1615]:
+            - generic [ref=e1616]: "226"
+            - paragraph [ref=e1618]: Я считаю, что большинство людей не остановится перед тем, чтобы солгать в своих интересах.
+            - group "Ответ на вопрос 226" [ref=e1619]:
+              - button "Да" [ref=e1620] [cursor=pointer]
+              - button "Нет" [ref=e1621] [cursor=pointer]
+          - listitem [ref=e1622]:
+            - generic [ref=e1623]: "227"
+            - paragraph [ref=e1625]: Временами, когда я смущен, я сильно потею, и это мне очень неприятно.
+            - group "Ответ на вопрос 227" [ref=e1626]:
+              - button "Да" [ref=e1627] [cursor=pointer]
+              - button "Нет" [ref=e1628] [cursor=pointer]
+          - listitem [ref=e1629]:
+            - generic [ref=e1630]: "228"
+            - paragraph [ref=e1632]: Меня беспокоит возможность заразиться какой-нибудь болезнью.
+            - group "Ответ на вопрос 228" [ref=e1633]:
+              - button "Да" [ref=e1634] [cursor=pointer]
+              - button "Нет" [ref=e1635] [cursor=pointer]
+          - listitem [ref=e1636]:
+            - generic [ref=e1637]: "229"
+            - paragraph [ref=e1639]: Мне трудно начинать какое-нибудь дело.
+            - group "Ответ на вопрос 229" [ref=e1640]:
+              - button "Да" [ref=e1641] [cursor=pointer]
+              - button "Нет" [ref=e1642] [cursor=pointer]
+          - listitem [ref=e1643]:
+            - generic [ref=e1644]: "230"
+            - paragraph [ref=e1646]: Прежде чем что-нибудь сделать или принять решение (даже в мелочах) мне приходится подумать.
+            - group "Ответ на вопрос 230" [ref=e1647]:
+              - button "Да" [ref=e1648] [cursor=pointer]
+              - button "Нет" [ref=e1649] [cursor=pointer]
+          - listitem [ref=e1650]:
+            - generic [ref=e1651]: "231"
+            - paragraph [ref=e1653]: Временами мне приходят в голову такие нехорошие мысли, что о них лучше никому не рассказывать.
+            - group "Ответ на вопрос 231" [ref=e1654]:
+              - button "Да" [ref=e1655] [cursor=pointer]
+              - button "Нет" [ref=e1656] [cursor=pointer]
+          - listitem [ref=e1657]:
+            - generic [ref=e1658]: "232"
+            - paragraph [ref=e1660]: Временами я ощущаю странные запахи.
+            - group "Ответ на вопрос 232" [ref=e1661]:
+              - button "Да" [ref=e1662] [cursor=pointer]
+              - button "Нет" [ref=e1663] [cursor=pointer]
+          - listitem [ref=e1664]:
+            - generic [ref=e1665]: "233"
+            - paragraph [ref=e1667]: В детстве и юности я любил свою мать.
+            - group "Ответ на вопрос 233" [ref=e1668]:
+              - button "Да" [ref=e1669] [cursor=pointer]
+              - button "Нет" [ref=e1670] [cursor=pointer]
+          - listitem [ref=e1671]:
+            - generic [ref=e1672]: "234"
+            - paragraph [ref=e1674]: Временами мне очень хочется нарушить правила приличия или кому-нибудь навредить.
+            - group "Ответ на вопрос 234" [ref=e1675]:
+              - button "Да" [ref=e1676] [cursor=pointer]
+              - button "Нет" [ref=e1677] [cursor=pointer]
+          - listitem [ref=e1678]:
+            - generic [ref=e1679]: "235"
+            - paragraph [ref=e1681]: Я верю, что всегда, в конце концов, торжествует справедливость.
+            - group "Ответ на вопрос 235" [ref=e1682]:
+              - button "Да" [ref=e1683] [cursor=pointer]
+              - button "Нет" [ref=e1684] [cursor=pointer]
+          - listitem [ref=e1685]:
+            - generic [ref=e1686]: "236"
+            - paragraph [ref=e1688]: Мне хочется спать днем, а не ночью.
+            - group "Ответ на вопрос 236" [ref=e1689]:
+              - button "Да" [ref=e1690] [cursor=pointer]
+              - button "Нет" [ref=e1691] [cursor=pointer]
+          - listitem [ref=e1692]:
+            - generic [ref=e1693]: "237"
+            - paragraph [ref=e1695]: У меня часто выступают красные пятна на шее.
+            - group "Ответ на вопрос 237" [ref=e1696]:
+              - button "Да" [ref=e1697] [cursor=pointer]
+              - button "Нет" [ref=e1698] [cursor=pointer]
+          - listitem [ref=e1699]:
+            - generic [ref=e1700]: "238"
+            - paragraph [ref=e1702]: Мне часто случалось подчиняться родителям, даже если я считал, что они неправы.
+            - group "Ответ на вопрос 238" [ref=e1703]:
+              - button "Да" [ref=e1704] [cursor=pointer]
+              - button "Нет" [ref=e1705] [cursor=pointer]
+          - listitem [ref=e1706]:
+            - generic [ref=e1707]: "239"
+            - paragraph [ref=e1709]: Я наметил для себя жизненную программу, основанную на сознании долга, и стараюсь ее придерживаться.
+            - group "Ответ на вопрос 239" [ref=e1710]:
+              - button "Да" [ref=e1711] [cursor=pointer]
+              - button "Нет" [ref=e1712] [cursor=pointer]
+          - listitem [ref=e1713]:
+            - generic [ref=e1714]: "240"
+            - paragraph [ref=e1716]: Иногда я немного сплетничаю.
+            - group "Ответ на вопрос 240" [ref=e1717]:
+              - button "Да" [ref=e1718] [cursor=pointer]
+              - button "Нет" [ref=e1719] [cursor=pointer]
+          - listitem [ref=e1720]:
+            - generic [ref=e1721]: "241"
+            - paragraph [ref=e1723]: Я люблю футбол.
+            - group "Ответ на вопрос 241" [ref=e1724]:
+              - button "Да" [ref=e1725] [cursor=pointer]
+              - button "Нет" [ref=e1726] [cursor=pointer]
+          - listitem [ref=e1727]:
+            - generic [ref=e1728]: "242"
+            - paragraph [ref=e1730]: Я очень боюсь змей.
+            - group "Ответ на вопрос 242" [ref=e1731]:
+              - button "Да" [ref=e1732] [cursor=pointer]
+              - button "Нет" [ref=e1733] [cursor=pointer]
+          - listitem [ref=e1734]:
+            - generic [ref=e1735]: "243"
+            - paragraph [ref=e1737]: Я не раз замечал, что незнакомые люди (например, в транспорте или на прогулке) смотрят на меня критически.
+            - group "Ответ на вопрос 243" [ref=e1738]:
+              - button "Да" [ref=e1739] [cursor=pointer]
+              - button "Нет" [ref=e1740] [cursor=pointer]
+          - listitem [ref=e1741]:
+            - generic [ref=e1742]: "244"
+            - paragraph [ref=e1744]: Иногда я дразню животных.
+            - group "Ответ на вопрос 244" [ref=e1745]:
+              - button "Да" [ref=e1746] [cursor=pointer]
+              - button "Нет" [ref=e1747] [cursor=pointer]
+          - listitem [ref=e1748]:
+            - generic [ref=e1749]: "245"
+            - paragraph [ref=e1751]: Меня легко отговорить от какого-нибудь намерения.
+            - group "Ответ на вопрос 245" [ref=e1752]:
+              - button "Да" [ref=e1753] [cursor=pointer]
+              - button "Нет" [ref=e1754] [cursor=pointer]
+          - listitem [ref=e1755]:
+            - generic [ref=e1756]: "246"
+            - paragraph [ref=e1758]: Я люблю бывать на вечерах и встречах.
+            - group "Ответ на вопрос 246" [ref=e1759]:
+              - button "Да" [ref=e1760] [cursor=pointer]
+              - button "Нет" [ref=e1761] [cursor=pointer]
+          - listitem [ref=e1762]:
+            - generic [ref=e1763]: "247"
+            - paragraph [ref=e1765]: Со мной происходили (или происходят) странные вещи.
+            - group "Ответ на вопрос 247" [ref=e1766]:
+              - button "Да" [ref=e1767] [cursor=pointer]
+              - button "Нет" [ref=e1768] [cursor=pointer]
+          - listitem [ref=e1769]:
+            - generic [ref=e1770]: "248"
+            - paragraph [ref=e1772]: Я предпочитаю не заговаривать с людьми, пока они сами ко мне не обратятся.
+            - group "Ответ на вопрос 248" [ref=e1773]:
+              - button "Да" [ref=e1774] [cursor=pointer]
+              - button "Нет" [ref=e1775] [cursor=pointer]
+          - listitem [ref=e1776]:
+            - generic [ref=e1777]: "249"
+            - paragraph [ref=e1779]: Моя речь такая же, как и всегда (не ускорена и не замедлена, не труднее выговаривать слова; нет хрипоты).
+            - group "Ответ на вопрос 249" [ref=e1780]:
+              - button "Да" [ref=e1781] [cursor=pointer]
+              - button "Нет" [ref=e1782] [cursor=pointer]
+          - listitem [ref=e1783]:
+            - generic [ref=e1784]: "250"
+            - paragraph [ref=e1786]: Мои родители часто не одобряли моих знакомств.
+            - group "Ответ на вопрос 250" [ref=e1787]:
+              - button "Да" [ref=e1788] [cursor=pointer]
+              - button "Нет" [ref=e1789] [cursor=pointer]
+          - listitem [ref=e1790]:
+            - generic [ref=e1791]: "251"
+            - paragraph [ref=e1793]: У меня очень часто бывает чувство, как будто я сделал что-то неправильное или нехорошее.
+            - group "Ответ на вопрос 251" [ref=e1794]:
+              - button "Да" [ref=e1795] [cursor=pointer]
+              - button "Нет" [ref=e1796] [cursor=pointer]
+          - listitem [ref=e1797]:
+            - generic [ref=e1798]: "252"
+            - paragraph [ref=e1800]: Кто-то затаил злобу против меня.
+            - group "Ответ на вопрос 252" [ref=e1801]:
+              - button "Да" [ref=e1802] [cursor=pointer]
+              - button "Нет" [ref=e1803] [cursor=pointer]
+          - listitem [ref=e1804]:
+            - generic [ref=e1805]: "253"
+            - paragraph [ref=e1807]: Временами я уверен в собственной бесполезности.
+            - group "Ответ на вопрос 253" [ref=e1808]:
+              - button "Да" [ref=e1809] [cursor=pointer]
+              - button "Нет" [ref=e1810] [cursor=pointer]
+          - listitem [ref=e1811]:
+            - generic [ref=e1812]: "254"
+            - paragraph [ref=e1814]: В последние годы мое самочувствие в основном было хорошим.
+            - group "Ответ на вопрос 254" [ref=e1815]:
+              - button "Да" [ref=e1816] [cursor=pointer]
+              - button "Нет" [ref=e1817] [cursor=pointer]
+          - listitem [ref=e1818]:
+            - generic [ref=e1819]: "255"
+            - paragraph [ref=e1821]: За последнее время у меня ухудшилось зрение.
+            - group "Ответ на вопрос 255" [ref=e1822]:
+              - button "Да" [ref=e1823] [cursor=pointer]
+              - button "Нет" [ref=e1824] [cursor=pointer]
+          - listitem [ref=e1825]:
+            - generic [ref=e1826]: "256"
+            - paragraph [ref=e1828]: Я теперь ежедневно пью намного больше воды, чем прежде.
+            - group "Ответ на вопрос 256" [ref=e1829]:
+              - button "Да" [ref=e1830] [cursor=pointer]
+              - button "Нет" [ref=e1831] [cursor=pointer]
+          - listitem [ref=e1832]:
+            - generic [ref=e1833]: "257"
+            - paragraph [ref=e1835]: Я считаю себя человеком нервным.
+            - group "Ответ на вопрос 257" [ref=e1836]:
+              - button "Да" [ref=e1837] [cursor=pointer]
+              - button "Нет" [ref=e1838] [cursor=pointer]
+          - listitem [ref=e1839]:
+            - generic [ref=e1840]: "258"
+            - paragraph [ref=e1842]: Мне стало труднее понимать содержание прочитанного.
+            - group "Ответ на вопрос 258" [ref=e1843]:
+              - button "Да" [ref=e1844] [cursor=pointer]
+              - button "Нет" [ref=e1845] [cursor=pointer]
+          - listitem [ref=e1846]:
+            - generic [ref=e1847]: "259"
+            - paragraph [ref=e1849]: Я легко могу заплакать.
+            - group "Ответ на вопрос 259" [ref=e1850]:
+              - button "Да" [ref=e1851] [cursor=pointer]
+              - button "Нет" [ref=e1852] [cursor=pointer]
+          - listitem [ref=e1853]:
+            - generic [ref=e1854]: "260"
+            - paragraph [ref=e1856]: У меня есть привычка считать разные ненужные мне вещи, например, лампочки, освещенные окна и т. п.
+            - group "Ответ на вопрос 260" [ref=e1857]:
+              - button "Да" [ref=e1858] [cursor=pointer]
+              - button "Нет" [ref=e1859] [cursor=pointer]
+          - listitem [ref=e1860]:
+            - generic [ref=e1861]: "261"
+            - paragraph [ref=e1863]: Я люблю детально изучать вещи, которыми я занимаюсь, и читать о них.
+            - group "Ответ на вопрос 261" [ref=e1864]:
+              - button "Да" [ref=e1865] [cursor=pointer]
+              - button "Нет" [ref=e1866] [cursor=pointer]
+          - listitem [ref=e1867]:
+            - generic [ref=e1868]: "262"
+            - paragraph [ref=e1870]: Я считаю, что меня часто незаслуженно наказывали.
+            - group "Ответ на вопрос 262" [ref=e1871]:
+              - button "Да" [ref=e1872] [cursor=pointer]
+              - button "Нет" [ref=e1873] [cursor=pointer]
+          - listitem [ref=e1874]:
+            - generic [ref=e1875]: "263"
+            - paragraph [ref=e1877]: Я считаю, что моя мать хорошая женщина.
+            - group "Ответ на вопрос 263" [ref=e1878]:
+              - button "Да" [ref=e1879] [cursor=pointer]
+              - button "Нет" [ref=e1880] [cursor=pointer]
+          - listitem [ref=e1881]:
+            - generic [ref=e1882]: "264"
+            - paragraph [ref=e1884]: Мои родные обращаются со мной как с ребенком, а не как со взрослым.
+            - group "Ответ на вопрос 264" [ref=e1885]:
+              - button "Да" [ref=e1886] [cursor=pointer]
+              - button "Нет" [ref=e1887] [cursor=pointer]
+          - listitem [ref=e1888]:
+            - generic [ref=e1889]: "265"
+            - paragraph [ref=e1891]: Кто-то пытается ограбить меня.
+            - group "Ответ на вопрос 265" [ref=e1892]:
+              - button "Да" [ref=e1893] [cursor=pointer]
+              - button "Нет" [ref=e1894] [cursor=pointer]
+          - listitem [ref=e1895]:
+            - generic [ref=e1896]: "266"
+            - paragraph [ref=e1898]: У меня страсть к перемене мест, и я счастлив только находясь в дороге.
+            - group "Ответ на вопрос 266" [ref=e1899]:
+              - button "Да" [ref=e1900] [cursor=pointer]
+              - button "Нет" [ref=e1901] [cursor=pointer]
+          - listitem [ref=e1902]:
+            - generic [ref=e1903]: "267"
+            - paragraph [ref=e1905]: Я считаю, что за мной следят.
+            - group "Ответ на вопрос 267" [ref=e1906]:
+              - button "Да" [ref=e1907] [cursor=pointer]
+              - button "Нет" [ref=e1908] [cursor=pointer]
+          - listitem [ref=e1909]:
+            - generic [ref=e1910]: "268"
+            - paragraph [ref=e1912]: Человек, который вводит других в соблазн, оставляя без присмотра ценное имущество, виноват примерно столько же, сколько и тот, кто это имущество похищает.
+            - group "Ответ на вопрос 268" [ref=e1913]:
+              - button "Да" [ref=e1914] [cursor=pointer]
+              - button "Нет" [ref=e1915] [cursor=pointer]
+          - listitem [ref=e1916]:
+            - generic [ref=e1917]: "269"
+            - paragraph [ref=e1919]: Временами я чувствую, что мне необыкновенно легко принимать решения.
+            - group "Ответ на вопрос 269" [ref=e1920]:
+              - button "Да" [ref=e1921] [cursor=pointer]
+              - button "Нет" [ref=e1922] [cursor=pointer]
+          - listitem [ref=e1923]:
+            - generic [ref=e1924]: "270"
+            - paragraph [ref=e1926]: Если у меня есть возможность получить что-нибудь дефицитное и очень мне нужное без очереди, по знакомству, то я этим воспользуюсь.
+            - group "Ответ на вопрос 270" [ref=e1927]:
+              - button "Да" [ref=e1928] [cursor=pointer]
+              - button "Нет" [ref=e1929] [cursor=pointer]
+          - listitem [ref=e1930]:
+            - generic [ref=e1931]: "271"
+            - paragraph [ref=e1933]: Мне скучно слушать разговоры о моде.
+            - group "Ответ на вопрос 271" [ref=e1934]:
+              - button "Да" [ref=e1935] [cursor=pointer]
+              - button "Нет" [ref=e1936] [cursor=pointer]
+          - listitem [ref=e1937]:
+            - generic [ref=e1938]: "272"
+            - paragraph [ref=e1940]: Я вполне уверен в себе.
+            - group "Ответ на вопрос 272" [ref=e1941]:
+              - button "Да" [ref=e1942] [cursor=pointer]
+              - button "Нет" [ref=e1943] [cursor=pointer]
+          - listitem [ref=e1944]:
+            - generic [ref=e1945]: "273"
+            - paragraph [ref=e1947]: Мне хотелось бы играть на сцене.
+            - group "Ответ на вопрос 273" [ref=e1948]:
+              - button "Да" [ref=e1949] [cursor=pointer]
+              - button "Нет" [ref=e1950] [cursor=pointer]
+          - listitem [ref=e1951]:
+            - generic [ref=e1952]: "274"
+            - paragraph [ref=e1954]: Время от времени я испытываю ненависть к членам моей семьи, которых обычно люблю.
+            - group "Ответ на вопрос 274" [ref=e1955]:
+              - button "Да" [ref=e1956] [cursor=pointer]
+              - button "Нет" [ref=e1957] [cursor=pointer]
+          - listitem [ref=e1958]:
+            - generic [ref=e1959]: "275"
+            - paragraph [ref=e1961]: Бывали случаи, когда я делал вид, что болен, чтобы избежать чего-нибудь.
+            - group "Ответ на вопрос 275" [ref=e1962]:
+              - button "Да" [ref=e1963] [cursor=pointer]
+              - button "Нет" [ref=e1964] [cursor=pointer]
+          - listitem [ref=e1965]:
+            - generic [ref=e1966]: "276"
+            - paragraph [ref=e1968]: В детстве я принадлежал к компании, где все стояли друг за друга, несмотря ни на что.
+            - group "Ответ на вопрос 276" [ref=e1969]:
+              - button "Да" [ref=e1970] [cursor=pointer]
+              - button "Нет" [ref=e1971] [cursor=pointer]
+          - listitem [ref=e1972]:
+            - generic [ref=e1973]: "277"
+            - paragraph [ref=e1975]: У меня бывают периоды, во время которых я необычно весел без особой причины.
+            - group "Ответ на вопрос 277" [ref=e1976]:
+              - button "Да" [ref=e1977] [cursor=pointer]
+              - button "Нет" [ref=e1978] [cursor=pointer]
+          - listitem [ref=e1979]:
+            - generic [ref=e1980]: "278"
+            - paragraph [ref=e1982]: Я часто упускаю разные возможности, потому что не в состоянии вовремя принять решение.
+            - group "Ответ на вопрос 278" [ref=e1983]:
+              - button "Да" [ref=e1984] [cursor=pointer]
+              - button "Нет" [ref=e1985] [cursor=pointer]
+          - listitem [ref=e1986]:
+            - generic [ref=e1987]: "279"
+            - paragraph [ref=e1989]: Иногда у меня пропадает или изменяется голос, даже если я в это время не простужен.
+            - group "Ответ на вопрос 279" [ref=e1990]:
+              - button "Да" [ref=e1991] [cursor=pointer]
+              - button "Нет" [ref=e1992] [cursor=pointer]
+          - listitem [ref=e1993]:
+            - generic [ref=e1994]: "280"
+            - paragraph [ref=e1996]: Мне безразлично, что думают обо мне другие.
+            - group "Ответ на вопрос 280" [ref=e1997]:
+              - button "Да" [ref=e1998] [cursor=pointer]
+              - button "Нет" [ref=e1999] [cursor=pointer]
+          - listitem [ref=e2000]:
+            - generic [ref=e2001]: "281"
+            - paragraph [ref=e2003]: Иногда мне очень хотелось навсегда уйти из дома.
+            - group "Ответ на вопрос 281" [ref=e2004]:
+              - button "Да" [ref=e2005] [cursor=pointer]
+              - button "Нет" [ref=e2006] [cursor=pointer]
+          - listitem [ref=e2007]:
+            - generic [ref=e2008]: "282"
+            - paragraph [ref=e2010]: Я люблю, чтобы окружающие знали мою точку зрения.
+            - group "Ответ на вопрос 282" [ref=e2011]:
+              - button "Да" [ref=e2012] [cursor=pointer]
+              - button "Нет" [ref=e2013] [cursor=pointer]
+          - listitem [ref=e2014]:
+            - generic [ref=e2015]: "283"
+            - paragraph [ref=e2017]: Меня беспокоят мысли о моем материальном и служебном положении.
+            - group "Ответ на вопрос 283" [ref=e2018]:
+              - button "Да" [ref=e2019] [cursor=pointer]
+              - button "Нет" [ref=e2020] [cursor=pointer]
+          - listitem [ref=e2021]:
+            - generic [ref=e2022]: "284"
+            - paragraph [ref=e2024]: Мое физическое здоровье не хуже, чем у большинства моих знакомых.
+            - group "Ответ на вопрос 284" [ref=e2025]:
+              - button "Да" [ref=e2026] [cursor=pointer]
+              - button "Нет" [ref=e2027] [cursor=pointer]
+          - listitem [ref=e2028]:
+            - generic [ref=e2029]: "285"
+            - paragraph [ref=e2031]: У меня устают глаза от долгого чтения.
+            - group "Ответ на вопрос 285" [ref=e2032]:
+              - button "Да" [ref=e2033] [cursor=pointer]
+              - button "Нет" [ref=e2034] [cursor=pointer]
+          - listitem [ref=e2035]:
+            - generic [ref=e2036]: "286"
+            - paragraph [ref=e2038]: Меня почти всегда беспокоит ощущение чего-то постороннего в носу или голове.
+            - group "Ответ на вопрос 286" [ref=e2039]:
+              - button "Да" [ref=e2040] [cursor=pointer]
+              - button "Нет" [ref=e2041] [cursor=pointer]
+          - listitem [ref=e2042]:
+            - generic [ref=e2043]: "287"
+            - paragraph [ref=e2045]: Почти каждый месяц я хожу в театр.
+            - group "Ответ на вопрос 287" [ref=e2046]:
+              - button "Да" [ref=e2047] [cursor=pointer]
+              - button "Нет" [ref=e2048] [cursor=pointer]
+          - listitem [ref=e2049]:
+            - generic [ref=e2050]: "288"
+            - paragraph [ref=e2052]: Я редко беспокоюсь о своем здоровье.
+            - group "Ответ на вопрос 288" [ref=e2053]:
+              - button "Да" [ref=e2054] [cursor=pointer]
+              - button "Нет" [ref=e2055] [cursor=pointer]
+          - listitem [ref=e2056]:
+            - generic [ref=e2057]: "289"
+            - paragraph [ref=e2059]: Я часто потею, даже в прохладную погоду.
+            - group "Ответ на вопрос 289" [ref=e2060]:
+              - button "Да" [ref=e2061] [cursor=pointer]
+              - button "Нет" [ref=e2062] [cursor=pointer]
+          - listitem [ref=e2063]:
+            - generic [ref=e2064]: "290"
+            - paragraph [ref=e2066]: Иногда ни с того, ни с сего мне в голову приходят какие-нибудь нехорошие слова, часто ругательства, от которых я не могу избавиться.
+            - group "Ответ на вопрос 290" [ref=e2067]:
+              - button "Да" [ref=e2068] [cursor=pointer]
+              - button "Нет" [ref=e2069] [cursor=pointer]
+          - listitem [ref=e2070]:
+            - generic [ref=e2071]: "291"
+            - paragraph [ref=e2073]: Я обидчивее, чем большинство других людей.
+            - group "Ответ на вопрос 291" [ref=e2074]:
+              - button "Да" [ref=e2075] [cursor=pointer]
+              - button "Нет" [ref=e2076] [cursor=pointer]
+          - listitem [ref=e2077]:
+            - generic [ref=e2078]: "292"
+            - paragraph [ref=e2080]: Мне достаточно того внимания и участия, которое мне уделяется.
+            - group "Ответ на вопрос 292" [ref=e2081]:
+              - button "Да" [ref=e2082] [cursor=pointer]
+              - button "Нет" [ref=e2083] [cursor=pointer]
+          - listitem [ref=e2084]:
+            - generic [ref=e2085]: "293"
+            - paragraph [ref=e2087]: В детстве и юности я любил своего отца.
+            - group "Ответ на вопрос 293" [ref=e2088]:
+              - button "Да" [ref=e2089] [cursor=pointer]
+              - button "Нет" [ref=e2090] [cursor=pointer]
+          - listitem [ref=e2091]:
+            - generic [ref=e2092]: "294"
+            - paragraph [ref=e2094]: Я легко могу заставить человека бояться меня и иногда делаю это ради собственного удовольствия.
+            - group "Ответ на вопрос 294" [ref=e2095]:
+              - button "Да" [ref=e2096] [cursor=pointer]
+              - button "Нет" [ref=e2097] [cursor=pointer]
+          - listitem [ref=e2098]:
+            - generic [ref=e2099]: "295"
+            - paragraph [ref=e2101]: Есть люди, которые пытаются украсть мои идеи и мысли.
+            - group "Ответ на вопрос 295" [ref=e2102]:
+              - button "Да" [ref=e2103] [cursor=pointer]
+              - button "Нет" [ref=e2104] [cursor=pointer]
+          - listitem [ref=e2105]:
+            - generic [ref=e2106]: "296"
+            - paragraph [ref=e2108]: Я не боюсь иметь дело с деньгами.
+            - group "Ответ на вопрос 296" [ref=e2109]:
+              - button "Да" [ref=e2110] [cursor=pointer]
+              - button "Нет" [ref=e2111] [cursor=pointer]
+          - listitem [ref=e2112]:
+            - generic [ref=e2113]: "297"
+            - paragraph [ref=e2115]: Кто-то пытался воздействовать на мое мышление.
+            - group "Ответ на вопрос 297" [ref=e2116]:
+              - button "Да" [ref=e2117] [cursor=pointer]
+              - button "Нет" [ref=e2118] [cursor=pointer]
+          - listitem [ref=e2119]:
+            - generic [ref=e2120]: "298"
+            - paragraph [ref=e2122]: Мое настроение не бывает подолгу плохим; почти всегда что-нибудь интересное или веселое улучшает его.
+            - group "Ответ на вопрос 298" [ref=e2123]:
+              - button "Да" [ref=e2124] [cursor=pointer]
+              - button "Нет" [ref=e2125] [cursor=pointer]
+          - listitem [ref=e2126]:
+            - generic [ref=e2127]: "299"
+            - paragraph [ref=e2129]: Когда мне скучно, я стараюсь устроить что-нибудь веселое.
+            - group "Ответ на вопрос 299" [ref=e2130]:
+              - button "Да" [ref=e2131] [cursor=pointer]
+              - button "Нет" [ref=e2132] [cursor=pointer]
+          - listitem [ref=e2133]:
+            - generic [ref=e2134]: "300"
+            - paragraph [ref=e2136]: Я не каждый день прочитываю всю газету.
+            - group "Ответ на вопрос 300" [ref=e2137]:
+              - button "Да" [ref=e2138] [cursor=pointer]
+              - button "Нет" [ref=e2139] [cursor=pointer]
+          - listitem [ref=e2140]:
+            - generic [ref=e2141]: "301"
+            - paragraph [ref=e2143]: Я люблю поэзию.
+            - group "Ответ на вопрос 301" [ref=e2144]:
+              - button "Да" [ref=e2145] [cursor=pointer]
+              - button "Нет" [ref=e2146] [cursor=pointer]
+          - listitem [ref=e2147]:
+            - generic [ref=e2148]: "302"
+            - paragraph [ref=e2150]: Мне часто хотелось быть женщиной.
+            - group "Ответ на вопрос 302" [ref=e2151]:
+              - button "Да" [ref=e2152] [cursor=pointer]
+              - button "Нет" [ref=e2153] [cursor=pointer]
+          - listitem [ref=e2154]:
+            - generic [ref=e2155]: "303"
+            - paragraph [ref=e2157]: Мне хотелось бы быть певцом.
+            - group "Ответ на вопрос 303" [ref=e2158]:
+              - button "Да" [ref=e2159] [cursor=pointer]
+              - button "Нет" [ref=e2160] [cursor=pointer]
+          - listitem [ref=e2161]:
+            - generic [ref=e2162]: "304"
+            - paragraph [ref=e2164]: Мои руки стали неловкими.
+            - group "Ответ на вопрос 304" [ref=e2165]:
+              - button "Да" [ref=e2166] [cursor=pointer]
+              - button "Нет" [ref=e2167] [cursor=pointer]
+          - listitem [ref=e2168]:
+            - generic [ref=e2169]: "305"
+            - paragraph [ref=e2171]: Иногда мне бывает трудно мочиться или, наоборот, сдерживать позывы.
+            - group "Ответ на вопрос 305" [ref=e2172]:
+              - button "Да" [ref=e2173] [cursor=pointer]
+              - button "Нет" [ref=e2174] [cursor=pointer]
+          - listitem [ref=e2175]:
+            - generic [ref=e2176]: "306"
+            - paragraph [ref=e2178]: Я охотно провел бы свой отпуск в доме отдыха или в коллективном туристическом походе.
+            - group "Ответ на вопрос 306" [ref=e2179]:
+              - button "Да" [ref=e2180] [cursor=pointer]
+              - button "Нет" [ref=e2181] [cursor=pointer]
+          - listitem [ref=e2182]:
+            - generic [ref=e2183]: "307"
+            - paragraph [ref=e2185]: Меня легко переспорить.
+            - group "Ответ на вопрос 307" [ref=e2186]:
+              - button "Да" [ref=e2187] [cursor=pointer]
+              - button "Нет" [ref=e2188] [cursor=pointer]
+          - listitem [ref=e2189]:
+            - generic [ref=e2190]: "308"
+            - paragraph [ref=e2192]: Часто у меня звенит или шумит в ушах.
+            - group "Ответ на вопрос 308" [ref=e2193]:
+              - button "Да" [ref=e2194] [cursor=pointer]
+              - button "Нет" [ref=e2195] [cursor=pointer]
+          - listitem [ref=e2196]:
+            - generic [ref=e2197]: "309"
+            - paragraph [ref=e2199]: Знакомиться с людьми мне труднее, чем другим.
+            - group "Ответ на вопрос 309" [ref=e2200]:
+              - button "Да" [ref=e2201] [cursor=pointer]
+              - button "Нет" [ref=e2202] [cursor=pointer]
+          - listitem [ref=e2203]:
+            - generic [ref=e2204]: "310"
+            - paragraph [ref=e2206]: Я против того, чтобы подавать милостыню.
+            - group "Ответ на вопрос 310" [ref=e2207]:
+              - button "Да" [ref=e2208] [cursor=pointer]
+              - button "Нет" [ref=e2209] [cursor=pointer]
+          - listitem [ref=e2210]:
+            - generic [ref=e2211]: "311"
+            - paragraph [ref=e2213]: В жизни у меня были неприятности из-за поведения, связанного с вопросами пола.
+            - group "Ответ на вопрос 311" [ref=e2214]:
+              - button "Да" [ref=e2215] [cursor=pointer]
+              - button "Нет" [ref=e2216] [cursor=pointer]
+          - listitem [ref=e2217]:
+            - generic [ref=e2218]: "312"
+            - paragraph [ref=e2220]: Мне часто приходилось встречать людей, которые считались специалистами, а на самом деле знали не больше моего.
+            - group "Ответ на вопрос 312" [ref=e2221]:
+              - button "Да" [ref=e2222] [cursor=pointer]
+              - button "Нет" [ref=e2223] [cursor=pointer]
+          - listitem [ref=e2224]:
+            - generic [ref=e2225]: "313"
+            - paragraph [ref=e2227]: Я очень раздражаюсь, если ко мне обращаются за советом или еще как-нибудь мешают мне, когда я занят важной работой.
+            - group "Ответ на вопрос 313" [ref=e2228]:
+              - button "Да" [ref=e2229] [cursor=pointer]
+              - button "Нет" [ref=e2230] [cursor=pointer]
+          - listitem [ref=e2231]:
+            - generic [ref=e2232]: "314"
+            - paragraph [ref=e2234]: Я очень легко устаю.
+            - group "Ответ на вопрос 314" [ref=e2235]:
+              - button "Да" [ref=e2236] [cursor=pointer]
+              - button "Нет" [ref=e2237] [cursor=pointer]
+          - listitem [ref=e2238]:
+            - generic [ref=e2239]: "315"
+            - paragraph [ref=e2241]: Большую часть времени я чувствую общую слабость.
+            - group "Ответ на вопрос 315" [ref=e2242]:
+              - button "Да" [ref=e2243] [cursor=pointer]
+              - button "Нет" [ref=e2244] [cursor=pointer]
+          - listitem [ref=e2245]:
+            - generic [ref=e2246]: "316"
+            - paragraph [ref=e2248]: Когда я притрагиваюсь к темени, то чувствую болезненность.
+            - group "Ответ на вопрос 316" [ref=e2249]:
+              - button "Да" [ref=e2250] [cursor=pointer]
+              - button "Нет" [ref=e2251] [cursor=pointer]
+          - listitem [ref=e2252]:
+            - generic [ref=e2253]: "317"
+            - paragraph [ref=e2255]: У меня никогда не было ни припадков, ни судорог.
+            - group "Ответ на вопрос 317" [ref=e2256]:
+              - button "Да" [ref=e2257] [cursor=pointer]
+              - button "Нет" [ref=e2258] [cursor=pointer]
+          - listitem [ref=e2259]:
+            - generic [ref=e2260]: "318"
+            - paragraph [ref=e2262]: По сравнению с большинством людей я достаточно способен и сообразителен.
+            - group "Ответ на вопрос 318" [ref=e2263]:
+              - button "Да" [ref=e2264] [cursor=pointer]
+              - button "Нет" [ref=e2265] [cursor=pointer]
+          - listitem [ref=e2266]:
+            - generic [ref=e2267]: "319"
+            - paragraph [ref=e2269]: Иногда я не уступаю людям не потому, что дело действительно важное, а просто из принципа.
+            - group "Ответ на вопрос 319" [ref=e2270]:
+              - button "Да" [ref=e2271] [cursor=pointer]
+              - button "Нет" [ref=e2272] [cursor=pointer]
+          - listitem [ref=e2273]:
+            - generic [ref=e2274]: "320"
+            - paragraph [ref=e2276]: Часто я перехожу на другую сторону улицы, чтобы не встретиться с кем-нибудь из знакомых.
+            - group "Ответ на вопрос 320" [ref=e2277]:
+              - button "Да" [ref=e2278] [cursor=pointer]
+              - button "Нет" [ref=e2279] [cursor=pointer]
+          - listitem [ref=e2280]:
+            - generic [ref=e2281]: "321"
+            - paragraph [ref=e2283]: Иногда мне приятно причинять боль или неприятности людям, которых я люблю.
+            - group "Ответ на вопрос 321" [ref=e2284]:
+              - button "Да" [ref=e2285] [cursor=pointer]
+              - button "Нет" [ref=e2286] [cursor=pointer]
+          - listitem [ref=e2287]:
+            - generic [ref=e2288]: "322"
+            - paragraph [ref=e2290]: У меня никогда не было параличей или необычной слабости в руках и ногах.
+            - group "Ответ на вопрос 322" [ref=e2291]:
+              - button "Да" [ref=e2292] [cursor=pointer]
+              - button "Нет" [ref=e2293] [cursor=pointer]
+          - listitem [ref=e2294]:
+            - generic [ref=e2295]: "323"
+            - paragraph [ref=e2297]: Я считаю, что мой отец хороший человек.
+            - group "Ответ на вопрос 323" [ref=e2298]:
+              - button "Да" [ref=e2299] [cursor=pointer]
+              - button "Нет" [ref=e2300] [cursor=pointer]
+          - listitem [ref=e2301]:
+            - generic [ref=e2302]: "324"
+            - paragraph [ref=e2304]: Я считаю, что совершал поступки, которые нельзя простить.
+            - group "Ответ на вопрос 324" [ref=e2305]:
+              - button "Да" [ref=e2306] [cursor=pointer]
+              - button "Нет" [ref=e2307] [cursor=pointer]
+          - listitem [ref=e2308]:
+            - generic [ref=e2309]: "325"
+            - paragraph [ref=e2311]: Раз в месяц (или чаще) у меня бывает понос.
+            - group "Ответ на вопрос 325" [ref=e2312]:
+              - button "Да" [ref=e2313] [cursor=pointer]
+              - button "Нет" [ref=e2314] [cursor=pointer]
+          - listitem [ref=e2315]:
+            - generic [ref=e2316]: "326"
+            - paragraph [ref=e2318]: Я замечаю, что слух у меня хуже, чем у большинства людей.
+            - group "Ответ на вопрос 326" [ref=e2319]:
+              - button "Да" [ref=e2320] [cursor=pointer]
+              - button "Нет" [ref=e2321] [cursor=pointer]
+          - listitem [ref=e2322]:
+            - generic [ref=e2323]: "327"
+            - paragraph [ref=e2325]: Моим мышлением кто-то управляет.
+            - group "Ответ на вопрос 327" [ref=e2326]:
+              - button "Да" [ref=e2327] [cursor=pointer]
+              - button "Нет" [ref=e2328] [cursor=pointer]
+          - listitem [ref=e2329]:
+            - generic [ref=e2330]: "328"
+            - paragraph [ref=e2332]: Когда несколько человек попадают в неприятную историю, им лучше условиться, что потом говорить.
+            - group "Ответ на вопрос 328" [ref=e2333]:
+              - button "Да" [ref=e2334] [cursor=pointer]
+              - button "Нет" [ref=e2335] [cursor=pointer]
+          - listitem [ref=e2336]:
+            - generic [ref=e2337]: "329"
+            - paragraph [ref=e2339]: У меня почти всё время пересыхает во рту.
+            - group "Ответ на вопрос 329" [ref=e2340]:
+              - button "Да" [ref=e2341] [cursor=pointer]
+              - button "Нет" [ref=e2342] [cursor=pointer]
+          - listitem [ref=e2343]:
+            - generic [ref=e2344]: "330"
+            - paragraph [ref=e2346]: Иногда я откладываю на завтра то, что должен был сделать сегодня.
+            - group "Ответ на вопрос 330" [ref=e2347]:
+              - button "Да" [ref=e2348] [cursor=pointer]
+              - button "Нет" [ref=e2349] [cursor=pointer]
+          - listitem [ref=e2350]:
+            - generic [ref=e2351]: "331"
+            - paragraph [ref=e2353]: Если бы я был журналистом, то предпочел бы писать о театре.
+            - group "Ответ на вопрос 331" [ref=e2354]:
+              - button "Да" [ref=e2355] [cursor=pointer]
+              - button "Нет" [ref=e2356] [cursor=pointer]
+          - listitem [ref=e2357]:
+            - generic [ref=e2358]: "332"
+            - paragraph [ref=e2360]: Если бы я был художником, то охотно рисовал бы цветы.
+            - group "Ответ на вопрос 332" [ref=e2361]:
+              - button "Да" [ref=e2362] [cursor=pointer]
+              - button "Нет" [ref=e2363] [cursor=pointer]
+          - listitem [ref=e2364]:
+            - generic [ref=e2365]: "333"
+            - paragraph [ref=e2367]: Мне нравится бывать в обществе людей, которые любят подшучивать друг над другом.
+            - group "Ответ на вопрос 333" [ref=e2368]:
+              - button "Да" [ref=e2369] [cursor=pointer]
+              - button "Нет" [ref=e2370] [cursor=pointer]
+          - listitem [ref=e2371]:
+            - generic [ref=e2372]: "334"
+            - paragraph [ref=e2374]: Дурные предчувствия всегда оправдываются.
+            - group "Ответ на вопрос 334" [ref=e2375]:
+              - button "Да" [ref=e2376] [cursor=pointer]
+              - button "Нет" [ref=e2377] [cursor=pointer]
+          - listitem [ref=e2378]:
+            - generic [ref=e2379]: "335"
+            - paragraph [ref=e2381]: Я помню периоды, когда у меня был такой прилив сил, что казалось, можно было обходиться без сна по несколько суток подряд.
+            - group "Ответ на вопрос 335" [ref=e2382]:
+              - button "Да" [ref=e2383] [cursor=pointer]
+              - button "Нет" [ref=e2384] [cursor=pointer]
+          - listitem [ref=e2385]:
+            - generic [ref=e2386]: "336"
+            - paragraph [ref=e2388]: Когда я играю, то предпочитаю играть на что-нибудь.
+            - group "Ответ на вопрос 336" [ref=e2389]:
+              - button "Да" [ref=e2390] [cursor=pointer]
+              - button "Нет" [ref=e2391] [cursor=pointer]
+          - listitem [ref=e2392]:
+            - generic [ref=e2393]: "337"
+            - paragraph [ref=e2395]: Когда я что-нибудь делаю, то всё время невольно отвлекаюсь.
+            - group "Ответ на вопрос 337" [ref=e2396]:
+              - button "Да" [ref=e2397] [cursor=pointer]
+              - button "Нет" [ref=e2398] [cursor=pointer]
+          - listitem [ref=e2399]:
+            - generic [ref=e2400]: "338"
+            - paragraph [ref=e2402]: У меня бывают приступы астмы или крапивницы.
+            - group "Ответ на вопрос 338" [ref=e2403]:
+              - button "Да" [ref=e2404] [cursor=pointer]
+              - button "Нет" [ref=e2405] [cursor=pointer]
+          - listitem [ref=e2406]:
+            - generic [ref=e2407]: "339"
+            - paragraph [ref=e2409]: Бывало, что я подвергал себя опасности из любви к риску.
+            - group "Ответ на вопрос 339" [ref=e2410]:
+              - button "Да" [ref=e2411] [cursor=pointer]
+              - button "Нет" [ref=e2412] [cursor=pointer]
+          - listitem [ref=e2413]:
+            - generic [ref=e2414]: "340"
+            - paragraph [ref=e2416]: Я очень редко ссорюсь с членами своей семьи.
+            - group "Ответ на вопрос 340" [ref=e2417]:
+              - button "Да" [ref=e2418] [cursor=pointer]
+              - button "Нет" [ref=e2419] [cursor=pointer]
+          - listitem [ref=e2420]:
+            - generic [ref=e2421]: "341"
+            - paragraph [ref=e2423]: В детстве я одно время совершал мелкие кражи.
+            - group "Ответ на вопрос 341" [ref=e2424]:
+              - button "Да" [ref=e2425] [cursor=pointer]
+              - button "Нет" [ref=e2426] [cursor=pointer]
+          - listitem [ref=e2427]:
+            - generic [ref=e2428]: "342"
+            - paragraph [ref=e2430]: Мне бывает трудно отложить начатое дело даже ненадолго.
+            - group "Ответ на вопрос 342" [ref=e2431]:
+              - button "Да" [ref=e2432] [cursor=pointer]
+              - button "Нет" [ref=e2433] [cursor=pointer]
+          - listitem [ref=e2434]:
+            - generic [ref=e2435]: "343"
+            - paragraph [ref=e2437]: Если мне делают приятное, то меня обычно интересует, что за этим кроется.
+            - group "Ответ на вопрос 343" [ref=e2438]:
+              - button "Да" [ref=e2439] [cursor=pointer]
+              - button "Нет" [ref=e2440] [cursor=pointer]
+          - listitem [ref=e2441]:
+            - generic [ref=e2442]: "344"
+            - paragraph [ref=e2444]: Часто меня беспокоят боли в сердце или в груди.
+            - group "Ответ на вопрос 344" [ref=e2445]:
+              - button "Да" [ref=e2446] [cursor=pointer]
+              - button "Нет" [ref=e2447] [cursor=pointer]
+          - listitem [ref=e2448]:
+            - generic [ref=e2449]: "345"
+            - paragraph [ref=e2451]: Иногда мне бывало трудно сохранять равновесие во время ходьбы.
+            - group "Ответ на вопрос 345" [ref=e2452]:
+              - button "Да" [ref=e2453] [cursor=pointer]
+              - button "Нет" [ref=e2454] [cursor=pointer]
+          - listitem [ref=e2455]:
+            - generic [ref=e2456]: "346"
+            - paragraph [ref=e2458]: Меня часто беспокоит желудок.
+            - group "Ответ на вопрос 346" [ref=e2459]:
+              - button "Да" [ref=e2460] [cursor=pointer]
+              - button "Нет" [ref=e2461] [cursor=pointer]
+          - listitem [ref=e2462]:
+            - generic [ref=e2463]: "347"
+            - paragraph [ref=e2465]: Я верю, что в будущем люди будут жить намного лучше, чем теперь.
+            - group "Ответ на вопрос 347" [ref=e2466]:
+              - button "Да" [ref=e2467] [cursor=pointer]
+              - button "Нет" [ref=e2468] [cursor=pointer]
+          - listitem [ref=e2469]:
+            - generic [ref=e2470]: "348"
+            - paragraph [ref=e2472]: С памятью у меня всё благополучно.
+            - group "Ответ на вопрос 348" [ref=e2473]:
+              - button "Да" [ref=e2474] [cursor=pointer]
+              - button "Нет" [ref=e2475] [cursor=pointer]
+          - listitem [ref=e2476]:
+            - generic [ref=e2477]: "349"
+            - paragraph [ref=e2479]: Иногда я так настаиваю на чем-нибудь, что люди начинают терять терпение.
+            - group "Ответ на вопрос 349" [ref=e2480]:
+              - button "Да" [ref=e2481] [cursor=pointer]
+              - button "Нет" [ref=e2482] [cursor=pointer]
+          - listitem [ref=e2483]:
+            - generic [ref=e2484]: "350"
+            - paragraph [ref=e2486]: Иногда мне приходят в голову странные, необычные мысли.
+            - group "Ответ на вопрос 350" [ref=e2487]:
+              - button "Да" [ref=e2488] [cursor=pointer]
+              - button "Нет" [ref=e2489] [cursor=pointer]
+          - listitem [ref=e2490]:
+            - generic [ref=e2491]: "351"
+            - paragraph [ref=e2493]: Временами мне бывало приятно, если мне причинял боль, страдания дорогой мне человек.
+            - group "Ответ на вопрос 351" [ref=e2494]:
+              - button "Да" [ref=e2495] [cursor=pointer]
+              - button "Нет" [ref=e2496] [cursor=pointer]
+          - listitem [ref=e2497]:
+            - generic [ref=e2498]: "352"
+            - paragraph [ref=e2500]: Я отказываюсь играть в некоторые игры, потому что у меня это плохо получается.
+            - group "Ответ на вопрос 352" [ref=e2501]:
+              - button "Да" [ref=e2502] [cursor=pointer]
+              - button "Нет" [ref=e2503] [cursor=pointer]
+          - listitem [ref=e2504]:
+            - generic [ref=e2505]: "353"
+            - paragraph [ref=e2507]: У меня бывали периоды, во время которых я что-то делал и потом не мог вспомнить, что именно я делал.
+            - group "Ответ на вопрос 353" [ref=e2508]:
+              - button "Да" [ref=e2509] [cursor=pointer]
+              - button "Нет" [ref=e2510] [cursor=pointer]
+          - listitem [ref=e2511]:
+            - generic [ref=e2512]: "354"
+            - paragraph [ref=e2514]: Бывает, что я громко смеюсь без причины.
+            - group "Ответ на вопрос 354" [ref=e2515]:
+              - button "Да" [ref=e2516] [cursor=pointer]
+              - button "Нет" [ref=e2517] [cursor=pointer]
+          - listitem [ref=e2518]:
+            - generic [ref=e2519]: "355"
+            - paragraph [ref=e2521]: Я верю, что некоторые люди одним прикосновением могут излечить болезнь.
+            - group "Ответ на вопрос 355" [ref=e2522]:
+              - button "Да" [ref=e2523] [cursor=pointer]
+              - button "Нет" [ref=e2524] [cursor=pointer]
+          - listitem [ref=e2525]:
+            - generic [ref=e2526]: "356"
+            - paragraph [ref=e2528]: Почти каждую неделю мне снятся кошмары.
+            - group "Ответ на вопрос 356" [ref=e2529]:
+              - button "Да" [ref=e2530] [cursor=pointer]
+              - button "Нет" [ref=e2531] [cursor=pointer]
+          - listitem [ref=e2532]:
+            - generic [ref=e2533]: "357"
+            - paragraph [ref=e2535]: Меня пытались отравить.
+            - group "Ответ на вопрос 357" [ref=e2536]:
+              - button "Да" [ref=e2537] [cursor=pointer]
+              - button "Нет" [ref=e2538] [cursor=pointer]
+          - listitem [ref=e2539]:
+            - generic [ref=e2540]: "358"
+            - paragraph [ref=e2542]: В половом отношении женщины должны быть так же свободны, как и мужчины.
+            - group "Ответ на вопрос 358" [ref=e2543]:
+              - button "Да" [ref=e2544] [cursor=pointer]
+              - button "Нет" [ref=e2545] [cursor=pointer]
+          - listitem [ref=e2546]:
+            - generic [ref=e2547]: "359"
+            - paragraph [ref=e2549]: Толкование снов может помочь принимать правильные решения.
+            - group "Ответ на вопрос 359" [ref=e2550]:
+              - button "Да" [ref=e2551] [cursor=pointer]
+              - button "Нет" [ref=e2552] [cursor=pointer]
+          - listitem [ref=e2553]:
+            - generic [ref=e2554]: "360"
+            - paragraph [ref=e2556]: В игре я предпочитаю выигрывать.
+            - group "Ответ на вопрос 360" [ref=e2557]:
+              - button "Да" [ref=e2558] [cursor=pointer]
+              - button "Нет" [ref=e2559] [cursor=pointer]
+          - listitem [ref=e2560]:
+            - generic [ref=e2561]: "361"
+            - paragraph [ref=e2563]: Мне хотелось бы быть журналистом.
+            - group "Ответ на вопрос 361" [ref=e2564]:
+              - button "Да" [ref=e2565] [cursor=pointer]
+              - button "Нет" [ref=e2566] [cursor=pointer]
+          - listitem [ref=e2567]:
+            - generic [ref=e2568]: "362"
+            - paragraph [ref=e2570]: Я охотно читаю книги о любви.
+            - group "Ответ на вопрос 362" [ref=e2571]:
+              - button "Да" [ref=e2572] [cursor=pointer]
+              - button "Нет" [ref=e2573] [cursor=pointer]
+          - listitem [ref=e2574]:
+            - generic [ref=e2575]: "363"
+            - paragraph [ref=e2577]: Я люблю ходить в гости или в другие места, где бывает шумно и весело.
+            - group "Ответ на вопрос 363" [ref=e2578]:
+              - button "Да" [ref=e2579] [cursor=pointer]
+              - button "Нет" [ref=e2580] [cursor=pointer]
+          - listitem [ref=e2581]:
+            - generic [ref=e2582]: "364"
+            - paragraph [ref=e2584]: Мне часто приходится отстаивать что-нибудь, что я считаю правильным.
+            - group "Ответ на вопрос 364" [ref=e2585]:
+              - button "Да" [ref=e2586] [cursor=pointer]
+              - button "Нет" [ref=e2587] [cursor=pointer]
+          - listitem [ref=e2588]:
+            - generic [ref=e2589]: "365"
+            - paragraph [ref=e2591]: Я очень часто не в курсе дел и интересов тех людей, которые меня окружают.
+            - group "Ответ на вопрос 365" [ref=e2592]:
+              - button "Да" [ref=e2593] [cursor=pointer]
+              - button "Нет" [ref=e2594] [cursor=pointer]
+          - listitem [ref=e2595]:
+            - generic [ref=e2596]: "366"
+            - paragraph [ref=e2598]: Если дело не клеится, мне тут же хочется бросить его.
+            - group "Ответ на вопрос 366" [ref=e2599]:
+              - button "Да" [ref=e2600] [cursor=pointer]
+              - button "Нет" [ref=e2601] [cursor=pointer]
+          - listitem [ref=e2602]:
+            - generic [ref=e2603]: "367"
+            - paragraph [ref=e2605]: Большинство людей довольны своей жизнью более чем я.
+            - group "Ответ на вопрос 367" [ref=e2606]:
+              - button "Да" [ref=e2607] [cursor=pointer]
+              - button "Нет" [ref=e2608] [cursor=pointer]
+          - listitem [ref=e2609]:
+            - generic [ref=e2610]: "368"
+            - paragraph [ref=e2612]: Я легко схожусь с людьми и хорошо себя чувствую в обществе.
+            - group "Ответ на вопрос 368" [ref=e2613]:
+              - button "Да" [ref=e2614] [cursor=pointer]
+              - button "Нет" [ref=e2615] [cursor=pointer]
+          - listitem [ref=e2616]:
+            - generic [ref=e2617]: "369"
+            - paragraph [ref=e2619]: Я недоволен тем, как сложилась моя жизнь.
+            - group "Ответ на вопрос 369" [ref=e2620]:
+              - button "Да" [ref=e2621] [cursor=pointer]
+              - button "Нет" [ref=e2622] [cursor=pointer]
+          - listitem [ref=e2623]:
+            - generic [ref=e2624]: "370"
+            - paragraph [ref=e2626]: Обычно я удовлетворен своей судьбой.
+            - group "Ответ на вопрос 370" [ref=e2627]:
+              - button "Да" [ref=e2628] [cursor=pointer]
+              - button "Нет" [ref=e2629] [cursor=pointer]
+          - listitem [ref=e2630]:
+            - generic [ref=e2631]: "371"
+            - paragraph [ref=e2633]: У меня такое впечатление, что меня никто не понимает.
+            - group "Ответ на вопрос 371" [ref=e2634]:
+              - button "Да" [ref=e2635] [cursor=pointer]
+              - button "Нет" [ref=e2636] [cursor=pointer]
+          - listitem [ref=e2637]:
+            - generic [ref=e2638]: "372"
+            - paragraph [ref=e2640]: У меня бывает чувство, что трудностей так много, что преодолеть их невозможно.
+            - group "Ответ на вопрос 372" [ref=e2641]:
+              - button "Да" [ref=e2642] [cursor=pointer]
+              - button "Нет" [ref=e2643] [cursor=pointer]
+          - listitem [ref=e2644]:
+            - generic [ref=e2645]: "373"
+            - paragraph [ref=e2647]: У меня почти всегда болит голова.
+            - group "Ответ на вопрос 373" [ref=e2648]:
+              - button "Да" [ref=e2649] [cursor=pointer]
+              - button "Нет" [ref=e2650] [cursor=pointer]
+          - listitem [ref=e2651]:
+            - generic [ref=e2652]: "374"
+            - paragraph [ref=e2654]: У меня редко болит голова.
+            - group "Ответ на вопрос 374" [ref=e2655]:
+              - button "Да" [ref=e2656] [cursor=pointer]
+              - button "Нет" [ref=e2657] [cursor=pointer]
+          - listitem [ref=e2658]:
+            - generic [ref=e2659]: "375"
+            - paragraph [ref=e2661]: Часто у меня бывают подергивания в мышцах.
+            - group "Ответ на вопрос 375" [ref=e2662]:
+              - button "Да" [ref=e2663] [cursor=pointer]
+              - button "Нет" [ref=e2664] [cursor=pointer]
+          - listitem [ref=e2665]:
+            - generic [ref=e2666]: "376"
+            - paragraph [ref=e2668]: Несколько раз в неделю меня беспокоит изжога.
+            - group "Ответ на вопрос 376" [ref=e2669]:
+              - button "Да" [ref=e2670] [cursor=pointer]
+              - button "Нет" [ref=e2671] [cursor=pointer]
+          - listitem [ref=e2672]:
+            - generic [ref=e2673]: "377"
+            - paragraph [ref=e2675]: В хорошую погоду настроение у меня обычно улучшается.
+            - group "Ответ на вопрос 377" [ref=e2676]:
+              - button "Да" [ref=e2677] [cursor=pointer]
+              - button "Нет" [pressed] [ref=e2678] [cursor=pointer]
+            - generic [ref=e2679]:
+              - generic [ref=e2680]: "После ответа «Нет»:"
+              - generic [ref=e2681]:
+                - generic [ref=e2682]: "2: Депрессия"
+                - generic [ref=e2683]: "Т-балл: 1 → 3"
+        - region [ref=e2684]:
+          - heading "Регистрационный лист" [level=2] [ref=e2685]
+          - generic [ref=e2687]:
+            - button "1" [ref=e2688] [cursor=pointer]
+            - button "2" [ref=e2690] [cursor=pointer]
+            - button "3" [ref=e2692] [cursor=pointer]
+            - button "4" [ref=e2694] [cursor=pointer]
+            - button "5" [ref=e2696] [cursor=pointer]
+            - button "6" [ref=e2698] [cursor=pointer]
+            - button "7" [ref=e2700] [cursor=pointer]
+            - button "8" [ref=e2702] [cursor=pointer]
+            - button "9" [ref=e2704] [cursor=pointer]
+            - button "10" [ref=e2706] [cursor=pointer]
+            - button "11" [ref=e2708] [cursor=pointer]
+            - button "12" [ref=e2710] [cursor=pointer]
+            - button "13" [ref=e2712] [cursor=pointer]
+            - button "14" [ref=e2714] [cursor=pointer]
+            - button "15" [ref=e2716] [cursor=pointer]
+            - button "16" [ref=e2718] [cursor=pointer]
+            - button "17" [ref=e2720] [cursor=pointer]
+            - button "18" [ref=e2722] [cursor=pointer]
+            - button "19" [ref=e2724] [cursor=pointer]
+            - button "20" [ref=e2726] [cursor=pointer]
+            - button "21" [ref=e2728] [cursor=pointer]
+            - button "22" [ref=e2730] [cursor=pointer]
+            - button "23" [ref=e2732] [cursor=pointer]
+            - button "24" [ref=e2734] [cursor=pointer]
+            - button "25" [ref=e2736] [cursor=pointer]
+            - button "26" [ref=e2738] [cursor=pointer]
+            - button "27" [ref=e2740] [cursor=pointer]
+            - button "28" [ref=e2742] [cursor=pointer]
+            - button "29" [ref=e2744] [cursor=pointer]
+            - button "30" [ref=e2746] [cursor=pointer]
+            - button "31" [ref=e2748] [cursor=pointer]
+            - button "32" [ref=e2750] [cursor=pointer]
+            - button "33" [ref=e2752] [cursor=pointer]
+            - button "34" [ref=e2754] [cursor=pointer]
+            - button "35" [ref=e2756] [cursor=pointer]
+            - button "36" [ref=e2758] [cursor=pointer]
+            - button "37" [ref=e2760] [cursor=pointer]
+            - button "38" [ref=e2762] [cursor=pointer]
+            - button "39" [ref=e2764] [cursor=pointer]
+            - button "40" [ref=e2766] [cursor=pointer]
+            - button "41" [ref=e2768] [cursor=pointer]
+            - button "42" [ref=e2770] [cursor=pointer]
+            - button "43" [ref=e2772] [cursor=pointer]
+            - button "44" [ref=e2774] [cursor=pointer]
+            - button "45" [ref=e2776] [cursor=pointer]
+            - button "46" [ref=e2778] [cursor=pointer]
+            - button "47" [ref=e2780] [cursor=pointer]
+            - button "48" [ref=e2782] [cursor=pointer]
+            - button "49" [ref=e2784] [cursor=pointer]
+            - button "50" [ref=e2786] [cursor=pointer]
+            - button "51" [ref=e2788] [cursor=pointer]
+            - button "52" [ref=e2790] [cursor=pointer]
+            - button "53" [ref=e2792] [cursor=pointer]
+            - button "54" [ref=e2794] [cursor=pointer]
+            - button "55" [ref=e2796] [cursor=pointer]
+            - button "56" [ref=e2798] [cursor=pointer]
+            - button "57" [ref=e2800] [cursor=pointer]
+            - button "58" [ref=e2802] [cursor=pointer]
+            - button "59" [ref=e2804] [cursor=pointer]
+            - button "60" [ref=e2806] [cursor=pointer]
+            - button "61" [ref=e2808] [cursor=pointer]
+            - button "62" [ref=e2810] [cursor=pointer]
+            - button "63" [ref=e2812] [cursor=pointer]
+            - button "64" [ref=e2814] [cursor=pointer]
+            - button "65" [ref=e2816] [cursor=pointer]
+            - button "66" [ref=e2818] [cursor=pointer]
+            - button "67" [ref=e2820] [cursor=pointer]
+            - button "68" [ref=e2822] [cursor=pointer]
+            - button "69" [ref=e2824] [cursor=pointer]
+            - button "70" [ref=e2826] [cursor=pointer]
+            - button "71" [ref=e2828] [cursor=pointer]
+            - button "72" [ref=e2830] [cursor=pointer]
+            - button "73" [ref=e2832] [cursor=pointer]
+            - button "74" [ref=e2834] [cursor=pointer]
+            - button "75" [ref=e2836] [cursor=pointer]
+            - button "76" [ref=e2838] [cursor=pointer]
+            - button "77" [ref=e2840] [cursor=pointer]
+            - button "78" [ref=e2842] [cursor=pointer]
+            - button "79" [ref=e2844] [cursor=pointer]
+            - button "80" [ref=e2846] [cursor=pointer]
+            - button "81" [ref=e2848] [cursor=pointer]
+            - button "82" [ref=e2850] [cursor=pointer]
+            - button "83" [ref=e2852] [cursor=pointer]
+            - button "84" [ref=e2854] [cursor=pointer]
+            - button "85" [ref=e2856] [cursor=pointer]
+            - button "86" [ref=e2858] [cursor=pointer]
+            - button "87" [ref=e2860] [cursor=pointer]
+            - button "88" [ref=e2862] [cursor=pointer]
+            - button "89" [ref=e2864] [cursor=pointer]
+            - button "90" [ref=e2866] [cursor=pointer]
+            - button "91" [ref=e2868] [cursor=pointer]
+            - button "92" [ref=e2870] [cursor=pointer]
+            - button "93" [ref=e2872] [cursor=pointer]
+            - button "94" [ref=e2874] [cursor=pointer]
+            - button "95" [ref=e2876] [cursor=pointer]
+            - button "96" [ref=e2878] [cursor=pointer]
+            - button "97" [ref=e2880] [cursor=pointer]
+            - button "98" [ref=e2882] [cursor=pointer]
+            - button "99" [ref=e2884] [cursor=pointer]
+            - button "100" [ref=e2886] [cursor=pointer]
+            - button "101" [ref=e2888] [cursor=pointer]
+            - button "102" [ref=e2890] [cursor=pointer]
+            - button "103" [ref=e2892] [cursor=pointer]
+            - button "104" [ref=e2894] [cursor=pointer]
+            - button "105" [ref=e2896] [cursor=pointer]
+            - button "106" [ref=e2898] [cursor=pointer]
+            - button "107" [ref=e2900] [cursor=pointer]
+            - button "108" [ref=e2902] [cursor=pointer]
+            - button "109" [ref=e2904] [cursor=pointer]
+            - button "110" [ref=e2906] [cursor=pointer]
+            - button "111" [ref=e2908] [cursor=pointer]
+            - button "112" [ref=e2910] [cursor=pointer]
+            - button "113" [ref=e2912] [cursor=pointer]
+            - button "114" [ref=e2914] [cursor=pointer]
+            - button "115" [ref=e2916] [cursor=pointer]
+            - button "116" [ref=e2918] [cursor=pointer]
+            - button "117" [ref=e2920] [cursor=pointer]
+            - button "118" [ref=e2922] [cursor=pointer]
+            - button "119" [ref=e2924] [cursor=pointer]
+            - button "120" [ref=e2926] [cursor=pointer]
+            - button "121" [ref=e2928] [cursor=pointer]
+            - button "122" [ref=e2930] [cursor=pointer]
+            - button "123" [ref=e2932] [cursor=pointer]
+            - button "124" [ref=e2934] [cursor=pointer]
+            - button "125" [ref=e2936] [cursor=pointer]
+            - button "126" [ref=e2938] [cursor=pointer]
+            - button "127" [ref=e2940] [cursor=pointer]
+            - button "128" [ref=e2942] [cursor=pointer]
+            - button "129" [ref=e2944] [cursor=pointer]
+            - button "130" [ref=e2946] [cursor=pointer]
+            - button "131" [ref=e2948] [cursor=pointer]
+            - button "132" [ref=e2950] [cursor=pointer]
+            - button "133" [ref=e2952] [cursor=pointer]
+            - button "134" [ref=e2954] [cursor=pointer]
+            - button "135" [ref=e2956] [cursor=pointer]
+            - button "136" [ref=e2958] [cursor=pointer]
+            - button "137" [ref=e2960] [cursor=pointer]
+            - button "138" [ref=e2962] [cursor=pointer]
+            - button "139" [ref=e2964] [cursor=pointer]
+            - button "140" [ref=e2966] [cursor=pointer]
+            - button "141" [ref=e2968] [cursor=pointer]
+            - button "142" [ref=e2970] [cursor=pointer]
+            - button "143" [ref=e2972] [cursor=pointer]
+            - button "144" [ref=e2974] [cursor=pointer]
+            - button "145" [ref=e2976] [cursor=pointer]
+            - button "146" [ref=e2978] [cursor=pointer]
+            - button "147" [ref=e2980] [cursor=pointer]
+            - button "148" [ref=e2982] [cursor=pointer]
+            - button "149" [ref=e2984] [cursor=pointer]
+            - button "150" [ref=e2986] [cursor=pointer]
+            - button "151" [ref=e2988] [cursor=pointer]
+            - button "152" [ref=e2990] [cursor=pointer]
+            - button "153" [ref=e2992] [cursor=pointer]
+            - button "154" [ref=e2994] [cursor=pointer]
+            - button "155" [ref=e2996] [cursor=pointer]
+            - button "156" [ref=e2998] [cursor=pointer]
+            - button "157" [ref=e3000] [cursor=pointer]
+            - button "158" [ref=e3002] [cursor=pointer]
+            - button "159" [ref=e3004] [cursor=pointer]
+            - button "160" [ref=e3006] [cursor=pointer]
+            - button "161" [ref=e3008] [cursor=pointer]
+            - button "162" [ref=e3010] [cursor=pointer]
+            - button "163" [ref=e3012] [cursor=pointer]
+            - button "164" [ref=e3014] [cursor=pointer]
+            - button "165" [ref=e3016] [cursor=pointer]
+            - button "166" [ref=e3018] [cursor=pointer]
+            - button "167" [ref=e3020] [cursor=pointer]
+            - button "168" [ref=e3022] [cursor=pointer]
+            - button "169" [ref=e3024] [cursor=pointer]
+            - button "170" [ref=e3026] [cursor=pointer]
+            - button "171" [ref=e3028] [cursor=pointer]
+            - button "172" [ref=e3030] [cursor=pointer]
+            - button "173" [ref=e3032] [cursor=pointer]
+            - button "174" [ref=e3034] [cursor=pointer]
+            - button "175" [ref=e3036] [cursor=pointer]
+            - button "176" [ref=e3038] [cursor=pointer]
+            - button "177" [ref=e3040] [cursor=pointer]
+            - button "178" [ref=e3042] [cursor=pointer]
+            - button "179" [ref=e3044] [cursor=pointer]
+            - button "180" [ref=e3046] [cursor=pointer]
+            - button "181" [ref=e3048] [cursor=pointer]
+            - button "182" [ref=e3050] [cursor=pointer]
+            - button "183" [ref=e3052] [cursor=pointer]
+            - button "184" [ref=e3054] [cursor=pointer]
+            - button "185" [ref=e3056] [cursor=pointer]
+            - button "186" [ref=e3058] [cursor=pointer]
+            - button "187" [ref=e3060] [cursor=pointer]
+            - button "188" [ref=e3062] [cursor=pointer]
+            - button "189" [ref=e3064] [cursor=pointer]
+            - button "190" [ref=e3066] [cursor=pointer]
+            - button "191" [ref=e3068] [cursor=pointer]
+            - button "192" [ref=e3070] [cursor=pointer]
+            - button "193" [ref=e3072] [cursor=pointer]
+            - button "194" [ref=e3074] [cursor=pointer]
+            - button "195" [ref=e3076] [cursor=pointer]
+            - button "196" [ref=e3078] [cursor=pointer]
+            - button "197" [ref=e3080] [cursor=pointer]
+            - button "198" [ref=e3082] [cursor=pointer]
+            - button "199" [ref=e3084] [cursor=pointer]
+            - button "200" [ref=e3086] [cursor=pointer]
+            - button "201" [ref=e3088] [cursor=pointer]
+            - button "202" [ref=e3090] [cursor=pointer]
+            - button "203" [ref=e3092] [cursor=pointer]
+            - button "204" [ref=e3094] [cursor=pointer]
+            - button "205" [ref=e3096] [cursor=pointer]
+            - button "206" [ref=e3098] [cursor=pointer]
+            - button "207" [ref=e3100] [cursor=pointer]
+            - button "208" [ref=e3102] [cursor=pointer]
+            - button "209" [ref=e3104] [cursor=pointer]
+            - button "210" [ref=e3106] [cursor=pointer]
+            - button "211" [ref=e3108] [cursor=pointer]
+            - button "212" [ref=e3110] [cursor=pointer]
+            - button "213" [ref=e3112] [cursor=pointer]
+            - button "214" [ref=e3114] [cursor=pointer]
+            - button "215" [ref=e3116] [cursor=pointer]
+            - button "216" [ref=e3118] [cursor=pointer]
+            - button "217" [ref=e3120] [cursor=pointer]
+            - button "218" [ref=e3122] [cursor=pointer]
+            - button "219" [ref=e3124] [cursor=pointer]
+            - button "220" [ref=e3126] [cursor=pointer]
+            - button "221" [ref=e3128] [cursor=pointer]
+            - button "222" [ref=e3130] [cursor=pointer]
+            - button "223" [ref=e3132] [cursor=pointer]
+            - button "224" [ref=e3134] [cursor=pointer]
+            - button "225" [ref=e3136] [cursor=pointer]
+            - button "226" [ref=e3138] [cursor=pointer]
+            - button "227" [ref=e3140] [cursor=pointer]
+            - button "228" [ref=e3142] [cursor=pointer]
+            - button "229" [ref=e3144] [cursor=pointer]
+            - button "230" [ref=e3146] [cursor=pointer]
+            - button "231" [ref=e3148] [cursor=pointer]
+            - button "232" [ref=e3150] [cursor=pointer]
+            - button "233" [ref=e3152] [cursor=pointer]
+            - button "234" [ref=e3154] [cursor=pointer]
+            - button "235" [ref=e3156] [cursor=pointer]
+            - button "236" [ref=e3158] [cursor=pointer]
+            - button "237" [ref=e3160] [cursor=pointer]
+            - button "238" [ref=e3162] [cursor=pointer]
+            - button "239" [ref=e3164] [cursor=pointer]
+            - button "240" [ref=e3166] [cursor=pointer]
+            - button "241" [ref=e3168] [cursor=pointer]
+            - button "242" [ref=e3170] [cursor=pointer]
+            - button "243" [ref=e3172] [cursor=pointer]
+            - button "244" [ref=e3174] [cursor=pointer]
+            - button "245" [ref=e3176] [cursor=pointer]
+            - button "246" [ref=e3178] [cursor=pointer]
+            - button "247" [ref=e3180] [cursor=pointer]
+            - button "248" [ref=e3182] [cursor=pointer]
+            - button "249" [ref=e3184] [cursor=pointer]
+            - button "250" [ref=e3186] [cursor=pointer]
+            - button "251" [ref=e3188] [cursor=pointer]
+            - button "252" [ref=e3190] [cursor=pointer]
+            - button "253" [ref=e3192] [cursor=pointer]
+            - button "254" [ref=e3194] [cursor=pointer]
+            - button "255" [ref=e3196] [cursor=pointer]
+            - button "256" [ref=e3198] [cursor=pointer]
+            - button "257" [ref=e3200] [cursor=pointer]
+            - button "258" [ref=e3202] [cursor=pointer]
+            - button "259" [ref=e3204] [cursor=pointer]
+            - button "260" [ref=e3206] [cursor=pointer]
+            - button "261" [ref=e3208] [cursor=pointer]
+            - button "262" [ref=e3210] [cursor=pointer]
+            - button "263" [ref=e3212] [cursor=pointer]
+            - button "264" [ref=e3214] [cursor=pointer]
+            - button "265" [ref=e3216] [cursor=pointer]
+            - button "266" [ref=e3218] [cursor=pointer]
+            - button "267" [ref=e3220] [cursor=pointer]
+            - button "268" [ref=e3222] [cursor=pointer]
+            - button "269" [ref=e3224] [cursor=pointer]
+            - button "270" [ref=e3226] [cursor=pointer]
+            - button "271" [ref=e3228] [cursor=pointer]
+            - button "272" [ref=e3230] [cursor=pointer]
+            - button "273" [ref=e3232] [cursor=pointer]
+            - button "274" [ref=e3234] [cursor=pointer]
+            - button "275" [ref=e3236] [cursor=pointer]
+            - button "276" [ref=e3238] [cursor=pointer]
+            - button "277" [ref=e3240] [cursor=pointer]
+            - button "278" [ref=e3242] [cursor=pointer]
+            - button "279" [ref=e3244] [cursor=pointer]
+            - button "280" [ref=e3246] [cursor=pointer]
+            - button "281" [ref=e3248] [cursor=pointer]
+            - button "282" [ref=e3250] [cursor=pointer]
+            - button "283" [ref=e3252] [cursor=pointer]
+            - button "284" [ref=e3254] [cursor=pointer]
+            - button "285" [ref=e3256] [cursor=pointer]
+            - button "286" [ref=e3258] [cursor=pointer]
+            - button "287" [ref=e3260] [cursor=pointer]
+            - button "288" [ref=e3262] [cursor=pointer]
+            - button "289" [ref=e3264] [cursor=pointer]
+            - button "290" [ref=e3266] [cursor=pointer]
+            - button "291" [ref=e3268] [cursor=pointer]
+            - button "292" [ref=e3270] [cursor=pointer]
+            - button "293" [ref=e3272] [cursor=pointer]
+            - button "294" [ref=e3274] [cursor=pointer]
+            - button "295" [ref=e3276] [cursor=pointer]
+            - button "296" [ref=e3278] [cursor=pointer]
+            - button "297" [ref=e3280] [cursor=pointer]
+            - button "298" [ref=e3282] [cursor=pointer]
+            - button "299" [ref=e3284] [cursor=pointer]
+            - button "300" [ref=e3286] [cursor=pointer]
+            - button "301" [ref=e3288] [cursor=pointer]
+            - button "302" [ref=e3290] [cursor=pointer]
+            - button "303" [ref=e3292] [cursor=pointer]
+            - button "304" [ref=e3294] [cursor=pointer]
+            - button "305" [ref=e3296] [cursor=pointer]
+            - button "306" [ref=e3298] [cursor=pointer]
+            - button "307" [ref=e3300] [cursor=pointer]
+            - button "308" [ref=e3302] [cursor=pointer]
+            - button "309" [ref=e3304] [cursor=pointer]
+            - button "310" [ref=e3306] [cursor=pointer]
+            - button "311" [ref=e3308] [cursor=pointer]
+            - button "312" [ref=e3310] [cursor=pointer]
+            - button "313" [ref=e3312] [cursor=pointer]
+            - button "314" [ref=e3314] [cursor=pointer]
+            - button "315" [ref=e3316] [cursor=pointer]
+            - button "316" [ref=e3318] [cursor=pointer]
+            - button "317" [ref=e3320] [cursor=pointer]
+            - button "318" [ref=e3322] [cursor=pointer]
+            - button "319" [ref=e3324] [cursor=pointer]
+            - button "320" [ref=e3326] [cursor=pointer]
+            - button "321" [ref=e3328] [cursor=pointer]
+            - button "322" [ref=e3330] [cursor=pointer]
+            - button "323" [ref=e3332] [cursor=pointer]
+            - button "324" [ref=e3334] [cursor=pointer]
+            - button "325" [ref=e3336] [cursor=pointer]
+            - button "326" [ref=e3338] [cursor=pointer]
+            - button "327" [ref=e3340] [cursor=pointer]
+            - button "328" [ref=e3342] [cursor=pointer]
+            - button "329" [ref=e3344] [cursor=pointer]
+            - button "330" [ref=e3346] [cursor=pointer]
+            - button "331" [ref=e3348] [cursor=pointer]
+            - button "332" [ref=e3350] [cursor=pointer]
+            - button "333" [ref=e3352] [cursor=pointer]
+            - button "334" [ref=e3354] [cursor=pointer]
+            - button "335" [ref=e3356] [cursor=pointer]
+            - button "336" [ref=e3358] [cursor=pointer]
+            - button "337" [ref=e3360] [cursor=pointer]
+            - button "338" [ref=e3362] [cursor=pointer]
+            - button "339" [ref=e3364] [cursor=pointer]
+            - button "340" [ref=e3366] [cursor=pointer]
+            - button "341" [ref=e3368] [cursor=pointer]
+            - button "342" [ref=e3370] [cursor=pointer]
+            - button "343" [ref=e3372] [cursor=pointer]
+            - button "344" [ref=e3374] [cursor=pointer]
+            - button "345" [ref=e3376] [cursor=pointer]
+            - button "346" [ref=e3378] [cursor=pointer]
+            - button "347" [ref=e3380] [cursor=pointer]
+            - button "348" [ref=e3382] [cursor=pointer]
+            - button "349" [ref=e3384] [cursor=pointer]
+            - button "350" [ref=e3386] [cursor=pointer]
+            - button "351" [ref=e3388] [cursor=pointer]
+            - button "352" [ref=e3390] [cursor=pointer]
+            - button "353" [ref=e3392] [cursor=pointer]
+            - button "354" [ref=e3394] [cursor=pointer]
+            - button "355" [ref=e3396] [cursor=pointer]
+            - button "356" [ref=e3398] [cursor=pointer]
+            - button "357" [ref=e3400] [cursor=pointer]
+            - button "358" [ref=e3402] [cursor=pointer]
+            - button "359" [ref=e3404] [cursor=pointer]
+            - button "360" [ref=e3406] [cursor=pointer]
+            - button "361" [ref=e3408] [cursor=pointer]
+            - button "362" [ref=e3410] [cursor=pointer]
+            - button "363" [ref=e3412] [cursor=pointer]
+            - button "364" [ref=e3414] [cursor=pointer]
+            - button "365" [ref=e3416] [cursor=pointer]
+            - button "366" [ref=e3418] [cursor=pointer]
+            - button "367" [ref=e3420] [cursor=pointer]
+            - button "368" [ref=e3422] [cursor=pointer]
+            - button "369" [ref=e3424] [cursor=pointer]
+            - button "370" [ref=e3426] [cursor=pointer]
+            - button "371" [ref=e3428] [cursor=pointer]
+            - button "372" [ref=e3430] [cursor=pointer]
+            - button "373" [ref=e3432] [cursor=pointer]
+            - button "374" [ref=e3434] [cursor=pointer]
+            - button "375" [ref=e3436] [cursor=pointer]
+            - button "376" [ref=e3438] [cursor=pointer]
+            - button "377 Н" [ref=e3440] [cursor=pointer]:
+              - generic [ref=e3441]: "377"
+              - generic [ref=e3442]: Н
+          - list [ref=e3443]:
+            - listitem [ref=e3444]: нет ответа
+            - listitem [ref=e3446]:
+              - generic [ref=e3447]: Д
+              - generic [ref=e3448]: Н
+              - text: первоначальный ответ «Да» или «Нет»
+            - listitem [ref=e3449]:
+              - generic [ref=e3450]: Н
+              - text: ответ менялся (Да ↔ Нет)
+      - complementary "Шкалы" [ref=e3451]:
+        - tablist "Вид шкал" [ref=e3453]:
+          - tab "Таблица" [selected] [ref=e3454] [cursor=pointer]
+          - tab "Шкалы" [ref=e3455] [cursor=pointer]
+          - tab "График" [ref=e3456] [cursor=pointer]
+        - tabpanel "Таблица" [ref=e3458]:
+          - table [ref=e3459]:
+            - rowgroup [ref=e3460]:
+              - row [ref=e3461]:
+                - columnheader "Т-баллы" [ref=e3462]
+                - columnheader "Сырые" [ref=e3463]
+                - columnheader "Шкалы" [ref=e3464]
+                - columnheader "Δ Т" [ref=e3465]
+            - rowgroup [ref=e3466]:
+              - row [ref=e3467]:
+                - cell "32" [ref=e3468]
+                - cell "0" [ref=e3469]
+                - 'cell "L: Лжи" [ref=e3470]'
+                - cell [ref=e3471]
+              - row [ref=e3472]:
+                - cell "30" [ref=e3473]
+                - cell "0" [ref=e3474]
+                - 'cell "F: Достоверности" [ref=e3475]'
+                - cell [ref=e3476]
+              - row [ref=e3477]:
+                - cell "9низкое" [ref=e3478]
+                - cell "0" [ref=e3479]
+                - 'cell "K: Коррекции" [ref=e3480]'
+                - cell [ref=e3481]
+              - row [ref=e3482]:
+                - cell "13низкое" [ref=e3483]
+                - cell "0 (0)" [ref=e3484]
+                - 'cell "1: Ипохондрии" [ref=e3485]'
+                - cell [ref=e3486]
+              - row [ref=e3487]:
+                - cell "3низкое" [ref=e3488]
+                - cell "1" [ref=e3489]
+                - 'cell "2: Депрессии" [ref=e3490]'
+                - cell "+2" [ref=e3491]
+              - row [ref=e3492]:
+                - cell "9низкое" [ref=e3493]
+                - cell "0" [ref=e3494]
+                - 'cell "3: Конверсионной истерии" [ref=e3495]'
+                - cell [ref=e3496]
+              - row [ref=e3497]:
+                - cell "−1низкое" [ref=e3498]
+                - cell "0 (0)" [ref=e3499]
+                - 'cell "4: Психопатии" [ref=e3500]'
+                - cell [ref=e3501]
+              - row [ref=e3502]:
+                - cell "−5низкое" [ref=e3503]
+                - cell "0" [ref=e3504]
+                - 'cell "5: Мужских черт характера" [ref=e3505]'
+                - cell [ref=e3506]
+              - row [ref=e3507]:
+                - cell "17низкое" [ref=e3508]
+                - cell "0" [ref=e3509]
+                - 'cell "6: Паранойяльности" [ref=e3510]'
+                - cell [ref=e3511]
+              - row [ref=e3512]:
+                - cell "−7низкое" [ref=e3513]
+                - cell "0 (0)" [ref=e3514]
+                - 'cell "7: Психастении" [ref=e3515]'
+                - cell [ref=e3516]
+              - row [ref=e3517]:
+                - cell "−10низкое" [ref=e3518]
+                - cell "0 (0)" [ref=e3519]
+                - 'cell "8: Шизоидности" [ref=e3520]'
+                - cell [ref=e3521]
+              - row [ref=e3522]:
+                - cell "3низкое" [ref=e3523]
+                - cell "0 (0)" [ref=e3524]
+                - 'cell "9: Гипомании" [ref=e3525]'
+                - cell [ref=e3526]
+              - row [ref=e3527]:
+                - cell "12низкое" [ref=e3528]
+                - cell "0" [ref=e3529]
+                - 'cell "0: Социальной интроверсии" [ref=e3530]'
+                - cell [ref=e3531]
+  - contentinfo [ref=e3532]:
+    - group [ref=e3533]:
+      - generic "Перенести прогресс на другое устройство" [ref=e3534] [cursor=pointer]
+      - paragraph [ref=e3535]: Скачайте файл с ответами всех тестов и загрузите его на другом устройстве. Файл содержит личные ответы; храните его в защищённом месте.
+      - button "Скачать прогресс" [active] [ref=e3536] [cursor=pointer]
+      - generic [ref=e3537] [cursor=pointer]: Загрузить файл
+      - button "Загрузить файл" [ref=e3538]
+      - status [ref=e3539]: Файл прогресса подготовлен.
+    - text: © 2026 «Одиночная палата». Все права защищены. Копирование кода, оформления и текстов сайта без письменного разрешения запрещено.
+```
+
+# Test source
+
+```ts
+  1   | import {acceptScalePicker} from './fixtures';
+  2   | import { expect, test, type Page } from './fixtures';
+  3   | 
+  4   | const open = async (page: Page, id = 'smol', waitForScore = true) => {
+  5   |   await page.goto('/#' + id);
+  6   |   if (waitForScore && ['smol','smil','mmil'].includes(id)) await expect(page.locator('#panel')).toHaveAttribute('aria-busy','false');
+  7   |   await expect(page.locator(`[data-test="${id}"]`)).toHaveAttribute('aria-selected', 'true');
+  8   | };
+  9   | const answer = (page: Page, n: number, a: string) => page.locator(`#q-${n} button[data-a="${a}"]`);
+  10  | 
+  11  | for (const [id, count] of [['smol', 71], ['smil', 566], ['mmil', 377]] as const) {
+  12  |   test(`${id}: последняя граница, замена и снятие ответа`, async ({ page }) => {
+  13  |     await open(page, id);
+  14  |     await answer(page, count, 'Y').click();
+  15  |     await expect(page.locator('#progressText')).toHaveText(`Ответили 1 из ${count}`);
+  16  |     await answer(page, count, 'N').click();
+  17  |     await expect(answer(page, count, 'Y')).toHaveAttribute('aria-pressed', 'false');
+  18  |     await expect(page.locator('#progressText')).toHaveText(`Ответили 1 из ${count}`);
+  19  |     await answer(page, count, 'N').click();
+  20  |     await expect(page.locator('#progressText')).toHaveText(`Ответили 0 из ${count}`);
+  21  |     await page.reload();
+  22  |     await expect(answer(page, count, 'N')).toHaveAttribute('aria-pressed', 'false');
+  23  |   });
+  24  | }
+  25  | 
+  26  | test('изоляция ответов трёх опросников при циклических переходах', async ({ page }) => {
+  27  |   await open(page);
+  28  |   for (const id of ['smol', 'smil', 'mmil']) {
+  29  |     await page.locator('.test-trigger').click();
+  30  | 
+  31  |     await page.locator(`[data-test="${id}"]`).click();
+  32  |     await answer(page, 7, id === 'smil' ? '?' : id === 'smol' ? 'Y' : 'N').click();
+  33  |   }
+  34  |   for (const [id, a, total] of [['smol', 'Y', 71], ['smil', '?', 566], ['mmil', 'N', 377]]) {
+  35  |     await page.locator('.test-trigger').click();
+  36  | 
+  37  |     await page.locator(`[data-test="${id}"]`).click();
+  38  |     await expect(answer(page, 7, String(a))).toHaveAttribute('aria-pressed', 'true');
+  39  |     await expect(page.locator('#progressText')).toHaveText(`Ответили 1 из ${total}`);
+  40  |   }
+  41  | });
+  42  | 
+  43  | test('отмена сброса и импорта не меняет ответы', async ({ page }) => {
+  44  |   await open(page);
+  45  |   await answer(page, 9, 'Y').click();
+  46  |   page.on('dialog', dialog => dialog.dismiss());
+  47  |   await page.locator('#headerTools summary').click(); await page.locator('#resetBtn').click();
+  48  |   await expect(answer(page, 9, 'Y')).toHaveAttribute('aria-pressed', 'true');
+  49  |   await page.locator('#importProgress').setInputFiles({ name: 'empty.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({format:'trainer-progress',version:1,entries:{'smol-trainer-v1':null}})) });
+  50  |   await page.reload();
+  51  |   await expect(answer(page, 9, 'Y')).toHaveAttribute('aria-pressed', 'true');
+  52  | });
+  53  | 
+  54  | test('перенос двух опросников в новый независимый браузерный контекст', async ({ page, browser }, info) => {
+  55  |   await open(page);
+  56  |   await answer(page, 71, '?').click();
+  57  |   await page.locator('.test-trigger').click();
+  58  | 
+  59  |   await page.locator('[data-test="mmil"]').click();
+  60  |   await answer(page, 377, 'N').click();
+  61  |   await page.locator('.progress-transfer summary').click();
+  62  |   const event = page.waitForEvent('download');
+  63  |   await page.locator('#exportProgress').click();
+  64  |   const path = info.outputPath('two-tests.json');
+  65  |   await (await event).saveAs(path);
+  66  |   const other = await browser.newContext();
+  67  |   try {
+  68  |     const fresh = await other.newPage();
+  69  |     await acceptScalePicker(fresh);
+  70  |     await fresh.goto('http://127.0.0.1:9188/#smol');
+  71  |     fresh.on('dialog', d => d.accept());
+  72  |     await fresh.locator('#importProgress').setInputFiles(path);
+> 73  |     await expect(answer(fresh, 71, '?')).toHaveAttribute('aria-pressed', 'true');
+      |                                          ^ Error: expect(locator).toHaveAttribute(expected) failed
+  74  |     await fresh.locator('.test-trigger').click();
+  75  | 
+  76  |     await fresh.locator('[data-test="mmil"]').click();
+  77  |     await expect(answer(fresh, 377, 'N')).toHaveAttribute('aria-pressed', 'true');
+  78  |     await fresh.locator('.test-trigger').click();
+  79  | 
+  80  |     await fresh.locator('[data-test="smil"]').click();
+  81  |     await expect(fresh.locator('#progressText')).toHaveText('Ответили 0 из 566');
+  82  |   } finally { await other.close(); }
+  83  | });
+  84  | 
+  85  | test('Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку', async ({ page }) => {
+  86  |   await open(page, 'luscher8');
+  87  |   const value = await page.locator('.lu-card').first().getAttribute('data-v');
+  88  |   await page.locator('.lu-card').first().click();
+  89  |   await expect(page.locator('.lu-chosen .lu-chip')).toHaveCount(1);
+  90  |   await page.locator('#undoBtn').click();
+  91  |   await expect(page.locator(`.lu-card[data-v="${value}"]`)).toBeVisible();
+  92  |   await expect(page.locator('#undoBtn')).toBeDisabled();
+  93  |   await page.reload();
+  94  |   await expect(page.locator(`.lu-card[data-v="${value}"]`)).toBeVisible();
+  95  |   await expect(page.locator('.lu-card')).toHaveCount(8);
+  96  | });
+  97  | 
+  98  | test('быстрый переход во время задержанного подсчёта не загрязняет другой тест', async ({ page }) => {
+  99  |   await open(page);
+  100 |   await page.route('**/api/questionnaire/smol/score', async route => {
+  101 |     await new Promise(resolve => setTimeout(resolve, 700));
+  102 |     await route.continue().catch(() => {});
+  103 |   });
+  104 |   await answer(page, 1, 'N').click();
+  105 |   await page.locator('.test-trigger').click();
+  106 | 
+  107 |   await page.locator('[data-test="luscher8"]').click();
+  108 |   await expect(page.locator('.lu-card')).toHaveCount(8);
+  109 |   await page.waitForTimeout(1000);
+  110 |   await expect(page.locator('#progressText')).toHaveCount(0);
+  111 |   await expect(page.locator('.lu-card')).toHaveCount(8);
+  112 |   await page.locator('.test-trigger').click();
+  113 | 
+  114 |   await page.locator('[data-test="smol"]').click();
+  115 |   await expect(answer(page, 1, 'N')).toHaveAttribute('aria-pressed', 'true');
+  116 | });
+  117 | 
+  118 | for (const failure of ['http500', 'invalid-json']) {
+  119 |   test(`ошибка сервера ${failure}: ответы доступны и расчёт восстанавливается`, async ({ page }) => {
+  120 |     await open(page);
+  121 |     await expect(page.locator('#scoreState')).toBeHidden();
+  122 |     await page.route('**/api/questionnaire/smol/score', route => route.fulfill({status:failure === 'http500' ? 500 : 200, contentType:'application/json', body:failure === 'http500' ? '{"error":"failure"}' : '{broken'}));
+  123 |     await answer(page, 15, 'Y').click();
+  124 |     await expect(page.locator('#impact')).toContainText('Соединение с сервером отсутствует');
+  125 |     await expect(answer(page, 15, 'Y')).toHaveAttribute('aria-pressed', 'true');
+  126 |     await page.unroute('**/api/questionnaire/smol/score');
+  127 |     await answer(page, 16, 'N').click();
+  128 |     await expect(page.locator('#scoreState')).toBeHidden();
+  129 |     await expect(page.locator('#progressText')).toHaveText('Ответили 2 из 71');
+  130 |   });
+  131 | }
+  132 | 
+  133 | test('файл с валидной и невалидной записью отклоняется целиком', async ({ page }) => {
+  134 |   await open(page);
+  135 |   await answer(page, 4, 'Y').click();
+  136 |   let dialogs = 0;
+  137 |   page.on('dialog', async d => { dialogs++; await d.dismiss(); });
+  138 |   await page.locator('#importProgress').setInputFiles({name:'mixed.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'trainer-progress',version:1,entries:{'smol-trainer-v1':null,'smil-trainer-v1':{answers:[]}}}))});
+  139 |   await expect(page.locator('#transferStatus')).toContainText('неподходящие данные');
+  140 |   expect(dialogs).toBe(0);
+  141 |   await page.reload();
+  142 |   await expect(answer(page, 4, 'Y')).toHaveAttribute('aria-pressed', 'true');
+  143 | });
+  144 | 
+  145 | test('поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель', async ({ page }) => {
+  146 |   await page.setViewportSize({width:360,height:740});
+  147 |   await open(page, 'smil');
+  148 |   await answer(page, 14, '?').click();
+  149 |   await page.locator('#toggleProfile').click();
+  150 |   await page.setViewportSize({width:740,height:360});
+  151 |   await expect(page.locator('#side')).toBeVisible();
+  152 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  153 |   await page.keyboard.press('Escape');
+  154 |   await expect(page.locator('#side')).toBeHidden();
+  155 |   await expect(answer(page, 14, '?')).toHaveAttribute('aria-pressed', 'true');
+  156 |   await page.setViewportSize({width:360,height:740});
+  157 |   await expect(page.locator('#toggleProfile')).toBeVisible();
+  158 | });
+  159 | 
+  160 | for (const id of ['luscher8', 'luscher']) {
+  161 |   test(`${id}: полное прохождение с отменой финального выбора и повторным завершением`, async ({ page }) => {
+  162 |     test.setTimeout(60000);
+  163 |     await page.setViewportSize({width:390,height:844});
+  164 |     await open(page, id);
+  165 |     let picks = 0;
+  166 |     while (!(await page.locator('.lu-done').count()) && picks < 200) {
+  167 |       await page.locator('#luStage button[data-v], #luStage button[data-go]').last().click();
+  168 |       picks++;
+  169 |     }
+  170 |     expect(picks).toBeLessThan(200);
+  171 |     await expect(page.locator('.lu-done')).toBeVisible();
+  172 |     await expect(page.locator('#luResults')).toHaveAttribute('aria-busy', 'false');
+  173 |     await page.locator('#undoBtn').click();
+```

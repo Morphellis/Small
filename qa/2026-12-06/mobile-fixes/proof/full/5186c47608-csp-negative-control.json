@@ -1,0 +1,8 @@
+{
+  "allowedRequests": 1,
+  "blockedRequests": 0,
+  "consoleErrors": [
+    "[JavaScript Error: \"Content-Security-Policy: The page’s settings blocked the loading of a resource (frame-ancestors) at <unknown> because it violates the following directive: “frame-ancestors 'self' https://web.telegram.org https://*.web.telegram.org”\" {file: \"chrome://juggler/content/NetworkObserver.js\" line: 419}]"
+  ],
+  "cspIssues": []
+}

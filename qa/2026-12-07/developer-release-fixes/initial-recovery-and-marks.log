@@ -1,0 +1,34 @@
+[WebServer] (node:4980) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 3 workers
+
+(node:1908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:1464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22448) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › tests\browser\training-goals.spec.ts:3:1 › SMIL marks follow threshold crossings in table and bars, and disappear when goals are lost (3.4s)
+(node:2492) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (11.4s)
+  ok 2 [chromium] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (11.6s)
+(node:5356) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18580) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 4 [firefox] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (12.6s)
+(node:21108) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 [firefox] › tests\browser\training-goals.spec.ts:3:1 › SMIL marks follow threshold crossings in table and bars, and disappear when goals are lost (7.9s)
+(node:21492) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [firefox] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (12.4s)
+(node:21264) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 9 [webkit] › tests\browser\training-goals.spec.ts:3:1 › SMIL marks follow threshold crossings in table and bars, and disappear when goals are lost (4.5s)
+  ok 7 [webkit] › tests\browser\acceptance-second.spec.ts:228:3 › smol: зависший первоначальный расчёт не мешает восстановлению (11.8s)
+  ok 8 [webkit] › tests\browser\acceptance-second.spec.ts:228:3 › luscher8: зависший первоначальный расчёт не мешает восстановлению (11.5s)
+
+  9 passed (34.6s)

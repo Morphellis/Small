@@ -1,0 +1,4 @@
+full-run-artifacts/
+initial-failures/
+targeted*.log
+browser-initial-partial.log

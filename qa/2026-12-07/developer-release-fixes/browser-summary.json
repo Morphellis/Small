@@ -1,0 +1,17 @@
+{
+  "productRevision": "ec6e9aa",
+  "stats": {
+    "startTime": "2026-12-07T17:01:47.287Z",
+    "duration": 1364214.7010000001,
+    "expected": 737,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "buildIntegrity": {
+    "files": 25,
+    "changed": [],
+    "unchanged": true
+  },
+  "note": "Full run before strengthening two existing regression assertions. Source runtime unchanged afterwards."
+}

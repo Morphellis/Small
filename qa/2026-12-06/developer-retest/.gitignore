@@ -1,0 +1,14 @@
+# Raw Playwright output is retained locally. Curated, portable evidence is in proof/.
+/csp-before/
+/csp-after/
+/csp-final/
+/csp-focused/
+/csp-real-origin/
+/csp-proof/
+/focused-ui/
+/focused-ui-revised/
+/landscape-smoke/
+/ui-after/
+/final-browser/
+/acceptance-final/
+/focused-final/

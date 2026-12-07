@@ -1,0 +1,23 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+locator.check: SyntaxError: Failed to execute 'querySelectorAll' on 'Element': 'input[value=3]' is not a valid selector.
+    at query (<anonymous>:5817:41)
+    at <anonymous>:5827:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:5604:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5814:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:5694:19)
+    at <anonymous>:5642:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:5604:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:5635:19)
+    at Object.query (<anonymous>:5849:44)
+    at <anonymous>:5807:21
+Call log:
+  - waiting for locator('dialog').locator('input[value=3]')
+
+    at C:\Users\latal\.codex\worktrees\qa-retest2-0612\Small-trainer\qa\2026-12-06\independent-retest2\actions.cjs:2:1905 {
+  log: [ "  - waiting for locator('dialog').locator('input[value=3]')" ]
+}
+
+Node.js v24.19.0

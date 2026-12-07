@@ -1,0 +1,5944 @@
+{
+  "codeCommit": "e3dcfdf83c26b223e1134135449d39b03b30fbe3",
+  "stats": {
+    "startTime": "2026-12-06T19:46:18.875Z",
+    "duration": 1041756.4670000001,
+    "expected": 512,
+    "skipped": 1,
+    "unexpected": 24,
+    "flaky": 0
+  },
+  "records": [
+    {
+      "title": "smol: последняя граница, замена и снятие ответа",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 955
+        }
+      ]
+    },
+    {
+      "title": "smil: последняя граница, замена и снятие ответа",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2412
+        }
+      ]
+    },
+    {
+      "title": "mmil: последняя граница, замена и снятие ответа",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1771
+        }
+      ]
+    },
+    {
+      "title": "изоляция ответов трёх опросников при циклических переходах",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4153
+        }
+      ]
+    },
+    {
+      "title": "отмена сброса и импорта не меняет ответы",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 875
+        }
+      ]
+    },
+    {
+      "title": "перенос двух опросников в новый независимый браузерный контекст",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3402
+        }
+      ]
+    },
+    {
+      "title": "Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 409
+        }
+      ]
+    },
+    {
+      "title": "быстрый переход во время задержанного подсчёта не загрязняет другой тест",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1810
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера http500: ответы доступны и расчёт восстанавливается",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2054
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера invalid-json: ответы доступны и расчёт восстанавливается",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2008
+        }
+      ]
+    },
+    {
+      "title": "файл с валидной и невалидной записью отклоняется целиком",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 512
+        }
+      ]
+    },
+    {
+      "title": "поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2400
+        }
+      ]
+    },
+    {
+      "title": "luscher8: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2396
+        }
+      ]
+    },
+    {
+      "title": "luscher: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 15629
+        }
+      ]
+    },
+    {
+      "title": "API smol: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 50
+        }
+      ]
+    },
+    {
+      "title": "API smil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 58
+        }
+      ]
+    },
+    {
+      "title": "API mmil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 26
+        }
+      ]
+    },
+    {
+      "title": "тайм-аут зависшего запроса запускает расчёт последних ответов",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11687
+        }
+      ]
+    },
+    {
+      "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11430
+        }
+      ]
+    },
+    {
+      "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11247
+        }
+      ]
+    },
+    {
+      "title": "smol: последняя граница, замена и снятие ответа",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 19095
+        }
+      ]
+    },
+    {
+      "title": "smil: последняя граница, замена и снятие ответа",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 15216,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"smil\"]')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-test=\"smil\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"smil\"]')\u001b[22m\n\u001b[2m    - found getByRole('dialog', { name: 'Выберите значимые шкалы' }), intercepting action to run the handler\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "title": "mmil: последняя граница, замена и снятие ответа",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6115
+        }
+      ]
+    },
+    {
+      "title": "изоляция ответов трёх опросников при циклических переходах",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 17043
+        }
+      ]
+    },
+    {
+      "title": "отмена сброса и импорта не меняет ответы",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2423
+        }
+      ]
+    },
+    {
+      "title": "перенос двух опросников в новый независимый браузерный контекст",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5834
+        }
+      ]
+    },
+    {
+      "title": "Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 16882,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.lu-chosen .lu-chip')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31mundefined\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.lu-chosen .lu-chip') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.lu-chosen .lu-chip')\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "title": "быстрый переход во время задержанного подсчёта не загрязняет другой тест",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2886
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера http500: ответы доступны и расчёт восстанавливается",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2619
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера invalid-json: ответы доступны и расчёт восстанавливается",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2879
+        }
+      ]
+    },
+    {
+      "title": "файл с валидной и невалидной записью отклоняется целиком",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2099
+        }
+      ]
+    },
+    {
+      "title": "поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3761
+        }
+      ]
+    },
+    {
+      "title": "luscher8: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6903
+        }
+      ]
+    },
+    {
+      "title": "luscher: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 16602
+        }
+      ]
+    },
+    {
+      "title": "API smol: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 474
+        }
+      ]
+    },
+    {
+      "title": "API smil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 431
+        }
+      ]
+    },
+    {
+      "title": "API mmil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 271
+        }
+      ]
+    },
+    {
+      "title": "тайм-аут зависшего запроса запускает расчёт последних ответов",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 12497
+        }
+      ]
+    },
+    {
+      "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 17070
+        }
+      ]
+    },
+    {
+      "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 12439
+        }
+      ]
+    },
+    {
+      "title": "smol: последняя граница, замена и снятие ответа",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1816
+        }
+      ]
+    },
+    {
+      "title": "smil: последняя граница, замена и снятие ответа",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2473
+        }
+      ]
+    },
+    {
+      "title": "mmil: последняя граница, замена и снятие ответа",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2074
+        }
+      ]
+    },
+    {
+      "title": "изоляция ответов трёх опросников при циклических переходах",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5682
+        }
+      ]
+    },
+    {
+      "title": "отмена сброса и импорта не меняет ответы",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1258
+        }
+      ]
+    },
+    {
+      "title": "перенос двух опросников в новый независимый браузерный контекст",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5084
+        }
+      ]
+    },
+    {
+      "title": "Люшер: отмена восстанавливает конкретную карточку и переживает перезагрузку",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 803
+        }
+      ]
+    },
+    {
+      "title": "быстрый переход во время задержанного подсчёта не загрязняет другой тест",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2472
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера http500: ответы доступны и расчёт восстанавливается",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1793
+        }
+      ]
+    },
+    {
+      "title": "ошибка сервера invalid-json: ответы доступны и расчёт восстанавливается",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1821
+        }
+      ]
+    },
+    {
+      "title": "файл с валидной и невалидной записью отклоняется целиком",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1008
+        }
+      ]
+    },
+    {
+      "title": "поворот телефона с открытыми шкалами сохраняет ответ и возможность закрыть панель",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2464
+        }
+      ]
+    },
+    {
+      "title": "luscher8: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6135
+        }
+      ]
+    },
+    {
+      "title": "luscher: полное прохождение с отменой финального выбора и повторным завершением",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 26309
+        }
+      ]
+    },
+    {
+      "title": "API smol: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 33
+        }
+      ]
+    },
+    {
+      "title": "API smil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 18
+        }
+      ]
+    },
+    {
+      "title": "API mmil: детерминизм, независимость и тождественная дельта на новой комбинации",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20
+        }
+      ]
+    },
+    {
+      "title": "тайм-аут зависшего запроса запускает расчёт последних ответов",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 12189
+        }
+      ]
+    },
+    {
+      "title": "smol: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11769
+        }
+      ]
+    },
+    {
+      "title": "luscher8: зависший первоначальный расчёт не мешает восстановлению",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11414
+        }
+      ]
+    },
+    {
+      "title": "смена теста при зависшем запросе не выводит сетевую ошибку на новом экране",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 13464
+        }
+      ]
+    },
+    {
+      "title": "два зависших запроса подряд: восстановление без перезагрузки и потери ответов",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 23696
+        }
+      ]
+    },
+    {
+      "title": "смена теста при зависшем запросе не выводит сетевую ошибку на новом экране",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 13271
+        }
+      ]
+    },
+    {
+      "title": "два зависших запроса подряд: восстановление без перезагрузки и потери ответов",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 24897
+        }
+      ]
+    },
+    {
+      "title": "смена теста при зависшем запросе не выводит сетевую ошибку на новом экране",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 13846
+        }
+      ]
+    },
+    {
+      "title": "два зависших запроса подряд: восстановление без перезагрузки и потери ответов",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 24180
+        }
+      ]
+    },
+    {
+      "title": "вторая вкладка не перезаписывает ответы первой, собственные ответы доступны в файле",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1869
+        }
+      ]
+    },
+    {
+      "title": "одновременные сохранения сериализованы между вкладками",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 825
+        }
+      ]
+    },
+    {
+      "title": "отказ хранилища виден, экспорт сохраняет ответы из памяти",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 709
+        }
+      ]
+    },
+    {
+      "title": "переполнение хранилища и последующее восстановление записи",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 619
+        }
+      ]
+    },
+    {
+      "title": "немедленная перезагрузка после ответа сохраняет последний ответ",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 496
+        }
+      ]
+    },
+    {
+      "title": "ошибка сети помечает профиль устаревшим, восстановление снимает предупреждение",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 662
+        }
+      ]
+    },
+    {
+      "title": "повреждённый импорт отклоняется до подтверждения и записи",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 527
+        }
+      ]
+    },
+    {
+      "title": "CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 635
+        }
+      ]
+    },
+    {
+      "title": "вторая вкладка не перезаписывает ответы первой, собственные ответы доступны в файле",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2991
+        }
+      ]
+    },
+    {
+      "title": "одновременные сохранения сериализованы между вкладками",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1608
+        }
+      ]
+    },
+    {
+      "title": "отказ хранилища виден, экспорт сохраняет ответы из памяти",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1151
+        }
+      ]
+    },
+    {
+      "title": "переполнение хранилища и последующее восстановление записи",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1290
+        }
+      ]
+    },
+    {
+      "title": "немедленная перезагрузка после ответа сохраняет последний ответ",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1150
+        }
+      ]
+    },
+    {
+      "title": "ошибка сети помечает профиль устаревшим, восстановление снимает предупреждение",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1618
+        }
+      ]
+    },
+    {
+      "title": "повреждённый импорт отклоняется до подтверждения и записи",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1197
+        }
+      ]
+    },
+    {
+      "title": "CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1490
+        }
+      ]
+    },
+    {
+      "title": "вторая вкладка не перезаписывает ответы первой, собственные ответы доступны в файле",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3428
+        }
+      ]
+    },
+    {
+      "title": "одновременные сохранения сериализованы между вкладками",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1109
+        }
+      ]
+    },
+    {
+      "title": "отказ хранилища виден, экспорт сохраняет ответы из памяти",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1060
+        }
+      ]
+    },
+    {
+      "title": "переполнение хранилища и последующее восстановление записи",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1247
+        }
+      ]
+    },
+    {
+      "title": "немедленная перезагрузка после ответа сохраняет последний ответ",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 505
+        }
+      ]
+    },
+    {
+      "title": "ошибка сети помечает профиль устаревшим, восстановление снимает предупреждение",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1053
+        }
+      ]
+    },
+    {
+      "title": "повреждённый импорт отклоняется до подтверждения и записи",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 898
+        }
+      ]
+    },
+    {
+      "title": "CSP разрешает собственный фрейм и Telegram, запрещает произвольные сайты",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 821
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 19233
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3040
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20301
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3092
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20294
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3209
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20362
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3166
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20404
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 light",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3531
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20648
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3106
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20490
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3183
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20460
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3127
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20094
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3195
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20059
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 dark",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3229
+        }
+      ]
+    },
+    {
+      "title": "test dropdown: keyboard, dismissal, short viewport, all tests and independent progress",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3365
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 23006
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 light",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1318,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m344\u001b[39m\nReceived:    \u001b[31m344.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 25794
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 light",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1248,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m359\u001b[39m\nReceived:    \u001b[31m359.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 26958
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 light",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 2235,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m374\u001b[39m\nReceived:    \u001b[31m374.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 26534
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 light",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1464,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m396\u001b[39m\nReceived:    \u001b[31m396.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 light",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 25828
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 light",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1337,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m414\u001b[39m\nReceived:    \u001b[31m414.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 25881
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 dark",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 2471,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m344\u001b[39m\nReceived:    \u001b[31m344.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 26549
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 dark",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1900,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m359\u001b[39m\nReceived:    \u001b[31m359.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 28070
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 dark",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1314,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m374\u001b[39m\nReceived:    \u001b[31m374.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 25664
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 dark",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1595,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m396\u001b[39m\nReceived:    \u001b[31m396.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 dark",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 27729
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 dark",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 1585,
+          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m414\u001b[39m\nReceived:    \u001b[31m414.00001525878906\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "test dropdown: keyboard, dismissal, short viewport, all tests and independent progress",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7365
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29462
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5061
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29458
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5180
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29799
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5159
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29938
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5057
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29836
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 light",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5102
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 360 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29678
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 360 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5003
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 375 dark",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30794,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 375 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5040
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 390 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 29686
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 390 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5108
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 412 dark",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 31147,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 412 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5287
+        }
+      ]
+    },
+    {
+      "title": "NFQA-004/005 stable question 430 dark",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30670,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "NFQA-006/007 bars 430 dark",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5099
+        }
+      ]
+    },
+    {
+      "title": "test dropdown: keyboard, dismissal, short viewport, all tests and independent progress",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5406
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 585
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1752
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1177
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 647
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1864
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1266
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 639
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1925
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1310
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 626
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1951
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1335
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 982
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3300
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2043
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1030
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3153
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2106
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 998
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3377
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2051
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1038
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2942
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1940
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1197
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3737
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 320",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2418
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1258
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3643
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 390",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2302
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1214
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3585
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 768",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2302
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1260
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4057
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи всех шкал не выходят за карточки при ширине 1280",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2525
+        }
+      ]
+    },
+    {
+      "title": "ключи, окно выбора и поворот без уменьшения масштаба",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4200
+        }
+      ]
+    },
+    {
+      "title": "ключи, окно выбора и поворот без уменьшения масштаба",
+      "project": "firefox",
+      "status": "skipped",
+      "results": [
+        {
+          "status": "skipped",
+          "duration": 0
+        }
+      ]
+    },
+    {
+      "title": "ключи, окно выбора и поворот без уменьшения масштаба",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7606
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4054
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4098
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3973
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4085
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3866
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4306
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4153
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4251
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4087
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4168
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3848
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4085
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3907
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4147
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4100
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4328
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3883
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4190
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4156
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4420
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4542
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4803
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4305
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4362
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4316
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4402
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4480
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4544
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4219
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4202
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4170
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4023
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4153
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4188
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4101
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4287
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4217
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4187
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4185
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4172
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3930
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4005
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3960
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4004
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4095
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4215
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3965
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4078
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5352
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5261
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5334
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4995
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4940
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6069
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6573
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5292
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5032
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5481
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4685
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4882
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4906
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5164
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4934
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5201
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4930
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5045
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4966
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5117
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5059
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5101
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4877
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5317
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4889
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5866
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4960
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4986
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5044
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5064
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5151
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5220
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5018
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5266
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5164
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5941
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5148
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5409
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5618
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5557
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4856
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4924
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5010
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5168
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5111
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7013
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5235
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5284
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4733
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4491
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4505
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×320 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4696
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4523
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4813
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4452
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×400 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4831
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4889
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5098
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4700
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×401 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4580
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4503
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5016
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4502
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×480 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4649
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4832
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4884
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4425
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×500 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4483
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4358
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4776
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4736
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×501 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4855
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4558
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4535
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4635
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×568 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4877
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4411
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4591
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4950
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 320×640 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4816
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4535
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4426
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4870
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 375×568 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4451
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4415
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4616
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4833
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 390×844 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4787
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4614
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4546
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4620
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 768×1024 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4501
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4947
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 light 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4886
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4899
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 границы 1440×900 dark 200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4891
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 8568
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 8646
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=100%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7971
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=200%",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 8524
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001: выбор сохраняется отдельно для трёх опросников",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7082
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 320×568",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1017
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 390×844",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 955
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 768×1024",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 957
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 1440×900",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 839
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 320×568",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2576
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 390×844",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2532
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 768×1024",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2473
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 1440×900",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2082
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 320×568",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1860
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 390×844",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1881
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 768×1024",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1818
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 1440×900",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1497
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol table: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1179
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol bars: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1278
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol chart: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1302
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil table: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3698
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil bars: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3729
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil chart: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3746
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil table: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2542
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil bars: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2578
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil chart: ответ и результат доступны в landscape",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2544
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11705
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11500
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=100%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11667
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=200%",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 11749
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001: выбор сохраняется отдельно для трёх опросников",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9783
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 320×568",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1504
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 390×844",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1427
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 768×1024",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1831
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 1440×900",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1201
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 320×568",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4620
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 390×844",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3837
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 768×1024",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4666
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 1440×900",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2984
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 320×568",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2999
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 390×844",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3112
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 768×1024",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3075
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 1440×900",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2356
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol table: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1754
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol bars: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2468
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol chart: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2461
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil table: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4495
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil bars: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4515
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil chart: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4491
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil table: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3615
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil bars: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3330
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil chart: ответ и результат доступны в landscape",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4285
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9071
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 light text=200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9848
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=100%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9552
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001 320×320 dark text=200%",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9125
+        }
+      ]
+    },
+    {
+      "title": "NFQA-001: выбор сохраняется отдельно для трёх опросников",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 10861
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 320×568",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2053
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 390×844",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2058
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 768×1024",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2117
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smol 1440×900",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1799
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 320×568",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3944
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 390×844",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3958
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 768×1024",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3989
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression smil 1440×900",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3385
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 320×568",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3075
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 390×844",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3165
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 768×1024",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3325
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 regression mmil 1440×900",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2404
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol table: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2509
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol bars: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2514
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smol chart: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2786
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil table: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5067
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil bars: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5098
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 smil chart: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6385
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil table: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3918
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil bars: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3940
+        }
+      ]
+    },
+    {
+      "title": "NFQA-002 mmil chart: ответ и результат доступны в landscape",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4717
+        }
+      ]
+    },
+    {
+      "title": "телефон: явный предварительный статус и компактная обратная связь",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1930
+        }
+      ]
+    },
+    {
+      "title": "фокус, отключение клавиш, прогресс и продолжение после перезагрузки",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 924
+        }
+      ]
+    },
+    {
+      "title": "медленная сеть: точная дельта последнего ответа и сброс без старого результата",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1874
+        }
+      ]
+    },
+    {
+      "title": "сетевая ошибка перехода сохраняет экран и предлагает рабочий повтор",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1249
+        }
+      ]
+    },
+    {
+      "title": "Люшер сохраняет фокус при выборе, смене шага и завершении",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 448
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 320×640",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 686
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 390×844",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 718
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 844×390",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 830
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 768×1024",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 737
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 1440×900",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 795
+        }
+      ]
+    },
+    {
+      "title": "перенос прогресса файлом и отказ от посторонних данных",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1082
+        }
+      ]
+    },
+    {
+      "title": "отключение горячих клавиш работает и при заблокированном хранилище",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 537
+        }
+      ]
+    },
+    {
+      "title": "вкладки управляются стрелками, а выбранные ответы имеют достаточный контраст",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1124
+        }
+      ]
+    },
+    {
+      "title": "телефон: явный предварительный статус и компактная обратная связь",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3428
+        }
+      ]
+    },
+    {
+      "title": "фокус, отключение клавиш, прогресс и продолжение после перезагрузки",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2519
+        }
+      ]
+    },
+    {
+      "title": "медленная сеть: точная дельта последнего ответа и сброс без старого результата",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2167
+        }
+      ]
+    },
+    {
+      "title": "сетевая ошибка перехода сохраняет экран и предлагает рабочий повтор",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2421
+        }
+      ]
+    },
+    {
+      "title": "Люшер сохраняет фокус при выборе, смене шага и завершении",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1196
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 320×640",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1692
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 390×844",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2026
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 844×390",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2094
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 768×1024",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2033
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 1440×900",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2015
+        }
+      ]
+    },
+    {
+      "title": "перенос прогресса файлом и отказ от посторонних данных",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3201
+        }
+      ]
+    },
+    {
+      "title": "отключение горячих клавиш работает и при заблокированном хранилище",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1459
+        }
+      ]
+    },
+    {
+      "title": "вкладки управляются стрелками, а выбранные ответы имеют достаточный контраст",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2299
+        }
+      ]
+    },
+    {
+      "title": "телефон: явный предварительный статус и компактная обратная связь",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2132
+        }
+      ]
+    },
+    {
+      "title": "фокус, отключение клавиш, прогресс и продолжение после перезагрузки",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1776
+        }
+      ]
+    },
+    {
+      "title": "медленная сеть: точная дельта последнего ответа и сброс без старого результата",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2438
+        }
+      ]
+    },
+    {
+      "title": "сетевая ошибка перехода сохраняет экран и предлагает рабочий повтор",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2098
+        }
+      ]
+    },
+    {
+      "title": "Люшер сохраняет фокус при выборе, смене шага и завершении",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 822
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 320×640",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1300
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 390×844",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1331
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 844×390",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1574
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 768×1024",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1383
+        }
+      ]
+    },
+    {
+      "title": "адаптивность и доступность шкал 1440×900",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1505
+        }
+      ]
+    },
+    {
+      "title": "перенос прогресса файлом и отказ от посторонних данных",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2172
+        }
+      ]
+    },
+    {
+      "title": "отключение горячих клавиш работает и при заблокированном хранилище",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1041
+        }
+      ]
+    },
+    {
+      "title": "вкладки управляются стрелками, а выбранные ответы имеют достаточный контраст",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2315
+        }
+      ]
+    },
+    {
+      "title": "кнопки ответа и ячейки листа имеют размер под палец",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 565
+        }
+      ]
+    },
+    {
+      "title": "кнопки ответа и ячейки листа имеют размер под палец",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 955
+        }
+      ]
+    },
+    {
+      "title": "кнопки ответа и ячейки листа имеют размер под палец",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1005
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 320×480",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2893
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 360×640",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2824
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 390×844",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2764
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 640×320",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2801
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 844×390",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2820
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1863
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7243
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4896
+        }
+      ]
+    },
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "chromium",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30323,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "настольный экран и доступность меню настроек",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 557
+        }
+      ]
+    },
+    {
+      "title": "состояние загрузки шкалы не выдаёт заглушки за результат",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 174
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "chromium",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30652,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "выбор шкал на телефоне, сохранение и смена без потери ответов",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4430
+        }
+      ]
+    },
+    {
+      "title": "изменение вне выбранных шкал обозначается явно",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1806
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 320×480",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5181
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 360×640",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4576
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 390×844",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5049
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 640×320",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4049
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 844×390",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4518
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2362
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 10012
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5957
+        }
+      ]
+    },
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30706,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "настольный экран и доступность меню настроек",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 863
+        }
+      ]
+    },
+    {
+      "title": "состояние загрузки шкалы не выдаёт заглушки за результат",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1243
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 32780,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "выбор шкал на телефоне, сохранение и смена без потери ответов",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6299
+        }
+      ]
+    },
+    {
+      "title": "изменение вне выбранных шкал обозначается явно",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2510
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 320×480",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4152
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 360×640",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4106
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 390×844",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4058
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 640×320",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4352
+        }
+      ]
+    },
+    {
+      "title": "окно шкал помещается на экране 844×390",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4279
+        }
+      ]
+    },
+    {
+      "title": "smol: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4195
+        }
+      ]
+    },
+    {
+      "title": "smil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9698
+        }
+      ]
+    },
+    {
+      "title": "mmil: ключи и подсветка адаптируются к значимым шкалам",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7049
+        }
+      ]
+    },
+    {
+      "title": "изменение и замена ответа показывают серверные Т-баллы",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30121,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "настольный экран и доступность меню настроек",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1051
+        }
+      ]
+    },
+    {
+      "title": "состояние загрузки шкалы не выдаёт заглушки за результат",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 284
+        }
+      ]
+    },
+    {
+      "title": "учебные подсказки и названия шкал доступны на телефоне",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30234,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "выбор шкал на телефоне, сохранение и смена без потери ответов",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6464
+        }
+      ]
+    },
+    {
+      "title": "изменение вне выбранных шкал обозначается явно",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3168
+        }
+      ]
+    },
+    {
+      "title": "smol: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1082
+        }
+      ]
+    },
+    {
+      "title": "smil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3572
+        }
+      ]
+    },
+    {
+      "title": "mmil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2336
+        }
+      ]
+    },
+    {
+      "title": "smol: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1515
+        }
+      ]
+    },
+    {
+      "title": "smil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4752
+        }
+      ]
+    },
+    {
+      "title": "mmil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3133
+        }
+      ]
+    },
+    {
+      "title": "smol: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2415
+        }
+      ]
+    },
+    {
+      "title": "smil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5015
+        }
+      ]
+    },
+    {
+      "title": "mmil: ТДР по умолчанию, выбор всех и отмена без сохранения",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3540
+        }
+      ]
+    },
+    {
+      "title": "панель: прокручивается содержимое, размер меняется кнопкой и перетаскиванием",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3024
+        }
+      ]
+    },
+    {
+      "title": "на телефоне видна полная подпись ключа, клавиатурные настройки скрыты",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 483
+        }
+      ]
+    },
+    {
+      "title": "панель: прокручивается содержимое, размер меняется кнопкой и перетаскиванием",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5632
+        }
+      ]
+    },
+    {
+      "title": "на телефоне видна полная подпись ключа, клавиатурные настройки скрыты",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5923
+        }
+      ]
+    },
+    {
+      "title": "панель: прокручивается содержимое, размер меняется кнопкой и перетаскиванием",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 3706
+        }
+      ]
+    },
+    {
+      "title": "на телефоне видна полная подпись ключа, клавиатурные настройки скрыты",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1087
+        }
+      ]
+    },
+    {
+      "title": "smol: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 251
+        }
+      ]
+    },
+    {
+      "title": "smil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 251
+        }
+      ]
+    },
+    {
+      "title": "mmil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 222
+        }
+      ]
+    },
+    {
+      "title": "самопроверка и изучение не изменяют сохранённые ответы полного теста",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 803
+        }
+      ]
+    },
+    {
+      "title": "смена шкалы и неизвестный пункт обрабатываются без выхода из приложения",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 228
+        }
+      ]
+    },
+    {
+      "title": "ошибка загрузки и повтор, запрет неизвестных шкал в API",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 193
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "chromium",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 31206,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "служебный hash Telegram сохраняет открытие выбранного пункта",
+      "project": "chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1993
+        }
+      ]
+    },
+    {
+      "title": "smol: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 716
+        }
+      ]
+    },
+    {
+      "title": "smil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1538
+        }
+      ]
+    },
+    {
+      "title": "mmil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 951
+        }
+      ]
+    },
+    {
+      "title": "самопроверка и изучение не изменяют сохранённые ответы полного теста",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 957
+        }
+      ]
+    },
+    {
+      "title": "смена шкалы и неизвестный пункт обрабатываются без выхода из приложения",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 548
+        }
+      ]
+    },
+    {
+      "title": "ошибка загрузки и повтор, запрет неизвестных шкал в API",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 554
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "firefox",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30206,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "служебный hash Telegram сохраняет открытие выбранного пункта",
+      "project": "firefox",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 532
+        }
+      ]
+    },
+    {
+      "title": "smol: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 525
+        }
+      ]
+    },
+    {
+      "title": "smil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 525
+        }
+      ]
+    },
+    {
+      "title": "mmil: открытие конкретного пункта и вопросы только выбранной шкалы",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 541
+        }
+      ]
+    },
+    {
+      "title": "самопроверка и изучение не изменяют сохранённые ответы полного теста",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1993
+        }
+      ]
+    },
+    {
+      "title": "смена шкалы и неизвестный пункт обрабатываются без выхода из приложения",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 484
+        }
+      ]
+    },
+    {
+      "title": "ошибка загрузки и повтор, запрет неизвестных шкал в API",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 397
+        }
+      ]
+    },
+    {
+      "title": "HTML-карточка переключает тесты и открывает правильный startapp",
+      "project": "webkit",
+      "status": "unexpected",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 30055,
+          "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+        }
+      ]
+    },
+    {
+      "title": "служебный hash Telegram сохраняет открытие выбранного пункта",
+      "project": "webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 208
+        }
+      ]
+    }
+  ]
+}

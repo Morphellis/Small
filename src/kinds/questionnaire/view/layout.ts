@@ -9,12 +9,13 @@ export function layoutHtml(ctx: AppContext, dk: boolean): string {
   const header = headerHtml(ctx, {
     id: "panel",
     label: "Баллы",
-    afterSwitch: `<details class="validity" id="validity"><summary id="validitySum"></summary><div class="validity-body" id="validityBody"></div></details>`,
+    afterSwitch: `<div class="validity" id="validity"><div id="validitySum" role="status" aria-live="polite"></div></div>`,
     actions: [
       `<span class="toast" id="toast" role="status" aria-live="polite"></span>`,
       buttonHtml(keyButton()),
-      buttonHtml({ id: "toggleProfile", label: "Шкалы", cls: "btn-ghost", pressed: true })
+      buttonHtml({ id: "toggleProfile", label: "Результаты", cls: "btn-ghost", pressed: true })
     ],
+    extraActions: [buttonHtml({ id:"chooseScales", label:"Выбрать значимые шкалы", title:"Выбрать значимые шкалы" })],
     // Что изменил последний ответ и все шкалы одной полоской — всегда перед глазами.
     below: `<div class="impact" id="impact" aria-live="polite"></div>\n      <div class="strip" id="strip" tabindex="0" aria-label="Шкалы, прокручиваются горизонтально"></div>`
   });
@@ -22,13 +23,17 @@ export function layoutHtml(ctx: AppContext, dk: boolean): string {
   return `${header}
 
   <div class="wrap layout" id="layout">
-    <main class="main" id="testContent" role="tabpanel" aria-labelledby="test-tab-${ctx.currentId}">
+    <main class="main" id="testContent" aria-labelledby="test-trigger">
+      <details class="trainer-help">
+        <summary><svg class="instruction-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Инструкция</span></summary>
+        <p>Выберите «Да» или «Нет» и посмотрите, какие шкалы изменились. Замените ответ, чтобы сравнить результат. Повторное нажатие на выбранный ответ снимает его.</p>
+        <p>«Решебник» показывает ответы для повышения выбранных шкал, а для L и F — ответы, которые не добавляют им баллы. Точное изменение Т-баллов рассчитывается после ответа с учётом текущего профиля и поправки K. Для тренировки можно пробовать любые ответы.</p>
+      </details>
       <div class="question-progress" aria-label="Прогресс опросника">
         <span id="progressText" role="status"></span>
-        <button type="button" class="btn" id="nextUnanswered">К пропущенному</button>
+        <button type="button" class="btn" id="nextUnanswered">К вопросу без ответа</button>
         <progress id="questionProgress" value="0" max="1" aria-label="Количество ответов"></progress>
       </div>
-      <p class="keys-hint">Клавиши: <kbd>1</kbd> Да · <kbd>2</kbd> Нет · ${dk ? "<kbd>3</kbd> Не знаю · " : ""}<kbd>0</kbd> снять ответ · <kbd>↑</kbd><kbd>↓</kbd> другой вопрос</p>
       <ol class="questions" id="questions"></ol>
 
       <section class="sheet" aria-labelledby="sheetTitle">
@@ -46,14 +51,17 @@ export function layoutHtml(ctx: AppContext, dk: boolean): string {
 
     <!-- Подробный профиль: колонка справа на широком экране, выезжающая снизу шторка на телефоне и планшете -->
     <aside class="side" id="side" aria-label="Шкалы">
+      <button type="button" class="sheet-handle" id="sheetHandle" aria-label="Развернуть панель шкал" aria-expanded="false"><span></span></button>
       <div class="side-top">
-        <div class="side-head"><b>Шкалы</b><button type="button" class="side-close" id="sideClose" aria-label="Закрыть шкалы">✕</button></div>
+        <div class="side-head"><b>Шкалы</b><button type="button" class="side-expand" id="sideExpand" aria-label="Развернуть панель шкал" aria-expanded="false">Развернуть</button><button type="button" class="side-close" id="sideClose" aria-label="Закрыть шкалы">✕</button></div>
         <div class="view-switch" role="tablist" aria-label="Вид шкал">
           <button type="button" role="tab" id="view-table" aria-controls="tableWrap" data-view="table">Таблица</button>
           <button type="button" role="tab" id="view-bars" aria-controls="chartWrap" data-view="bars">Шкалы</button>
           <button type="button" role="tab" id="view-chart" aria-controls="chartWrap" data-view="chart">График</button>
         </div>
       </div>
+      <div class="side-content" id="sideContent">
+      <div id="resultStrip"></div>
       <p id="scoreState" class="score-state" role="status" hidden></p>
       <div class="chart-wrap" id="chartWrap" role="tabpanel" aria-labelledby="view-chart">
         <div class="bars" id="bars"></div>
@@ -66,6 +74,7 @@ export function layoutHtml(ctx: AppContext, dk: boolean): string {
           </thead>
           <tbody id="scoreBody"></tbody>
         </table>
+      </div>
       </div>
     </aside>
   </div>

@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 
 test('смена теста при зависшем запросе не выводит сетевую ошибку на новом экране', async ({page}) => {
   const errors: string[] = [];
@@ -12,6 +12,8 @@ test('смена теста при зависшем запросе не выво
   try {
     await page.goto('/#smil');
     await page.locator('#q-14 button[data-a="?"]').click();
+    await page.locator('.test-trigger').click();
+
     await page.locator('[data-test="luscher8"]').click();
     await page.locator('#luStage button[data-v]').first().click();
     await expect(page.locator('#luResults')).toHaveAttribute('aria-busy','false');
@@ -22,6 +24,8 @@ test('смена теста при зависшем запросе не выво
     expect(errors).toEqual([]);
   } finally {release();}
   await page.unroute('**/api/questionnaire/smil/score');
+  await page.locator('.test-trigger').click();
+
   await page.locator('[data-test="smil"]').click();
   await expect(page.locator('#q-14 button[data-a="?"]')).toHaveAttribute('aria-pressed','true');
   await expect(page.locator('#scoreState')).toBeHidden();

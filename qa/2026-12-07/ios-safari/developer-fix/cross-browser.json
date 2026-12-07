@@ -1,0 +1,1251 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/browser/ios-surface.spec.ts",
+      "--project=chromium",
+      "--project=firefox",
+      "--grep",
+      "375x667|theme boot",
+      "--reporter=list,json",
+      "--output=qa/2026-12-07/ios-safari/developer-fix/cross-browser-artifacts"
+    ],
+    "configFile": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\playwright.config.ts",
+    "rootDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/cross-browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/cross-browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/qa/2026-12-07/ios-safari/developer-fix/cross-browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/latal/Documents/Codex/Small-trainer-botsfeature9nov/tests/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\cross-browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\qa\\2026-12-07\\ios-safari\\developer-fix\\cross-browser-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "firefox",
+        "testDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "snapshotDir": "C:\\Users\\latal\\Documents\\Codex\\Small-trainer-botsfeature9nov\\tests\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:9188",
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 3,
+    "webServer": {
+      "command": "node dist-server/main.mjs",
+      "url": "http://127.0.0.1:9188/api/health",
+      "env": {
+        "PORT": "9188",
+        "RATE_BURST": "100000",
+        "RATE_PER_SEC": "100000"
+      },
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "ios-surface.spec.ts",
+      "file": "ios-surface.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "iPhone viewport 375x667 light smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1758,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:13.521Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-db83cb6e8710b6f5fad1",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4725,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:13.535Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-95638af19521afbfa95b",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3496,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:13.514Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-99c026d0216b5ff8ddcc",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 676,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:15.396Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImxpZ2h0IiwKICAgICJodG1sIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAiYm9keSI6ICJyZ2IoMjQ0LCAyNDYsIDI1MCkiLAogICAgInBhbmVsIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAiZXhwZWN0ZWRTdXJmYWNlIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAidGludCI6ICJyZ2IoMjU1LCAyNTUsIDI1NSkiLAogICAgIm1ldGFDb3VudCI6IDEsCiAgICAibWVkaWEiOiAiIiwKICAgICJwb3NpdGlvbiI6ICJzdGlja3kiLAogICAgInRvcCI6IDAsCiAgICAib3ZlcmZsb3ciOiBmYWxzZSwKICAgICJ2aWV3cG9ydCI6ICJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSIKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-cfd4f81236401cdf5e9e",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 701,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:16.088Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-16bb455a71c4936024ed",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1548,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:16.819Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-e1eb8eaad29ff6fb822e",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4485,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:17.131Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-16df81a8d8c96a3a76ba",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3251,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:18.380Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-2805b71a5da8615cadb5",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 700,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:18.389Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImRhcmsiLAogICAgImh0bWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJib2R5IjogInJnYigxNywgMjQsIDM2KSIsCiAgICAicGFuZWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJ0aW50IjogInJnYigyNywgMzYsIDUxKSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-83313a09e9cc168507a7",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 686,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:19.104Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-4af08bde868b69b4adf1",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "theme boot without saved preference light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:19.804Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-eb05ed4c676f001fb490",
+          "file": "ios-surface.spec.ts",
+          "line": 70,
+          "column": 46
+        },
+        {
+          "title": "theme boot without saved preference dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 352,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:20.170Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-d0951167c38de7b858d3",
+          "file": "ios-surface.spec.ts",
+          "line": 70,
+          "column": 46
+        },
+        {
+          "title": "iPhone study and landscape 375x667 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1666,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:20.535Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-db3fde53cc2119dc6683",
+          "file": "ios-surface.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "iPhone study and landscape 375x667 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1608,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:21.633Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-f05c72d5b1a084e0d692",
+          "file": "ios-surface.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7000,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:22.227Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-55d21e5e88ce84722667",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 12471,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:22.752Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-ec2938c546d83ca800a8",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 10454,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:23.877Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-dbbe3d6d7d010dd66272",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2217,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:29.793Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImxpZ2h0IiwKICAgICJodG1sIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAiYm9keSI6ICJyZ2IoMjQ0LCAyNDYsIDI1MCkiLAogICAgInBhbmVsIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAiZXhwZWN0ZWRTdXJmYWNlIjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAidGludCI6ICJyZ2IoMjU1LCAyNTUsIDI1NSkiLAogICAgIm1ldGFDb3VudCI6IDEsCiAgICAibWVkaWEiOiAiIiwKICAgICJwb3NpdGlvbiI6ICJzdGlja3kiLAogICAgInRvcCI6IDAsCiAgICAib3ZlcmZsb3ciOiBmYWxzZSwKICAgICJ2aWV3cG9ydCI6ICJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSIKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-d597a14eea247e26d2a7",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 light luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1803,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:32.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJkYXJrIiwKICAidGhlbWUiOiAibGlnaHQiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAibGlnaHQiLAogICAgImh0bWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJib2R5IjogInJnYigyNDQsIDI0NiwgMjUwKSIsCiAgICAicGFuZWwiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI1NSwgMjU1LCAyNTUpIiwKICAgICJ0aW50IjogInJnYigyNTUsIDI1NSwgMjU1KSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-3d26fad303dd80cdac79",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smol",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2804,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:33.855Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbW9sIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-3128f6165b6c630ba360",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark smil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7425,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:34.956Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJzbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-27faeca0f79e05630f43",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark mmil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:35.723Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJtbWlsIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-ed211910a711afa8e2e5",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher8",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1253,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:36.673Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyOCIsCiAgImFmdGVyIjogewogICAgInRoZW1lIjogImRhcmsiLAogICAgImh0bWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJib2R5IjogInJnYigxNywgMjQsIDM2KSIsCiAgICAicGFuZWwiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJleHBlY3RlZFN1cmZhY2UiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJ0aW50IjogInJnYigyNywgMzYsIDUxKSIsCiAgICAibWV0YUNvdW50IjogMSwKICAgICJtZWRpYSI6ICIiLAogICAgInBvc2l0aW9uIjogInN0aWNreSIsCiAgICAidG9wIjogMCwKICAgICJvdmVyZmxvdyI6IGZhbHNlLAogICAgInZpZXdwb3J0IjogIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIgogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-562887545d8f00e41be3",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "iPhone viewport 375x667 dark luscher",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1064,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:37.940Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "surface",
+                      "contentType": "application/json",
+                      "body": "ewogICJ3aWR0aCI6IDM3NSwKICAiaGVpZ2h0IjogNjY3LAogICJvcyI6ICJsaWdodCIsCiAgInRoZW1lIjogImRhcmsiLAogICJpZCI6ICJsdXNjaGVyIiwKICAiYWZ0ZXIiOiB7CiAgICAidGhlbWUiOiAiZGFyayIsCiAgICAiaHRtbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImJvZHkiOiAicmdiKDE3LCAyNCwgMzYpIiwKICAgICJwYW5lbCI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgImV4cGVjdGVkU3VyZmFjZSI6ICJyZ2IoMjcsIDM2LCA1MSkiLAogICAgInRpbnQiOiAicmdiKDI3LCAzNiwgNTEpIiwKICAgICJtZXRhQ291bnQiOiAxLAogICAgIm1lZGlhIjogIiIsCiAgICAicG9zaXRpb24iOiAic3RpY2t5IiwKICAgICJ0b3AiOiAwLAogICAgIm92ZXJmbG93IjogZmFsc2UsCiAgICAidmlld3BvcnQiOiAid2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-48fdddf85a0e2abc6e04",
+          "file": "ios-surface.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "theme boot without saved preference light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:39.020Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-89b6eceaa2897e05b790",
+          "file": "ios-surface.spec.ts",
+          "line": 70,
+          "column": 46
+        },
+        {
+          "title": "theme boot without saved preference dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 721,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:39.743Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-1e1e30ddfc1f2ee1b63b",
+          "file": "ios-surface.spec.ts",
+          "line": 70,
+          "column": 46
+        },
+        {
+          "title": "iPhone study and landscape 375x667 light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2564,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:40.480Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-8553461e5e7996e730d5",
+          "file": "ios-surface.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "iPhone study and landscape 375x667 dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2564,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T17:40:40.998Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39288e394511471d3889-41825432e16dbee6fa5f",
+          "file": "ios-surface.spec.ts",
+          "line": 76,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T17:40:12.894Z",
+    "duration": 32109.296000000002,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
